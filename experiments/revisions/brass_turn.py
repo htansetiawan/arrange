@@ -13,7 +13,7 @@ for d in sorted(p for p in root.iterdir() if p.is_dir()):
         rej = sum(not x["ok_parse"] for x in t)
         print(f"{d.name:20s} {arm:6s} turn_ok {ok}/{len(t)}  intended-still-off {miss}/{len(t)}  rejected {rej}")
 claude = [d for d in root.iterdir() if d.name.startswith("claude")]
-print("\nClaude models pooled (3 models x 3 draws):")
+print(f"\nClaude models pooled ({len(claude)} models x 3 draws):")
 for arm in ("typed", "patch", "free", "bare"):
     t = [json.load(open(f))["turns"][3] for d in claude for f in sorted(d.glob(f"S1-{arm}-d*.json"))]
     print(f"  {arm:6s} failed (not turn_ok) {sum(not x['turn_ok'] for x in t)}/{len(t)}; intended paths off {sum(bool(set(x['intended']) & set(x['drift'])) for x in t)}/{len(t)}")

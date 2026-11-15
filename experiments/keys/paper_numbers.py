@@ -204,7 +204,7 @@ show("5.5 layout", "in every layout Median or Clip was highest and Top note clos
 
 # ---------------------------------------------------------------- what LLMs picked
 cl = [llm[k] for k in llm if k[0].startswith("claude")]
-show("5.5 LLMs", "Claude Haiku, Sonnet and Opus 5.5 missed the reference by 4.2 to 5.7 in every condition, always too high",
+show("5.5 LLMs", "Claude Haiku, Sonnet and Opus 5.5 and Claude Fable 5.1 missed the reference by 4.2 to 5.7 in every condition, always too high",
      f"{min(a for a, _ in cl)} to {max(a for a, _ in cl)}; too high on average in every condition: {all(s > 0 for _, s in cl)}")
 for m, p in (("gemma-4-31b-fp8", "5.4 to 7.4"), ("qwen3.5-27b-fp8", "4.0 to 5.1")):
     x = [llm[k] for k in llm if k[0] == m]

@@ -5,6 +5,10 @@
 | claude-sonnet-5-5 (31 Oct) | with ARRANGE (typed ops) | 0.96 (0.90-1.00) | 0.0 | 0 | 0/48 | 1.01 |
 | claude-sonnet-5-5 (31 Oct) | with ARRANGE (patch) | 0.77 (0.65-0.88) | 0.4 | 6 | 1/48 | 1.16 |
 | claude-sonnet-5-5 (31 Oct) | ARRANGE notes, free rewrite | 0.38 (0.25-0.52) | 30.2 | 75 | 11/48 | 2.85 |
+| claude-fable-5-1 | with ARRANGE (typed ops) | 0.94 (0.85-1.00) | 0.0 | 0 | 0/48 | 6.34 |
+| claude-fable-5-1 | with ARRANGE (patch) | 0.79 (0.67-0.90) | 0.4 | 2 | 0/48 | 8.26 |
+| claude-fable-5-1 | ARRANGE notes, free rewrite | 0.75 (0.62-0.88) | 0.6 | 0 | 1/48 | 25.51 |
+| claude-fable-5-1 | no ARRANGE at all (bare rewrite) | 0.69 (0.56-0.81) | 1.8 | 0 | 0/48 | 25.65 |
 | claude-haiku-5-5 | with ARRANGE (typed ops) | 0.83 (0.73-0.94) | 0.6 | 0 | 0/48 | 0.07 |
 | claude-haiku-5-5 | with ARRANGE (patch) | 0.75 (0.62-0.88) | 0.1 | 0 | 0/48 | 0.08 |
 | claude-haiku-5-5 | ARRANGE notes, free rewrite | 0.73 (0.60-0.85) | 0.1 | 0 | 3/48 | 0.24 |
@@ -28,6 +32,8 @@
 
 Paired by request (typed vs free rewrite with ARRANGE notes, and vs bare rewrite with no ARRANGE):
 - claude-sonnet-5-5 (31 Oct): typed − free = +0.58 per request (better on 10, worse on 0, same on 6 of 16), Wilcoxon p = 0.002
+- claude-fable-5-1: typed − free = +0.19 per request (better on 5, worse on 1, same on 10 of 16), Wilcoxon p = 0.156
+- claude-fable-5-1: typed − bare = +0.25 per request (better on 5, worse on 1, same on 10 of 16), Wilcoxon p = 0.062
 - claude-haiku-5-5: typed − free = +0.10 per request (better on 5, worse on 3, same on 8 of 16), Wilcoxon p = 0.266
 - claude-haiku-5-5: typed − bare = +0.21 per request (better on 7, worse on 1, same on 8 of 16), Wilcoxon p = 0.047
 - claude-opus-5-5: typed − free = +0.19 per request (better on 4, worse on 0, same on 12 of 16), Wilcoxon p = 0.125

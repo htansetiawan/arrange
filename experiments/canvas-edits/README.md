@@ -30,11 +30,11 @@ No model is called.
 |---|---|---|
 | Typed against raw rows per model, items better/worse, sign test | `python3 suite.py --items` | `ITEMS.md`, last table |
 | Requests every model passed (the 11 unit tests) | `python3 suite.py --items` | `ITEMS.md`, tier `basic` |
-| Incomplete requests, screenshots, symptoms, by kind | `python3 suite.py --table` | `TABLE.md` (sum the three Claude rows) |
+| Incomplete requests, screenshots, symptoms, by kind | `python3 suite.py --table` | `TABLE.md` (sum the four Claude rows) |
 | Installed skill against the prompt, questions on complete and incomplete requests | `python3 skill_arm.py --table` | `results-skill/TABLE.md` |
 
 `results/<model>.json` holds every try of the `typed` and `bare` arms (62 items, 3 draws each); `results-skill/` holds
-the `skill` arm for the three Claude models.
+the `skill` arm for the four Claude models (Claude Fable 5.1, a frontier model, added on 15 November 2026).
 
 ## What is not distributed
 
@@ -45,7 +45,9 @@ are not in this repository. For the same reason, the `bare` arm's answers that r
 (requests, gold edits, checks) are complete.
 
 One `typed` try (Gemma 4 31B, `cp22`, third draw) was first scored invalid because the sounds step of the scorer
-timed out. It was rescored from the stored answer and is marked with a `note`.
+timed out. It was rescored from the stored answer and is marked with a `note`. One `typed` try of Claude Fable 5.1 (`cp12`,
+third draw) was first scored invalid because the sounds step of the scorer failed with an I/O error; it was rescored the
+same way and carries the same kind of `note`.
 
 ## Rerun
 

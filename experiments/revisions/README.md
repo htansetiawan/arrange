@@ -27,14 +27,15 @@ No model is called. `table_models.py` needs SciPy (Wilcoxon test); the rest is t
 python3 summarize.py results/summary.json -o results/SUMMARY.md        # the Sonnet table, and the vague requests
 python3 split_by_fixture.py results/summary.json
 python3 summarize.py results/summary-real.json -o results/SUMMARY-real.md   # "on the real plan alone"
-python3 table_models.py                                                 # five models x four arms, Wilcoxon p
+python3 table_models.py                                                 # six models x four arms, Wilcoxon p
 python3 table_sessions.py                                               # sessions: fields off, decisions lost
 python3 brass_turn.py sessions-results                                  # "put the brass back in"
 ```
 
-The first table in the paper is from the first Sonnet run (`results/`, three arms). The Sonnet row of the five-model
+The first table in the paper is from the first Sonnet run (`results/`, three arms). The Sonnet row of the six-model
 table is a later re-run with all four arms (`results-models/claude-sonnet-5-5/`); the other models are in the same
-folder.
+folder. Claude Fable 5.1, a frontier model, was added on 15 November 2026 to test whether ARRANGE still helps the
+strongest model; it ran through the same harness with the same frozen requests, prompts and draws.
 
 ## Notes on the stored results
 

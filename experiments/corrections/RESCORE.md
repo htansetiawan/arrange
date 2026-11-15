@@ -4,6 +4,9 @@ accepted = edit matches his fix or an answer the record accepts; + question = al
 
 | model | arm | old | accepted | + question (typed) | fitting | phoneme | words | invalid |
 |---|---|---|---|---|---|---|---|---|
+| claude-fable-5-1 | bare | 0.11 | 0.48 | - | 11/15 | 0/9 | 2/3 | 0 |
+| claude-fable-5-1 | free | 0.48 | 0.78 | - | 10/15 | 9/9 | 2/3 | 0 |
+| claude-fable-5-1 | typed | 0.52 | 0.78 | 0.81 | 12/15 | 9/9 | 0/3 | 0 |
 | claude-haiku-5-5 | bare | 0.04 | 0.26 | - | 7/15 | 0/9 | 0/3 | 0 |
 | claude-haiku-5-5 | free | 0.22 | 0.41 | - | 5/15 | 6/9 | 0/3 | 0 |
 | claude-haiku-5-5 | typed | 0.33 | 0.56 | 0.67 | 6/15 | 9/9 | 0/3 | 0 |
@@ -24,12 +27,12 @@ accepted = edit matches his fix or an answer the record accepts; + question = al
 
 | item | cat | request pinned one edit? | old | accepted | + question |
 |---|---|---|---|---|---|
-| cp-bar18-assign | fitting | no | 0/9 | 0/9 | 4/9 |
-| cp-redbrick-melisma | fitting | no | 0/9 | 1/9 | 2/9 |
-| cp-layer-words | words | no | 0/9 | 1/9 | 5/9 |
-| cp-layer-pitches | fitting | yes | 5/9 | 9/9 | 9/9 |
-| cp-morning-sounds | phoneme | yes | 8/9 | 8/9 | 8/9 |
-| cp-footsteps-sounds | phoneme | no | 6/9 | 6/9 | 6/9 |
-| cp-waking-sounds | phoneme | yes | 9/9 | 9/9 | 9/9 |
-| sd-grace-fold | fitting | no | 1/9 | 7/9 | 7/9 |
-| sd-hall-g4 | fitting | no | 2/9 | 5/9 | 6/9 |
+| cp-bar18-assign | fitting | no | 0/12 | 0/12 | 4/12 |
+| cp-redbrick-melisma | fitting | no | 0/12 | 4/12 | 5/12 |
+| cp-layer-words | words | no | 1/12 | 1/12 | 6/12 |
+| cp-layer-pitches | fitting | yes | 8/12 | 12/12 | 12/12 |
+| cp-morning-sounds | phoneme | yes | 11/12 | 11/12 | 11/12 |
+| cp-footsteps-sounds | phoneme | no | 9/12 | 9/12 | 9/12 |
+| cp-waking-sounds | phoneme | yes | 12/12 | 12/12 | 12/12 |
+| sd-grace-fold | fitting | no | 1/12 | 10/12 | 10/12 |
+| sd-hall-g4 | fitting | no | 3/12 | 8/12 | 9/12 |

@@ -6,6 +6,10 @@
 | center.py (no model) | rule top | 2.9 | 3/8 | 0 | 0 |
 | center.py (no model) | rule median | 2.1 | 5/8 | 0 | 0 |
 | center.py (no model) | rule clip | 2.2 | 4/8 | 0 | 0 |
+| claude-fable-5-1 | name | 2.5 | 11/24 | 0 | 0 |
+| claude-fable-5-1 | numbers | 1.8 | 16/24 | 0 | 0 |
+| claude-fable-5-1 | anon | 1.8 | 17/24 | 0 | 0 |
+| claude-fable-5-1 | image | 1.9 | 15/24 | 0 | 0 |
 | claude-haiku-5-5 | name | 3.0 | 12/24 | 0 | 0 |
 | claude-haiku-5-5 | numbers | 1.8 | 15/24 | 0 | 0 |
 | claude-haiku-5-5 | anon | 1.8 | 15/24 | 0 | 0 |

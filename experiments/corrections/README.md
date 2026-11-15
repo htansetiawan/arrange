@@ -38,14 +38,16 @@ distribute. `paper_numbers.py` on this repository prints the numbers for the dis
 |---|---|---|
 | Requests run; scored after the diagnosis | 17; 15 | 9; 9 |
 | Requests that do not pin down one edit | 11 of 15 | 6 of 9 |
-| Answers whose whole-fit text is withheld | 459 of 765 | 269 of 405 |
+| Answers whose whole-fit text is withheld | 561 of 918 | 323 of 486 |
 | Tries per model and arm | 45 | 27 |
 | Accepted, typed (+ question): Haiku, Opus, Sonnet | 0.47 (0.69), 0.42 (0.58), 0.44 (0.53) | 0.56 (0.67), 0.56 (0.74), 0.59 (0.67) |
 | Accepted, free: Haiku, Opus, Sonnet | 0.31, 0.56, 0.51 | 0.41, 0.74, 0.67 |
 | Accepted, bare: Haiku, Opus, Sonnet | 0.18, 0.31, 0.27 | 0.26, 0.41, 0.33 |
 | Accepted, typed (+ question): Gemma 4 31B, Qwen 3.5 27B | 0.18 (0.24), 0.11 (0.20) | 0.30 (0.41), 0.19 (0.30) |
 | Accepted, free / bare: Gemma 4 31B, Qwen 3.5 27B | 0.04 / 0.00, 0.16 / 0.07 | 0.07 / 0.00, 0.26 / 0.07 |
-| Typed vs bare, Claude (better / worse / tied, sign test) | 17 / 7 / 21, p = 0.064 | 12 / 6 / 9, p = 0.24 |
+| Accepted, typed (+ question) / free / bare: Claude Fable 5.1 | 0.53 (0.62) / 0.60 / 0.49 | 0.78 (0.81) / 0.78 / 0.48 |
+| Typed vs bare, Claude Haiku, Opus, Sonnet (better / worse / tied, sign test) | 17 / 7 / 21, p = 0.064 | 12 / 6 / 9, p = 0.24 |
+| Typed vs bare, Claude Fable 5.1 alone | 4 / 3 / 8, p = 1.0 | 4 / 1 / 4, p = 0.38 |
 | Free vs bare | 16 / 4 / 25, p = 0.012 | 10 / 3 / 14, p = 0.092 |
 | Typed vs free | 6 / 8 / 31, p = 0.79 | 4 / 6 / 17, p = 0.75 |
 | Unrelated rows changed per try, typed / free / bare: Haiku | 0.51 / 0.38 / 1.16 | 0.67 / 0.48 / 0.85 |
@@ -64,6 +66,10 @@ distribute. `paper_numbers.py` on this repository prints the numbers for the dis
 | Invalid answers, typed / free / bare: Sonnet | 0 / 1 / 0 | 0 / 0 / 0 |
 | Gemma 4 31B | 3 / 18 / 0 | 0 / 0 / 0 |
 | Qwen 3.5 27B | 2 / 19 / 2 | 1 / 1 / 0 |
+
+Rows that say "Claude" cover Haiku, Opus and Sonnet, as `paper_numbers.py` does; Claude Fable 5.1 has rows of its own.
+The paper's pronunciation sentence counts all four Claude models: 35 of 48 typed tries, 33 of 48 free and 0 of 48 bare
+(this repository: 32 of 36, 28 of 36 and 0 of 36).
 
 ## Rerun
 

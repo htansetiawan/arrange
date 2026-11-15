@@ -13,8 +13,8 @@ def test_revisions_tables_are_reproduced(copy_of):
 
 def test_revisions_brass_turn(copy_of):
     out = run(copy_of("revisions"), "brass_turn.py", "sessions-results")
-    assert "typed  failed (not turn_ok) 0/9" in out
-    assert "patch  failed (not turn_ok) 9/9" in out
+    assert "typed  failed (not turn_ok) 0/12" in out
+    assert "patch  failed (not turn_ok) 12/12" in out
 
 
 def test_canvas_edits_typed_against_raw_rows(copy_of):
@@ -30,7 +30,8 @@ def test_canvas_edits_installed_skill(copy_of):
     out = run(copy_of("canvas-edits"), "skill_arm.py", "--table")
     for line in ("| claude-haiku-5-5 | 62 x 3 | 0.84 | 0.80 | 0.60 | 9/5", "| claude-opus-5-5 | 62 x 3 | 0.89 | 0.92 | 0.83 | 2/6",
                  "| claude-sonnet-5-5 | 62 x 3 | 0.82 | 0.91 | 0.74 | 2/12, p = 0.013", "186/186",
-                 "| skill | 55/459 | 79/81 |", "| typed | 31/459 | 77/81 |", "| bare | 24/459 | 54/81 |"):
+                 "| skill | 65/612 | 104/108 |", "| typed | 38/612 | 104/108 |", "| bare | 31/612 | 72/108 |",
+                 "| claude-fable-5-1 | 62 x 3 | 0.88 | 0.90 | 0.79 | 2/5"):
         assert line in out, line
 
 

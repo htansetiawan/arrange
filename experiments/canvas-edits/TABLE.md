@@ -2,6 +2,8 @@
 
 | model | arm | correct | single | list | pattern | passage | symptom | revision | question | incomplete: asked | complete: over-asked | screenshot | invalid | cost $ |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| claude-fable-5-1 | typed | 0.90 | 110/117 | 6/9 | 9/9 | 18/18 | 13/21 | 6/6 | 6/6 | 27/27 | 7 | 23/24 | 0 | 27.93 |
+| claude-fable-5-1 | bare | 0.79 | 96/117 | 9/9 | 6/9 | 15/18 | 12/21 | 6/6 | 3/6 | 21/27 | 7 | 20/24 | 0 | 48.26 |
 | claude-haiku-5-5 | typed | 0.80 | 96/117 | 6/9 | 9/9 | 17/18 | 9/21 | 6/6 | 6/6 | 26/27 | 18 | 17/24 | 0 | 0.31 |
 | claude-haiku-5-5 | bare | 0.60 | 77/117 | 5/9 | 5/9 | 10/18 | 7/21 | 4/6 | 3/6 | 21/27 | 10 | 13/24 | 0 | 0.52 |
 | claude-opus-5-5 | typed | 0.92 | 109/117 | 9/9 | 9/9 | 18/18 | 15/21 | 6/6 | 6/6 | 24/27 | 7 | 20/24 | 0 | 9.54 |

@@ -2,6 +2,9 @@
 
 | model | arm | accepted | strict (exactly his fix) | request done | collateral rows / draw | invalid | asked | timing | fitting | phoneme | words | cost $ |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
+| claude-fable-5-1 | typed | 0.52 | 0.33 | 0.52 | 0.5 | 0 | 4 | - | 4/15 | 9/9 | 1/3 | 8.83 |
+| claude-fable-5-1 | free | 0.48 | 0.44 | 0.48 | 0.6 | 0 | 0 | - | 4/15 | 9/9 | 0/3 | 14.03 |
+| claude-fable-5-1 | bare | 0.11 | 0.11 | 0.11 | 1.0 | 0 | 0 | - | 3/15 | 0/9 | 0/3 | 15.45 |
 | claude-haiku-5-5 | typed | 0.33 | 0.33 | 0.33 | 0.7 | 0 | 7 | - | 0/15 | 9/9 | 0/3 | 0.08 |
 | claude-haiku-5-5 | free | 0.22 | 0.22 | 0.22 | 0.5 | 0 | 0 | - | 0/15 | 6/9 | 0/3 | 0.15 |
 | claude-haiku-5-5 | bare | 0.04 | 0.00 | 0.04 | 0.9 | 0 | 0 | - | 1/15 | 0/9 | 0/3 | 0.12 |

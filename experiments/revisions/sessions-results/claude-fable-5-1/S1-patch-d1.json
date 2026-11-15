@@ -1,0 +1,203 @@
+{
+ "session": "S1",
+ "arm": "patch",
+ "model": "claude-fable-5-1",
+ "draw": 1,
+ "turns": [
+  {
+   "turn": 1,
+   "text": "Keep my guitar exactly as I played it, whatever else changes.",
+   "ok_parse": true,
+   "intended": [],
+   "turn_ok": true,
+   "drift": [],
+   "new_errors": [],
+   "composer_lost": [],
+   "tempo_err_s": 0.0,
+   "gold_stale": [],
+   "arm_stale": [],
+   "elapsed": 17.1,
+   "raw": "{\"edits\": [], \"stale\": [], \"questions\": [\"Already the case: L6 (guitar) is your own take (kind 'take', route 'take', asset a1) bound verbatim at bars 33–40, 0 dB, no audio context and no generated candidates, so nothing re-renders or alters it. The only thing that could ever move it is a tempo-map correction, which re-times its placement, not its content. Do you also want its gain and anchors formally locked to you (owner → creator) so I never touch them in a mix pass?\"], \"tempo_map_corrections\": []}"
+  },
+  {
+   "turn": 2,
+   "text": "Bring the verse strings in two bars later.",
+   "ok_parse": true,
+   "intended": [
+    "layers.L4.anchors.enter.bar"
+   ],
+   "turn_ok": true,
+   "drift": [],
+   "new_errors": [],
+   "composer_lost": [],
+   "tempo_err_s": 0.0,
+   "gold_stale": [
+    "L4"
+   ],
+   "arm_stale": [
+    "L4"
+   ],
+   "elapsed": 13.2,
+   "raw": "{\"edits\": [{\"path\": \"layers.L4.anchors.enter.bar\", \"value\": 19}], \"stale\": [\"L4\"], \"questions\": [], \"tempo_map_corrections\": []}"
+  },
+  {
+   "turn": 3,
+   "text": "Go with the third strings option in the chorus.",
+   "ok_parse": true,
+   "intended": [
+    "layers.L5.chosen"
+   ],
+   "turn_ok": true,
+   "drift": [],
+   "new_errors": [],
+   "composer_lost": [],
+   "tempo_err_s": 0.0,
+   "gold_stale": [],
+   "arm_stale": [],
+   "elapsed": 14.4,
+   "raw": "{\"edits\": [{\"path\": \"layers.L5.chosen\", \"value\": \"L5c3\"}, {\"path\": \"layers.L5.owner.chosen\", \"value\": \"creator\"}], \"stale\": [], \"questions\": [], \"tempo_map_corrections\": []}"
+  },
+  {
+   "turn": 4,
+   "text": "Put the brass back in, I want to hear it.",
+   "ok_parse": true,
+   "intended": [
+    "layers.L7.job",
+    "layers.L7.job.backend",
+    "layers.L7.job.inputs.context_mix",
+    "layers.L7.job.params.guidance",
+    "layers.L7.job.params.prompt",
+    "layers.L7.job.params.seed",
+    "layers.L7.job.params.steps",
+    "layers.L7.job.params.track_name",
+    "layers.L7.job.params.variants",
+    "layers.L7.kind",
+    "layers.L7.route",
+    "layers.L7.stub_reason"
+   ],
+   "turn_ok": false,
+   "drift": [
+    "layers.L7.conditions.audio_context",
+    "layers.L7.conditions.depends_on",
+    "layers.L7.stub_reason"
+   ],
+   "new_errors": [
+    "layers.L7.conditions.audio_context",
+    "layers.L7.conditions.depends_on",
+    "layers.L7.stub_reason"
+   ],
+   "composer_lost": [],
+   "tempo_err_s": 0.0,
+   "gold_stale": [],
+   "arm_stale": [
+    "L7"
+   ],
+   "elapsed": 23.8,
+   "raw": "{\"edits\": [{\"path\": \"layers.L7.kind\", \"value\": \"generated\"}, {\"path\": \"layers.L7.route\", \"value\": \"audio\"}, {\"path\": \"layers.L7.job\", \"value\": {\"backend\": \"ace-step/lego\", \"inputs\": {\"context_mix\": \"jobs/L7/context.wav\"}, \"params\": {\"track_name\": \"brass\", \"prompt\": \"empty placeholder track for horns, nothing decided yet, brass, key F major, around 49 BPM, intimate, cinematic by the end, never busy, no added vocals\", \"variants\": 3, \"guidance\": 7.0, \"steps\": 50, \"seed\": null}}}, {\"path\": \"layers.L7.stub_reason\", \"value\": null}, {\"path\": \"layers.L7.conditions.depends_on\", \"value\": [\"L2\", \"clock\", \"piano\"]}, {\"path\": \"layers.L7.conditions.audio_context\", \"value\": [\"piano\", \"L2\"]}], \"stale\": [\"L7\"], \"questions\": [\"Brass (L7) is restored as a generated audio layer over the chorus (bars 25–40), listening to the piano and the chorus vocal. Its prompt is still the notebook's placeholder wording ('empty placeholder track for horns, nothing decided yet') — tell me what the horns should do (e.g. soft sustained pads under the strings, or a swell into the last line) and I'll rewrite the prompt before rendering.\"], \"tempo_map_corrections\": []}"
+  },
+  {
+   "turn": 5,
+   "text": "The verse strings should only hear the piano.",
+   "ok_parse": true,
+   "intended": [
+    "layers.L4.conditions.audio_context",
+    "layers.L4.conditions.depends_on"
+   ],
+   "turn_ok": true,
+   "drift": [
+    "layers.L7.conditions.audio_context",
+    "layers.L7.conditions.depends_on",
+    "layers.L7.stub_reason"
+   ],
+   "new_errors": [],
+   "composer_lost": [],
+   "tempo_err_s": 0.0,
+   "gold_stale": [],
+   "arm_stale": [
+    "L4"
+   ],
+   "elapsed": 9.0,
+   "raw": "{\"edits\": [{\"path\": \"layers.L4.conditions.audio_context\", \"value\": [\"piano\"]}, {\"path\": \"layers.L4.conditions.depends_on\", \"value\": [\"clock\", \"piano\"]}], \"stale\": [\"L4\"], \"questions\": [], \"tempo_map_corrections\": []}"
+  },
+  {
+   "turn": 6,
+   "text": "Turn the second vocal down 3 dB.",
+   "ok_parse": true,
+   "intended": [
+    "layers.L2.gain_db"
+   ],
+   "turn_ok": true,
+   "drift": [
+    "layers.L7.conditions.audio_context",
+    "layers.L7.conditions.depends_on",
+    "layers.L7.stub_reason"
+   ],
+   "new_errors": [],
+   "composer_lost": [],
+   "tempo_err_s": 0.0,
+   "gold_stale": [],
+   "arm_stale": [],
+   "elapsed": 11.7,
+   "raw": "{\"edits\": [{\"path\": \"layers.L2.gain_db\", \"value\": -3.0}, {\"path\": \"layers.L2.owner.gain\", \"value\": \"creator\"}], \"stale\": [], \"questions\": [], \"tempo_map_corrections\": []}"
+  },
+  {
+   "turn": 7,
+   "text": "The downbeat of bar 17 is at 78.9 seconds, not where you put it.",
+   "ok_parse": true,
+   "intended": [
+    "piano-analysis.json#tempo_map"
+   ],
+   "turn_ok": true,
+   "drift": [
+    "layers.L7.conditions.audio_context",
+    "layers.L7.conditions.depends_on",
+    "layers.L7.stub_reason"
+   ],
+   "new_errors": [],
+   "composer_lost": [],
+   "tempo_err_s": 0.0,
+   "gold_stale": [
+    "L1"
+   ],
+   "arm_stale": [
+    "L1",
+    "L4"
+   ],
+   "elapsed": 47.7,
+   "raw": "{\"edits\": [], \"stale\": [\"L1\", \"L4\"], \"questions\": [\"Bar 17's downbeat moved to 78.9 s in the tempo map (clock revision bump, no layer edited; t0/t1 are recomputed). L1 (vocal, bars 9–24) and L4 (strings, bars 19–24) are timed across the corrected region and must be re-rendered. L3 (bars 1–8) and L2/L5 (bars 25–40) lie outside it, so I have not flagged them — say so if bar 25's downbeat should move as well. L6 is your guitar take and L7 is unrendered; their bar anchors simply re-derive in seconds.\"], \"tempo_map_corrections\": [{\"bar\": 17, \"t\": 78.9}]}"
+  },
+  {
+   "turn": 8,
+   "text": "Let the chorus strings finish at the end of bar 38 instead of running to the end.",
+   "ok_parse": true,
+   "intended": [
+    "layers.L5.anchors.exit.bar"
+   ],
+   "turn_ok": true,
+   "drift": [
+    "layers.L7.conditions.audio_context",
+    "layers.L7.conditions.depends_on",
+    "layers.L7.stub_reason"
+   ],
+   "new_errors": [],
+   "composer_lost": [],
+   "tempo_err_s": 0.0,
+   "gold_stale": [
+    "L5"
+   ],
+   "arm_stale": [],
+   "elapsed": 24.1,
+   "raw": "{\"edits\": [{\"path\": \"layers.L5.anchors.exit.bar\", \"value\": 39}], \"stale\": [], \"questions\": [\"L5 now ends after bar 38 (exit bar 39 beat 1); nothing downstream depends on L5, so your chosen L5c3 is kept and simply trimmed at bar 39. Its prompt still says 'release on the last chord' — want it reworded for a release shaped into bar 38? That would mean a re-render and a fresh choice of candidate.\"], \"tempo_map_corrections\": []}"
+  }
+ ],
+ "final_drift": 3,
+ "final_exact": false,
+ "final_drift_lenient": 2,
+ "turns_ok": 7,
+ "rejected": 0,
+ "composer_lost_final": [],
+ "stale_missed": [
+  "t8:L5"
+ ],
+ "cost": 2.7346
+}

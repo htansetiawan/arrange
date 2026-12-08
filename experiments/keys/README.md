@@ -1,6 +1,7 @@
 # Choosing the key
 
-Paper: Section 5.5, "Choosing the key: a rule proposes, the ear decides", and Figure 3.
+Paper: Section 5.4, "Matching sampled voices to songs", and Figure 2. The `[5.5 …]` labels that `paper_numbers.py`
+prints, and the `fig3` file names, come from the longer draft this repository was first written for; they refer to this section and Figure 2.
 
 A copied voice sounds like its singer only where that singer sings. The skill measures the singer's pitch and the
 song's notes and turns them into a key with four rules (`skills/arrange-lyrics/scripts/center.py`). The key is the
@@ -39,9 +40,9 @@ No model, audio or network is needed. Python 3 with NumPy; `analyze_posthoc.py` 
 need SciPy, and `make_fig3.py` needs Matplotlib for the image.
 
 ```
-python3 paper_numbers.py          # every number in Section 5.5 and the Figure 3 data, from the stored files
+python3 paper_numbers.py          # every number in Section 5.4 and the Figure 2 data, from the stored files
 python3 make_fig3.py              # figures/fig3.png, figures/fig3.svg, figures/fig3.csv
-python3 make_fig3.py --print      # the Figure 3 data only
+python3 make_fig3.py --print      # the Figure 2 data only
 ```
 
 The analyses below are the ones run during the study. They write the tables and joined files that are stored next to
@@ -85,15 +86,15 @@ python3 llm/run_listen.py --table            # llm/LISTEN-TABLE.md (audio models
 | Gemma 4 E4B 4.7; Qwen2.5-Omni 7B 6.6 (hearing the recording) | | `paper_numbers.py` | `[5.5 LLMs]` |
 | Top note 1.3 on the same six | 1.33 | `paper_numbers.py` | `[5.5 LLMs]` |
 | Against the sighted keys: Claude 1.8 to 2.0 against 2.9 to 3.6; open models 2.1 to 3.0 against 3.6 to 4.8 | | `paper_numbers.py`, `llm/run_center.py --table` | `[5.5 LLMs]`; `llm/TABLE.md` |
-| Top note misses: Jackson and Bolton +3, Groban -4 | | `paper_numbers.py`, `make_fig3.py --print` | `[5.5 why]`; Figure 3 data |
-| Figure 3 | | `make_fig3.py` | `figures/fig3.png`, `fig3.svg`, `fig3.csv` |
+| Top note misses: Jackson and Bolton +3, Groban -4 | | `paper_numbers.py`, `make_fig3.py --print` | `[5.5 why]`; Figure 2 data |
+| Figure 2 | | `make_fig3.py` | `figures/fig3.png`, `fig3.svg`, `fig3.csv` |
 
 ## Songs not distributed
 
 The paper's sighted-key comparison was computed with one more case, a voice keyed on a song that the author chose not
 to distribute. Its prompts, model answers and rule keys are left out here (one of nine cases; 4 prompts, 12 answers per
 text model, 3 key answers per audio model). `paper_numbers.py` on this repository prints the numbers for the
-distributed songs. Every other number of the section and Figure 3 is the same; these differ:
+distributed songs. Every other number of the section and Figure 2 is the same; these differ:
 
 | Number | Paper | This repository |
 |---|---|---|

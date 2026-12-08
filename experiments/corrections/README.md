@@ -1,6 +1,6 @@
 # The composer's own corrections
 
-Paper: Section 5.1, "The composer's own corrections".
+Paper: Section 5.2, "Executing corrections on the score" (the replay study).
 
 The composer's real corrections to sung lines (pronunciation, timing, which syllable sits on which note, words) were
 frozen as requests, each scored against the fix he made or an equivalent his record accepts. This repository holds the

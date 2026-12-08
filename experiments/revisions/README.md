@@ -1,7 +1,6 @@
 # Plan revisions
 
-Paper: Section 5.1, "Typed revisions keep earlier decisions", "Across models, and with no ARRANGE at all" and "Over a
-session", and the revision figures in the abstract.
+Paper: Section 5.1, "Plan revision across five models", Table 2, and the revision figures in the abstract.
 
 A plan the agent edits must change what the composer asked and nothing else. 16 plain-language revision requests are
 frozen with the change each one expects: 7 on the real plan of the author's piece (`real/`) and 9 on a synthetic plan

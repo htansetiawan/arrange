@@ -1,6 +1,6 @@
 # Curated edits on the score canvas
 
-Paper: Section 5.1, "Curated edits on the canvas".
+Paper: Section 5.2, "Executing corrections on the score" (the curated benchmark), and Table 3.
 
 62 edit requests on the sung lines (fits) of three songs, written in the style of the composer's own messages. They vary
 what changes (a pitch, words, a note added or removed, the sounds sung, timing, which syllable sits on which note), how

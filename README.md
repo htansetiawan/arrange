@@ -43,12 +43,12 @@ and can be swapped without changing the workflow or the canvas.
 | Path | Contents |
 |---|---|
 | `skills/` | The skills, in the Agent Skills format (a `SKILL.md`, scripts and references per folder) |
-| `experiments/revisions/` | Section 5.1: typed edits against rewriting the plan, five LLMs, sessions |
-| `experiments/corrections/` | Section 5.1: the composer's own corrections replayed as requests |
-| `experiments/canvas-edits/` | Section 5.1: 62 curated edit requests on the score canvas; the skill installed as a Claude skill |
-| `experiments/voices/` | Sections 5.3 and 5.4: what open voice models transfer; automatic measures against the ear |
-| `experiments/keys/` | Section 5.5 and Figure 3: choosing the key for a copied voice |
-| `audio/` | The worked verse of Section 5.2: the author's piano, and the same bars with his words sung over it |
+| `experiments/revisions/` | Section 5.1 and Table 2: typed edits against rewriting the plan, five LLMs, sessions |
+| `experiments/corrections/` | Section 5.2: the composer's own corrections replayed as requests |
+| `experiments/canvas-edits/` | Section 5.2 and Table 3: 62 curated edit requests on the score canvas; the skill installed as a Claude skill |
+| `experiments/voices/` | Section 5.4: SoulX-Singer against Seed-VC; also pitch, fine-tuning and automatic-measure studies not in the workshop paper |
+| `experiments/keys/` | Section 5.4 and Figure 2: choosing the key for a copied voice |
+| `audio/` | The worked verse of Section 5.3: the author's piano, and the same bars with his words sung over it |
 | `docs/setup.md` | Installing the model backends and pointing the skills at them |
 | `tests/` | Checks that the stored results still give the paper's numbers |
 
@@ -104,14 +104,14 @@ vLLM) for the open models.
 | 5.1 Curated edits | `python3 suite.py --items`, `python3 skill_arm.py --table` | `ITEMS.md`, `results-skill/TABLE.md` |
 | 5.3, 5.4 Voices, automatic measures | `python3 paper_numbers.py` | printed |
 | 5.5 Keys | `python3 paper_numbers.py` | printed |
-| Figure 3 | `python3 make_fig3.py` | `figures/fig3.png`, `.svg` |
+| Figure 2 | `python3 make_fig3.py` | `figures/fig3.png`, `.svg` |
 
 ## Data, rights and consent
 
 - The evaluation songs are copyrighted melodies. Their note-level fits are not distributed, so the suites cannot be
   rerun from this repository alone. Model answers that reproduce a whole fit are withheld; their scores are kept.
 - The audio is short excerpts included for research commentary: in `audio/`, the author's own piano recording and
-  voice (the worked example of Section 5.2); on the project page (`docs/audio/`), 26 seconds of Yuval Cohen's live
+  voice (the worked example of Section 5.3); on the project page (`docs/audio/`), 26 seconds of Yuval Cohen's live
   piano performance of *All the Things You Are* with the author's copied voice over it.
 - Other singers' voices were used for research only, at 16 bars or less, with each voice's consent status recorded, as
   the paper describes. None of that audio is in this repository.
@@ -138,9 +138,9 @@ and the third-party works they contain are not covered by either licence.
 
 ## Authors
 
-Henry Tan conceived ARRANGE, designed the studies, made the musical and listening judgments, and wrote the manuscript.
+Henry Tan conceived ARRANGE, designed the studies, made the musical and listening judgments, and wrote the original manuscript.
 
-Eidee Tan brought a musician’s perspective to the design and development of Score Canvas and provided feedback on its user experience. She helped develop the musical scores used in the evaluation, reviewed the system-generated scores, and copyedited the manuscript.
+Eidee Tan, as a practicing musician, shaped the Score Canvas design: she proposed annotating bars and notes with numbers as musicians do, and editing pronunciation notation alongside the notes. She also checked the generated scores and copyedited the manuscript.
 
 ## Acknowledgements
 

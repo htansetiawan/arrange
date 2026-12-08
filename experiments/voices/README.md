@@ -1,7 +1,8 @@
 # Copied voices: what transfers, and what the measures miss
 
-Paper: Section 5.3, "What today's voice models transfer", and Section 5.4, "A score that rose while the ear said
-worse".
+Paper: Section 5.4, "Matching sampled voices to songs" (the blind SoulX-Singer and Seed-VC comparison). The pitch
+check, fine-tuning, eight-voice and automatic-measure studies here come from the longer draft this repository was first written for and are not in the
+workshop paper; the `[5.3]` and `[5.4]` labels below refer to that draft.
 
 The composer can give a short sample of a voice for the singer to copy. These experiments ask three things. Do the
 singing and conversion models keep the notes in tune? Which system does the composer prefer, heard blind? Do
@@ -14,7 +15,7 @@ automatic measures of singing agree with his ear?
 | Fine-tuning | `finetune/`, `voice-check/` | Seed-VC fine-tuned on the author's own singing; similarity to his reference clip before and after |
 | Measures and the ear | `ratings/`, `measures/` | 24 blind clips (21 song and voice items plus 3 hidden repeats), rated 0 to 100, and eleven automatic measures on the voice stem behind each clip. `measure.py` |
 
-The study of eight voices by two routes (the table in Section 5.3) was judged by ear. The verdicts in its last column,
+The study of eight voices by two routes (a table in the longer draft) was judged by ear. The verdicts in its last column,
 the composer's sighted guess of 60 to 70 for TechSinger, and his verdict on the fine-tuned voice ("worse, layered like
 a duet") are his statements and have no data file.
 
@@ -42,7 +43,7 @@ python3 paper_numbers.py
 
 ## Songs not distributed
 
-The paper's numbers for Sections 5.3 and 5.4 were computed with data from two further songs, which the author chose not
+The paper's numbers for these studies were computed with data from two further songs, which the author chose not
 to distribute. Their clips, ratings and measures are left out here: 5 of the 35 system clips (one SoulX / Seed-VC pair
 and three TechSinger clips) and 14 of the 38 rating clips (one hidden repeat and its first hearing among them). No kept
 clip lost its pair or its repeat. `paper_numbers.py` on this repository prints the numbers for the distributed songs.

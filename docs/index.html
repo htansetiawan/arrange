@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>ARRANGE — Play, Fit, Sing</title>
 <meta name="description" content="Agent skills that add a singing voice to a composer's own piano recording, one readable step at a time. Code, data and results for the paper.">
-<meta name="author" content="Henry Tan">
+<meta name="author" content="Henry Tan, Eidee Tan">
 <meta name="color-scheme" content="light">
 <link rel="canonical" href="https://htansetiawan.github.io/arrange/">
 <meta property="og:site_name" content="ARRANGE">
@@ -241,7 +241,7 @@ footer .end{font-size:26px;color:var(--shu);margin:0 0 12px}
       <span class="seal jp" lang="ja" aria-hidden="true">編曲</span>
     </div>
     <p class="tagline">Keep your piano recording and add a singing voice to it. An LLM agent compiles the composer's words, the notes they play and their own voice into a sung line, one readable step at a time, and stops at every step until the composer approves.</p>
-    <p class="byline">Henry Tan · November 2026</p>
+    <p class="byline">Henry Tan, Eidee Tan · November 2026 · Accepted for oral presentation at HUMANE-LLM, ACM IUI 2027 · <a href="https://arxiv.org/abs/2611.29283">arXiv</a></p>
     <div class="actions">
       <a class="btn solid" href="https://github.com/htansetiawan/arrange">Code and data on GitHub</a>
       <a class="btn" href="#use">Use the skills</a>
@@ -526,8 +526,11 @@ python -m pytest -q tests</pre>
       <p class="label" style="margin-top:30px">Cite</p>
       <pre>@misc{tan2026arrange,
   title        = {{ARRANGE}: Agentic Skills for Layering Vocals},
-  author       = {Tan, Henry},
+  author       = {Tan, Henry and Tan, Eidee},
   year         = {2026},
+  eprint       = {2611.29283},
+  archivePrefix = {arXiv},
+  note         = {Accepted for oral presentation at the HUMANE-LLM workshop, ACM IUI 2027},
   howpublished = {\url{https://github.com/htansetiawan/arrange}}
 }</pre>
     </div>
@@ -538,7 +541,8 @@ python -m pytest -q tests</pre>
 
 <footer class="wrap">
   <p class="end jp" lang="ja">終</p>
-  <p>ARRANGE by Henry Tan. Code under the Apache License 2.0; documentation and results under CC BY 4.0. The audio is a short excerpt of Yuval Cohen's live performance of a copyrighted composition, with the author's copied voice over it, included for research commentary and not covered by either licence.</p>
+  <p>ARRANGE by Henry Tan and Eidee Tan. Henry Tan conceived ARRANGE, designed the studies, made the musical and listening judgments, and wrote the manuscript. Eidee Tan brought a musician’s perspective to the design and development of Score Canvas and provided feedback on its user experience. She helped develop the musical scores used in the evaluation, reviewed the system-generated scores, and copyedited the manuscript.</p>
+  <p>Code under the Apache License 2.0; documentation and results under CC BY 4.0. The audio is a short excerpt of Yuval Cohen's live performance of a copyrighted composition, with Henry Tan's copied voice over it, included for research commentary and not covered by either licence.</p>
   <p>Open models used: SoulX-Singer for singing, Kong et al.'s piano transcription, Seed-VC in the voice study, and g2p_en with the CMU Pronouncing Dictionary. Other singers' voices were used for research only and are not distributed. To request removal of any material, open an issue on GitHub.</p>
 </footer>
 

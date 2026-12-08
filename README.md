@@ -2,7 +2,8 @@
 
 Agent skills that add a singing voice to a composer's own piano recording, one readable step at a time.
 
-This repository accompanies the paper *ARRANGE: Agentic Skills for Layering Vocals* (Henry Tan). It contains the
+This repository accompanies the paper *ARRANGE: Agentic Skills for Layering Vocals* (Henry Tan and Eidee Tan), accepted for oral presentation at the
+HUMANE-LLM workshop at ACM IUI 2027 ([arXiv:2611.29283](https://arxiv.org/abs/2611.29283)). It contains the
 skills and, for each experiment in the paper's evaluation, the code, the stored model outputs and a command that
 recomputes its numbers.
 
@@ -126,11 +127,20 @@ and the third-party works they contain are not covered by either licence.
 ```bibtex
 @misc{tan2026arrange,
   title        = {{ARRANGE}: Agentic Skills for Layering Vocals},
-  author       = {Tan, Henry},
+  author       = {Tan, Henry and Tan, Eidee},
   year         = {2026},
+  eprint       = {2611.29283},
+  archivePrefix = {arXiv},
+  note         = {Accepted for oral presentation at the HUMANE-LLM workshop, ACM IUI 2027},
   howpublished = {\url{https://github.com/htansetiawan/arrange}}
 }
 ```
+
+## Authors
+
+Henry Tan conceived ARRANGE, designed the studies, made the musical and listening judgments, and wrote the manuscript.
+
+Eidee Tan brought a musician’s perspective to the design and development of Score Canvas and provided feedback on its user experience. She helped develop the musical scores used in the evaluation, reviewed the system-generated scores, and copyedited the manuscript.
 
 ## Acknowledgements
 

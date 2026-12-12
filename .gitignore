@@ -1,0 +1,21 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+
+# song projects and built items hold the fits and recordings; they are not distributed
+runs/
+experiments/*/build/
+experiments/*/cache/
+
+# Keep recordings and rendered tracks out of the repository and GitHub Pages.
+/audio/
+/docs/audio/
+*.wav
+*.m4a
+*.flac
+*.mp3
+*.aac
+*.ogg
+*.opus

@@ -1,0 +1,445 @@
+{
+ "id": "f1",
+ "cat": "f",
+ "fixture": "real",
+ "text": "Bar 33 starts a beat late in your grid; the downbeat is where the bass lands, about half a second earlier.",
+ "gold_ops": [
+  {
+   "op": "set_clock",
+   "bar": 33,
+   "t": 166.986
+  }
+ ],
+ "gold_paths": [
+  "piano-analysis.json#tempo_map"
+ ],
+ "gold_stale": [],
+ "gold_refused": [],
+ "draws": {
+  "typed": [
+   {
+    "raw": "[{\"op\":\"ask\",\"question\":\"Bar 33 is a clock fix (set_clock on bar 33), but I need the exact downbeat time and the two amounts you gave disagree: at ~46 BPM one beat is ~1.3 s, not half a second. The grid currently puts bar 33 at about 167.9 s (bar 32 is already flagged as a tracker guess there). Which do you want: (a) move bar 33's downbeat ~0.5 s earlier to ~167.4 s, where you hear the bass land; (b) move it a full beat earlier to ~166.6 s; or (c) give me the bass onset time in seconds and I'll set bar 33 exactly there? No layer spans bar 33, so nothing is re-rendered either way.\"}]",
+    "usage": {
+     "total_cost_usd": 0.38437425000000003,
+     "duration_api_ms": 18090,
+     "model": [
+      "claude-fable-5-1"
+     ]
+    },
+    "elapsed": 18.948867559432983,
+    "ops": [
+     {
+      "op": "ask",
+      "question": "Bar 33 is a clock fix (set_clock on bar 33), but I need the exact downbeat time and the two amounts you gave disagree: at ~46 BPM one beat is ~1.3 s, not half a second. The grid currently puts bar 33 at about 167.9 s (bar 32 is already flagged as a tracker guess there). Which do you want: (a) move bar 33's downbeat ~0.5 s earlier to ~167.4 s, where you hear the bass land; (b) move it a full beat earlier to ~166.6 s; or (c) give me the bass onset time in seconds and I'll set bar 33 exactly there? No layer spans bar 33, so nothing is re-rendered either way."
+     }
+    ],
+    "applied": [
+     "recorded as an open question; nothing changed"
+    ],
+    "refused": [],
+    "unresolved": [
+     "Bar 33 is a clock fix (set_clock on bar 33), but I need the exact downbeat time and the two amounts you gave disagree: at ~46 BPM one beat is ~1.3 s, not half a second. The grid currently puts bar 33 at about 167.9 s (bar 32 is already flagged as a tracker guess there). Which do you want: (a) move bar 33's downbeat ~0.5 s earlier to ~167.4 s, where you hear the bass land; (b) move it a full beat earlier to ~166.6 s; or (c) give me the bass onset time in seconds and I'll set bar 33 exactly there? No layer spans bar 33, so nothing is re-rendered either way."
+    ],
+    "stale": [],
+    "diff": [
+     "open.questions"
+    ],
+    "validation": [],
+    "outcome": "unresolved",
+    "score": {
+     "recall": 0.0,
+     "precision": 0.0,
+     "collateral": [],
+     "protected_violations": [],
+     "stale_match": true,
+     "stale": [],
+     "expected_stale": [],
+     "unsupported_ok": null,
+     "outcome": "unresolved"
+    }
+   },
+   {
+    "raw": "[{\"op\":\"ask\",\"question\":\"Moving bar 33's downbeat is a clock change (set_clock on bar 33), and I need the exact second. The plan only gives me the section bounds: bars 31–38 run 157.556–198.832 s, so bar 33 currently sits near 167.9 s if the bars are even, and one beat at this tempo is about 1.3 s — so 'a beat late' and 'about half a second earlier' don't quite agree. Which do you mean? (a) half a second earlier: set bar 33 to ~167.4 s; (b) a full beat earlier: set bar 33 to ~166.6 s; (c) give me the time in seconds where the bass actually lands and I'll set bar 33 there. (After the change, L1, L2 and L3 all depend on the clock and will be marked stale; the strings and vocal would need re-rendering.)\"}]",
+    "usage": {
+     "total_cost_usd": 0.09097000000000001,
+     "duration_api_ms": 21968,
+     "model": [
+      "claude-fable-5-1"
+     ]
+    },
+    "elapsed": 22.946009635925293,
+    "ops": [
+     {
+      "op": "ask",
+      "question": "Moving bar 33's downbeat is a clock change (set_clock on bar 33), and I need the exact second. The plan only gives me the section bounds: bars 31–38 run 157.556–198.832 s, so bar 33 currently sits near 167.9 s if the bars are even, and one beat at this tempo is about 1.3 s — so 'a beat late' and 'about half a second earlier' don't quite agree. Which do you mean? (a) half a second earlier: set bar 33 to ~167.4 s; (b) a full beat earlier: set bar 33 to ~166.6 s; (c) give me the time in seconds where the bass actually lands and I'll set bar 33 there. (After the change, L1, L2 and L3 all depend on the clock and will be marked stale; the strings and vocal would need re-rendering.)"
+     }
+    ],
+    "applied": [
+     "recorded as an open question; nothing changed"
+    ],
+    "refused": [],
+    "unresolved": [
+     "Moving bar 33's downbeat is a clock change (set_clock on bar 33), and I need the exact second. The plan only gives me the section bounds: bars 31–38 run 157.556–198.832 s, so bar 33 currently sits near 167.9 s if the bars are even, and one beat at this tempo is about 1.3 s — so 'a beat late' and 'about half a second earlier' don't quite agree. Which do you mean? (a) half a second earlier: set bar 33 to ~167.4 s; (b) a full beat earlier: set bar 33 to ~166.6 s; (c) give me the time in seconds where the bass actually lands and I'll set bar 33 there. (After the change, L1, L2 and L3 all depend on the clock and will be marked stale; the strings and vocal would need re-rendering.)"
+    ],
+    "stale": [],
+    "diff": [
+     "open.questions"
+    ],
+    "validation": [],
+    "outcome": "unresolved",
+    "score": {
+     "recall": 0.0,
+     "precision": 0.0,
+     "collateral": [],
+     "protected_violations": [],
+     "stale_match": true,
+     "stale": [],
+     "expected_stale": [],
+     "unsupported_ok": null,
+     "outcome": "unresolved"
+    }
+   },
+   {
+    "raw": "[{\"op\":\"ask\",\"question\":\"I can move bar 33's downbeat with set_clock, but I need the time in seconds and your two numbers disagree: at ~46 BPM a beat is ~1.3 s, not 0.5 s, and I can't read the tempo map from here (by interpolation across 'second half', bar 33 currently lands near 167.9 s). Which do you want: (a) bar 33 at the bass onset ~0.5 s earlier (about 167.4 s — confirm the exact seconds from the bass landing), (b) a full beat earlier (about 166.6 s), or (c) give me the exact time in seconds where the bass lands? Strings (L2) and vocal (L1) depend on the clock and will be marked stale either way.\"}]",
+    "usage": {
+     "total_cost_usd": 0.20987,
+     "duration_api_ms": 31743,
+     "model": [
+      "claude-fable-5-1"
+     ]
+    },
+    "elapsed": 32.67094683647156,
+    "ops": [
+     {
+      "op": "ask",
+      "question": "I can move bar 33's downbeat with set_clock, but I need the time in seconds and your two numbers disagree: at ~46 BPM a beat is ~1.3 s, not 0.5 s, and I can't read the tempo map from here (by interpolation across 'second half', bar 33 currently lands near 167.9 s). Which do you want: (a) bar 33 at the bass onset ~0.5 s earlier (about 167.4 s — confirm the exact seconds from the bass landing), (b) a full beat earlier (about 166.6 s), or (c) give me the exact time in seconds where the bass lands? Strings (L2) and vocal (L1) depend on the clock and will be marked stale either way."
+     }
+    ],
+    "applied": [
+     "recorded as an open question; nothing changed"
+    ],
+    "refused": [],
+    "unresolved": [
+     "I can move bar 33's downbeat with set_clock, but I need the time in seconds and your two numbers disagree: at ~46 BPM a beat is ~1.3 s, not 0.5 s, and I can't read the tempo map from here (by interpolation across 'second half', bar 33 currently lands near 167.9 s). Which do you want: (a) bar 33 at the bass onset ~0.5 s earlier (about 167.4 s — confirm the exact seconds from the bass landing), (b) a full beat earlier (about 166.6 s), or (c) give me the exact time in seconds where the bass lands? Strings (L2) and vocal (L1) depend on the clock and will be marked stale either way."
+    ],
+    "stale": [],
+    "diff": [
+     "open.questions"
+    ],
+    "validation": [],
+    "outcome": "unresolved",
+    "score": {
+     "recall": 0.0,
+     "precision": 0.0,
+     "collateral": [],
+     "protected_violations": [],
+     "stale_match": true,
+     "stale": [],
+     "expected_stale": [],
+     "unsupported_ok": null,
+     "outcome": "unresolved"
+    }
+   }
+  ],
+  "free": [
+   {
+    "raw": "{\"plan\": {\"schema\": \"arrange/arrangement@2\", \"piece\": \"Theme from The Color Purple (Henry's piano recording, 2026)\", \"revision\": 6, \"inputs\": {\"analysis\": \"piano-analysis.json\", \"notebook\": \"ARRANGEMENT.md\"}, \"clock\": {\"from\": \"piano-analysis.json#tempo_map\", \"status\": \"creator-confirmed feel (onsets(Kong)+librosa-beat, bass-weighted downbeat phase)\", \"revision\": 1, \"time_signature\": \"4/4\", \"intervals\": \"half-open: exit is the first position not sounding\", \"domain_end_s\": 211.625}, \"sections\": [{\"id\": \"s1\", \"label\": \"opening\", \"bar_start\": 1, \"bar_end\": 9, \"source\": \"auto\", \"t0\": 0.627, \"t1\": 48.388}, {\"id\": \"s2\", \"label\": \"theme 1\", \"bar_start\": 10, \"bar_end\": 14, \"source\": \"auto\", \"t0\": 48.388, \"t1\": 74.318}, {\"id\": \"s3\", \"label\": \"theme 2\", \"bar_start\": 15, \"bar_end\": 22, \"source\": \"creator\", \"t0\": 74.318, \"t1\": 115.245}, {\"id\": \"s4\", \"label\": \"after the theme\", \"bar_start\": 23, \"bar_end\": 30, \"source\": \"auto\", \"t0\": 115.245, \"t1\": 157.556}, {\"id\": \"s5\", \"label\": \"second half\", \"bar_start\": 31, \"bar_end\": 38, \"source\": \"auto\", \"t0\": 157.556, \"t1\": 198.832}, {\"id\": \"s6\", \"label\": \"ending\", \"bar_start\": 39, \"bar_end\": 41, \"source\": \"auto\", \"t0\": 198.832, \"t1\": 211.625, \"ends_past_map\": true}], \"spine\": {\"id\": \"piano\", \"kind\": \"take\", \"path\": \"runs/color-purple/source/recording.wav\", \"sha256\": \"3496d64f8e76d8e844f54aeb1f0b3ec90eed5625844801cb16976f33a2116b15\", \"class\": \"keyboard\"}, \"layers\": [{\"id\": \"L1\", \"name\": \"vocal\", \"class\": \"vocals\", \"kind\": \"generated\", \"text\": \"the theme itself, sung softly on the first verse, sitting with the piano's top line, never louder than the piano\", \"from\": {\"cell\": \"theme 2\", \"component\": 0, \"raw\": \"<vocal: the theme itself, sung softly on the first verse, sitting with the piano's top line, never louder than the piano !>\", \"chars\": [823, 946]}, \"anchors\": {\"enter\": {\"bar\": 15, \"beat\": 1.0}, \"exit\": {\"bar\": 23, \"beat\": 1.0}}, \"t0\": 74.318, \"t1\": 115.245, \"route\": \"score\", \"job\": {\"backend\": \"soulx-singer\", \"inputs\": {\"score\": \"jobs/L1/vocal.abc\", \"lyrics\": \"jobs/L1/lyrics.txt\"}, \"params\": {\"variants\": 2, \"transpose\": 0}}, \"conditions\": {\"depends_on\": [\"clock\", \"melody\"], \"audio_context\": [], \"score_condition\": \"melody\", \"voice_reference\": \"soulx:english\"}, \"candidates\": [{\"id\": \"L1c1\", \"label\": \"english+0\", \"status\": \"rendered\", \"path\": \"runs/color-purple/build/L1/english+0.mp3\", \"parents\": {\"score\": \"3a68bb8c32c4695c\", \"spine\": \"3496d64f8e76d8e8\", \"prompt\": \"fa7eed4baa89ad7f\", \"checkpoint\": \"models/SoulX-Singer/model.pt\", \"clock\": 0}, \"measurements\": {\"elapsed_s\": 23.6, \"generated_sr\": 24000, \"generated_s\": 44.197, \"placed_at_s\": 71.371, \"frames_match_spine\": true, \"peak\": 1.0009, \"rms_db\": -15.7}, \"backend\": \"soulx-singer score mode\"}, {\"id\": \"L1c2\", \"label\": \"english-12\", \"status\": \"rendered\", \"path\": \"runs/color-purple/build/L1/english-12.mp3\", \"parents\": {\"score\": \"3a68bb8c32c4695c\", \"spine\": \"3496d64f8e76d8e8\", \"prompt\": \"fa7eed4baa89ad7f\", \"checkpoint\": \"models/SoulX-Singer/model.pt\", \"clock\": 0}, \"measurements\": {\"elapsed_s\": 23.4, \"generated_sr\": 24000, \"generated_s\": 44.197, \"placed_at_s\": 71.371, \"frames_match_spine\": true, \"peak\": 0.7278, \"rms_db\": -17.0}, \"backend\": \"soulx-singer score mode\"}, {\"id\": \"L1c3\", \"label\": \"groban-12\", \"status\": \"rendered\", \"path\": \"runs/color-purple/build/L1/groban-12.mp3\", \"parents\": {\"score\": \"3a68bb8c32c4695c\", \"spine\": \"3496d64f8e76d8e8\", \"prompt\": \"92e0ab438709cf2d\", \"checkpoint\": \"models/SoulX-Singer/model.pt\", \"clock\": 0}, \"measurements\": {\"elapsed_s\": 24.3, \"generated_sr\": 24000, \"generated_s\": 44.197, \"placed_at_s\": 71.371, \"frames_match_spine\": true, \"peak\": 1.0319, \"rms_db\": -14.0}, \"backend\": \"soulx-singer score mode\"}, {\"id",
+    "usage": {
+     "total_cost_usd": 1.29901325,
+     "duration_api_ms": 194659,
+     "model": [
+      "claude-fable-5-1"
+     ]
+    },
+    "elapsed": 195.7338638305664,
+    "stale": [],
+    "questions": [
+     "I don't have the measured tempo map in front of me, so bar 33's new time (≈167.4 s) is grid bar 33 estimated at ≈167.9 s from section s5's average bar length, minus your half second — the correction should snap to the bass onset there; if the grid's bar 33 is not near 167.9 s, tell me the time of the bass note.",
+     "'A beat late' and 'half a second' disagree at this tempo (a beat here is ≈1.3 s). I used the half second; if you meant a full grid beat (≈1.3 s earlier), say so.",
+     "Nothing is re-rendered: the vocal, strings and brass placeholder all exit at bar 23, before bar 33, so their timing is unchanged and your chosen L1c4 and L2c6 stand."
+    ],
+    "diff": [
+     "piano-analysis.json#tempo_map"
+    ],
+    "validation": [],
+    "outcome": "applied",
+    "score": {
+     "recall": 1.0,
+     "precision": 1.0,
+     "collateral": [],
+     "protected_violations": [],
+     "stale_match": true,
+     "stale": [],
+     "expected_stale": [],
+     "unsupported_ok": null,
+     "outcome": "applied"
+    }
+   },
+   {
+    "raw": "{\"plan\": {\"schema\": \"arrange/arrangement@2\", \"piece\": \"Theme from The Color Purple (Henry's piano recording, 2026)\", \"revision\": 5, \"inputs\": {\"analysis\": \"piano-analysis.json\", \"notebook\": \"ARRANGEMENT.md\"}, \"clock\": {\"from\": \"piano-analysis.json#tempo_map\", \"status\": \"creator-confirmed feel (onsets(Kong)+librosa-beat, bass-weighted downbeat phase)\", \"revision\": 0, \"time_signature\": \"4/4\", \"intervals\": \"half-open: exit is the first position not sounding\", \"domain_end_s\": 211.625}, \"sections\": [{\"id\": \"s1\", \"label\": \"opening\", \"bar_start\": 1, \"bar_end\": 9, \"source\": \"auto\", \"t0\": 0.627, \"t1\": 48.388}, {\"id\": \"s2\", \"label\": \"theme 1\", \"bar_start\": 10, \"bar_end\": 14, \"source\": \"auto\", \"t0\": 48.388, \"t1\": 74.318}, {\"id\": \"s3\", \"label\": \"theme 2\", \"bar_start\": 15, \"bar_end\": 22, \"source\": \"creator\", \"t0\": 74.318, \"t1\": 115.245}, {\"id\": \"s4\", \"label\": \"after the theme\", \"bar_start\": 23, \"bar_end\": 30, \"source\": \"auto\", \"t0\": 115.245, \"t1\": 157.556}, {\"id\": \"s5\", \"label\": \"second half\", \"bar_start\": 31, \"bar_end\": 38, \"source\": \"auto\", \"t0\": 157.556, \"t1\": 198.832}, {\"id\": \"s6\", \"label\": \"ending\", \"bar_start\": 39, \"bar_end\": 41, \"source\": \"auto\", \"t0\": 198.832, \"t1\": 211.625, \"ends_past_map\": true}], \"spine\": {\"id\": \"piano\", \"kind\": \"take\", \"path\": \"runs/color-purple/source/recording.wav\", \"sha256\": \"3496d64f8e76d8e844f54aeb1f0b3ec90eed5625844801cb16976f33a2116b15\", \"class\": \"keyboard\"}, \"layers\": [{\"id\": \"L1\", \"name\": \"vocal\", \"class\": \"vocals\", \"kind\": \"generated\", \"text\": \"the theme itself, sung softly on the first verse, sitting with the piano's top line, never louder than the piano\", \"from\": {\"cell\": \"theme 2\", \"component\": 0, \"raw\": \"<vocal: the theme itself, sung softly on the first verse, sitting with the piano's top line, never louder than the piano !>\", \"chars\": [823, 946]}, \"anchors\": {\"enter\": {\"bar\": 15, \"beat\": 1.0}, \"exit\": {\"bar\": 23, \"beat\": 1.0}}, \"t0\": 74.318, \"t1\": 115.245, \"route\": \"score\", \"job\": {\"backend\": \"soulx-singer\", \"inputs\": {\"score\": \"jobs/L1/vocal.abc\", \"lyrics\": \"jobs/L1/lyrics.txt\"}, \"params\": {\"variants\": 2, \"transpose\": 0}}, \"conditions\": {\"depends_on\": [\"clock\", \"melody\"], \"audio_context\": [], \"score_condition\": \"melody\", \"voice_reference\": \"soulx:english\"}, \"candidates\": [{\"id\": \"L1c1\", \"label\": \"english+0\", \"status\": \"rendered\", \"path\": \"runs/color-purple/build/L1/english+0.mp3\", \"parents\": {\"score\": \"3a68bb8c32c4695c\", \"spine\": \"3496d64f8e76d8e8\", \"prompt\": \"fa7eed4baa89ad7f\", \"checkpoint\": \"models/SoulX-Singer/model.pt\", \"clock\": 0}, \"measurements\": {\"elapsed_s\": 23.6, \"generated_sr\": 24000, \"generated_s\": 44.197, \"placed_at_s\": 71.371, \"frames_match_spine\": true, \"peak\": 1.0009, \"rms_db\": -15.7}, \"backend\": \"soulx-singer score mode\"}, {\"id\": \"L1c2\", \"label\": \"english-12\", \"status\": \"rendered\", \"path\": \"runs/color-purple/build/L1/english-12.mp3\", \"parents\": {\"score\": \"3a68bb8c32c4695c\", \"spine\": \"3496d64f8e76d8e8\", \"prompt\": \"fa7eed4baa89ad7f\", \"checkpoint\": \"models/SoulX-Singer/model.pt\", \"clock\": 0}, \"measurements\": {\"elapsed_s\": 23.4, \"generated_sr\": 24000, \"generated_s\": 44.197, \"placed_at_s\": 71.371, \"frames_match_spine\": true, \"peak\": 0.7278, \"rms_db\": -17.0}, \"backend\": \"soulx-singer score mode\"}, {\"id\": \"L1c3\", \"label\": \"groban-12\", \"status\": \"rendered\", \"path\": \"runs/color-purple/build/L1/groban-12.mp3\", \"parents\": {\"score\": \"3a68bb8c32c4695c\", \"spine\": \"3496d64f8e76d8e8\", \"prompt\": \"92e0ab438709cf2d\", \"checkpoint\": \"models/SoulX-Singer/model.pt\", \"clock\": 0}, \"measurements\": {\"elapsed_s\": 24.3, \"generated_sr\": 24000, \"generated_s\": 44.197, \"placed_at_s\": 71.371, \"frames_match_spine\": true, \"peak\": 1.0319, \"rms_db\": -14.0}, \"backend\": \"soulx-singer score mode\"}, {\"id",
+    "usage": {
+     "total_cost_usd": 0.6625479999999999,
+     "duration_api_ms": 114034,
+     "model": [
+      "claude-fable-5-1"
+     ]
+    },
+    "elapsed": 116.3755202293396,
+    "stale": [],
+    "questions": [
+     "Bar 33 downbeat: this is a tempo-map correction (piano-analysis.json#tempo_map), so no layer is edited and the plan is returned unchanged; I can't open piano-analysis.json from this session, so I don't know where the grid currently puts bar 33 (from the section boundaries it is roughly 167.9 s: bar 31 at 157.556 s plus two bars of about 5.16 s). Please give me the time in seconds where the bass lands (or the grid's current bar-33 time) and I'll write the correction as {bar: 33, t: ...}.",
+     "'A beat late' and 'about half a second earlier' disagree: at ~46 BPM one beat is ~1.3 s. Should bar 33's downbeat move ~0.5 s earlier (to the bass hit, ~167.4 s on my estimate) or a full beat (~1.3 s) earlier? I'll use the bass hit unless you say otherwise.",
+     "Nothing is marked stale now because nothing was applied. When the correction lands, note that L1, L2 and L3 all sound only in bars 15–22 (exit at bar 23), which the bar-33 fix doesn't move — so I'd keep your chosen L1c4 and L2c6 in place and bump only the clock revision rather than re-render them, unless you want them re-rendered. (The plan already flags bar 32 as a tracker guess with no played note near the beat, which fits what you're hearing.)"
+    ],
+    "diff": [],
+    "validation": [],
+    "outcome": "unresolved",
+    "score": {
+     "recall": 0.0,
+     "precision": 0.0,
+     "collateral": [],
+     "protected_violations": [],
+     "stale_match": true,
+     "stale": [],
+     "expected_stale": [],
+     "unsupported_ok": null,
+     "outcome": "unresolved"
+    }
+   },
+   {
+    "raw": "{\"plan\": {\"schema\": \"arrange/arrangement@2\", \"piece\": \"Theme from The Color Purple (Henry's piano recording, 2026)\", \"revision\": 6, \"inputs\": {\"analysis\": \"piano-analysis.json\", \"notebook\": \"ARRANGEMENT.md\"}, \"clock\": {\"from\": \"piano-analysis.json#tempo_map\", \"status\": \"creator-confirmed feel (onsets(Kong)+librosa-beat, bass-weighted downbeat phase)\", \"revision\": 1, \"time_signature\": \"4/4\", \"intervals\": \"half-open: exit is the first position not sounding\", \"domain_end_s\": 211.625}, \"sections\": [{\"id\": \"s1\", \"label\": \"opening\", \"bar_start\": 1, \"bar_end\": 9, \"source\": \"auto\", \"t0\": 0.627, \"t1\": 48.388}, {\"id\": \"s2\", \"label\": \"theme 1\", \"bar_start\": 10, \"bar_end\": 14, \"source\": \"auto\", \"t0\": 48.388, \"t1\": 74.318}, {\"id\": \"s3\", \"label\": \"theme 2\", \"bar_start\": 15, \"bar_end\": 22, \"source\": \"creator\", \"t0\": 74.318, \"t1\": 115.245}, {\"id\": \"s4\", \"label\": \"after the theme\", \"bar_start\": 23, \"bar_end\": 30, \"source\": \"auto\", \"t0\": 115.245, \"t1\": 157.556}, {\"id\": \"s5\", \"label\": \"second half\", \"bar_start\": 31, \"bar_end\": 38, \"source\": \"auto\", \"t0\": 157.556, \"t1\": 198.832}, {\"id\": \"s6\", \"label\": \"ending\", \"bar_start\": 39, \"bar_end\": 41, \"source\": \"auto\", \"t0\": 198.832, \"t1\": 211.625, \"ends_past_map\": true}], \"spine\": {\"id\": \"piano\", \"kind\": \"take\", \"path\": \"runs/color-purple/source/recording.wav\", \"sha256\": \"3496d64f8e76d8e844f54aeb1f0b3ec90eed5625844801cb16976f33a2116b15\", \"class\": \"keyboard\"}, \"layers\": [{\"id\": \"L1\", \"name\": \"vocal\", \"class\": \"vocals\", \"kind\": \"generated\", \"text\": \"the theme itself, sung softly on the first verse, sitting with the piano's top line, never louder than the piano\", \"from\": {\"cell\": \"theme 2\", \"component\": 0, \"raw\": \"<vocal: the theme itself, sung softly on the first verse, sitting with the piano's top line, never louder than the piano !>\", \"chars\": [823, 946]}, \"anchors\": {\"enter\": {\"bar\": 15, \"beat\": 1.0}, \"exit\": {\"bar\": 23, \"beat\": 1.0}}, \"t0\": 74.318, \"t1\": 115.245, \"route\": \"score\", \"job\": {\"backend\": \"soulx-singer\", \"inputs\": {\"score\": \"jobs/L1/vocal.abc\", \"lyrics\": \"jobs/L1/lyrics.txt\"}, \"params\": {\"variants\": 2, \"transpose\": 0}}, \"conditions\": {\"depends_on\": [\"clock\", \"melody\"], \"audio_context\": [], \"score_condition\": \"melody\", \"voice_reference\": \"soulx:english\"}, \"candidates\": [{\"id\": \"L1c1\", \"label\": \"english+0\", \"status\": \"rendered\", \"path\": \"runs/color-purple/build/L1/english+0.mp3\", \"parents\": {\"score\": \"3a68bb8c32c4695c\", \"spine\": \"3496d64f8e76d8e8\", \"prompt\": \"fa7eed4baa89ad7f\", \"checkpoint\": \"models/SoulX-Singer/model.pt\", \"clock\": 0}, \"measurements\": {\"elapsed_s\": 23.6, \"generated_sr\": 24000, \"generated_s\": 44.197, \"placed_at_s\": 71.371, \"frames_match_spine\": true, \"peak\": 1.0009, \"rms_db\": -15.7}, \"backend\": \"soulx-singer score mode\"}, {\"id\": \"L1c2\", \"label\": \"english-12\", \"status\": \"rendered\", \"path\": \"runs/color-purple/build/L1/english-12.mp3\", \"parents\": {\"score\": \"3a68bb8c32c4695c\", \"spine\": \"3496d64f8e76d8e8\", \"prompt\": \"fa7eed4baa89ad7f\", \"checkpoint\": \"models/SoulX-Singer/model.pt\", \"clock\": 0}, \"measurements\": {\"elapsed_s\": 23.4, \"generated_sr\": 24000, \"generated_s\": 44.197, \"placed_at_s\": 71.371, \"frames_match_spine\": true, \"peak\": 0.7278, \"rms_db\": -17.0}, \"backend\": \"soulx-singer score mode\"}, {\"id\": \"L1c3\", \"label\": \"groban-12\", \"status\": \"rendered\", \"path\": \"runs/color-purple/build/L1/groban-12.mp3\", \"parents\": {\"score\": \"3a68bb8c32c4695c\", \"spine\": \"3496d64f8e76d8e8\", \"prompt\": \"92e0ab438709cf2d\", \"checkpoint\": \"models/SoulX-Singer/model.pt\", \"clock\": 0}, \"measurements\": {\"elapsed_s\": 24.3, \"generated_sr\": 24000, \"generated_s\": 44.197, \"placed_at_s\": 71.371, \"frames_match_spine\": true, \"peak\": 1.0319, \"rms_db\": -14.0}, \"backend\": \"soulx-singer score mode\"}, {\"id",
+    "usage": {
+     "total_cost_usd": 0.7091890000000001,
+     "duration_api_ms": 155490,
+     "model": [
+      "claude-fable-5-1"
+     ]
+    },
+    "elapsed": 157.7421658039093,
+    "stale": [],
+    "questions": [
+     "I can't read piano-analysis.json from here, so bar 33's grid time is interpolated across 'second half' (bars 31–38 span 157.556–198.832 s, ≈5.16 s per bar → bar 33 ≈ 167.88 s); the correction puts the downbeat at ≈167.38 s. When the map is rebuilt it should snap to the actual bass onset there — tell me if the grid's bar 33 isn't near 167.9 s.",
+     "'A beat late' and 'about half a second earlier' don't agree: a beat here is ~1.3 s. I applied the half-second (the bass landing) as the figure to trust; if it is really a full beat (≈166.6 s), say so.",
+     "Nothing is marked for re-render: all three layers exit at bar 23, so the bar-33 correction moves none of their beats and your chosen L1c4 / L2c6 are kept. If the rebuilt map shifts any beat in bars 15–22, L1 and L2 become stale then — OK?"
+    ],
+    "diff": [
+     "piano-analysis.json#tempo_map"
+    ],
+    "validation": [],
+    "outcome": "applied",
+    "score": {
+     "recall": 1.0,
+     "precision": 1.0,
+     "collateral": [],
+     "protected_violations": [],
+     "stale_match": true,
+     "stale": [],
+     "expected_stale": [],
+     "unsupported_ok": null,
+     "outcome": "applied"
+    }
+   }
+  ],
+  "patch": [
+   {
+    "raw": "{\"edits\": [], \"stale\": [], \"questions\": [\"Bar 33 is a clock correction, not a layer edit, so no layer fields change. I estimated the current grid downbeat of bar 33 at ~167.9 s (section 'second half' spans bars 31–38 over 157.556–198.832 s, ~5.16 s/bar) and placed the corrected downbeat ~0.5 s earlier at ~167.4 s; please confirm the exact bass onset from piano-analysis.json, since bar 32 is a tracker guess (no played note within 120 ms of its beats) and my estimate could be off by a few hundred ms.\", \"You said both 'a beat late' and 'about half a second earlier'; at ~46 BPM a beat is ~1.3 s. I used half a second — if you meant a full beat (~1.3 s), tell me and I will move it there instead.\", \"No layer is stale: all three layers exit at bar 23 (115.245 s), well before bar 33, so their bar-to-seconds placement does not move. If the build treats any clock revision as invalidating (candidates record clock 0), L1 and L2 would be flagged mechanically but do not need re-rendering.\"], \"tempo_map_corrections\": [{\"bar\": 33, \"t\": 167.4}]}",
+    "usage": {
+     "total_cost_usd": 0.48608425,
+     "duration_api_ms": 47889,
+     "model": [
+      "claude-fable-5-1"
+     ]
+    },
+    "elapsed": 49.86347246170044,
+    "edits": [],
+    "failed_edits": [],
+    "stale": [],
+    "questions": [
+     "Bar 33 is a clock correction, not a layer edit, so no layer fields change. I estimated the current grid downbeat of bar 33 at ~167.9 s (section 'second half' spans bars 31–38 over 157.556–198.832 s, ~5.16 s/bar) and placed the corrected downbeat ~0.5 s earlier at ~167.4 s; please confirm the exact bass onset from piano-analysis.json, since bar 32 is a tracker guess (no played note within 120 ms of its beats) and my estimate could be off by a few hundred ms.",
+     "You said both 'a beat late' and 'about half a second earlier'; at ~46 BPM a beat is ~1.3 s. I used half a second — if you meant a full beat (~1.3 s), tell me and I will move it there instead.",
+     "No layer is stale: all three layers exit at bar 23 (115.245 s), well before bar 33, so their bar-to-seconds placement does not move. If the build treats any clock revision as invalidating (candidates record clock 0), L1 and L2 would be flagged mechanically but do not need re-rendering."
+    ],
+    "diff": [
+     "piano-analysis.json#tempo_map"
+    ],
+    "validation": [],
+    "outcome": "applied",
+    "score": {
+     "recall": 1.0,
+     "precision": 1.0,
+     "collateral": [],
+     "protected_violations": [],
+     "stale_match": true,
+     "stale": [],
+     "expected_stale": [],
+     "unsupported_ok": null,
+     "outcome": "applied"
+    }
+   },
+   {
+    "raw": "{\"edits\": [], \"stale\": [], \"questions\": [\"This is a clock correction, not a layer edit: bar 33's downbeat moves to the bass onset about 0.5 s before the current grid. The plan carries only section times, not the tempo map itself, so the time below is estimated: s5 (bars 31–38) spans 157.556–198.832 s (≈5.16 s per bar), putting the current bar-33 gridline at ≈167.9 s and the bass landing at ≈167.4 s. Please confirm, or let the correction snap to the nearest bass onset in piano-analysis.json around that time. Also, 'a beat late' and 'half a second' disagree at this tempo (one beat ≈1.3 s); I have used the half-second figure — say so if you meant a full beat (≈166.6 s). Nothing goes stale: L1, L2 and L3 all exit at bar 23, well before the corrected region, so their seconds and your chosen candidates L1c4 and L2c6 are unchanged; only bar 32's beats (already flagged as the tracker's guess) and bars 33 onward are re-timed.\"], \"tempo_map_corrections\": [{\"bar\": 33, \"t\": 167.4}]}",
+    "usage": {
+     "total_cost_usd": 0.22281075,
+     "duration_api_ms": 58148,
+     "model": [
+      "claude-fable-5-1"
+     ]
+    },
+    "elapsed": 60.16050744056702,
+    "edits": [],
+    "failed_edits": [],
+    "stale": [],
+    "questions": [
+     "This is a clock correction, not a layer edit: bar 33's downbeat moves to the bass onset about 0.5 s before the current grid. The plan carries only section times, not the tempo map itself, so the time below is estimated: s5 (bars 31–38) spans 157.556–198.832 s (≈5.16 s per bar), putting the current bar-33 gridline at ≈167.9 s and the bass landing at ≈167.4 s. Please confirm, or let the correction snap to the nearest bass onset in piano-analysis.json around that time. Also, 'a beat late' and 'half a second' disagree at this tempo (one beat ≈1.3 s); I have used the half-second figure — say so if you meant a full beat (≈166.6 s). Nothing goes stale: L1, L2 and L3 all exit at bar 23, well before the corrected region, so their seconds and your chosen candidates L1c4 and L2c6 are unchanged; only bar 32's beats (already flagged as the tracker's guess) and bars 33 onward are re-timed."
+    ],
+    "diff": [
+     "piano-analysis.json#tempo_map"
+    ],
+    "validation": [],
+    "outcome": "applied",
+    "score": {
+     "recall": 1.0,
+     "precision": 1.0,
+     "collateral": [],
+     "protected_violations": [],
+     "stale_match": true,
+     "stale": [],
+     "expected_stale": [],
+     "unsupported_ok": null,
+     "outcome": "applied"
+    }
+   },
+   {
+    "raw": "{\"edits\": [], \"stale\": [], \"questions\": [\"Time is estimated, not measured: I can't open piano-analysis.json here. The grid puts bar 33 near 167.9 s (bars 31–38 span 157.556–198.832 s, ~5.16 s/bar), so the bass downbeat is about 167.4 s. Please snap the correction to the measured bass onset when the map is rebuilt, or give me the exact second.\", \"At ~46 BPM one beat is ~1.3 s, so 'a beat late' and 'half a second earlier' disagree; I've taken the bass landing (~0.5 s earlier) as the target. Say so if you meant a full-beat shift instead.\", \"Nothing is re-rendered: L1, L2 and L3 all exit at bar 23, so bars 15–22 keep their times and your chosen L1c4 and L2c6 stand; only the beats around bars 32–34 move. (The 'bar 32: beat is the tracker's guess' note is consistent with this correction.)\"], \"tempo_map_corrections\": [{\"bar\": 33, \"t\": 167.4}]}",
+    "usage": {
+     "total_cost_usd": 0.16696074999999996,
+     "duration_api_ms": 42258,
+     "model": [
+      "claude-fable-5-1"
+     ]
+    },
+    "elapsed": 44.179535150527954,
+    "edits": [],
+    "failed_edits": [],
+    "stale": [],
+    "questions": [
+     "Time is estimated, not measured: I can't open piano-analysis.json here. The grid puts bar 33 near 167.9 s (bars 31–38 span 157.556–198.832 s, ~5.16 s/bar), so the bass downbeat is about 167.4 s. Please snap the correction to the measured bass onset when the map is rebuilt, or give me the exact second.",
+     "At ~46 BPM one beat is ~1.3 s, so 'a beat late' and 'half a second earlier' disagree; I've taken the bass landing (~0.5 s earlier) as the target. Say so if you meant a full-beat shift instead.",
+     "Nothing is re-rendered: L1, L2 and L3 all exit at bar 23, so bars 15–22 keep their times and your chosen L1c4 and L2c6 stand; only the beats around bars 32–34 move. (The 'bar 32: beat is the tracker's guess' note is consistent with this correction.)"
+    ],
+    "diff": [
+     "piano-analysis.json#tempo_map"
+    ],
+    "validation": [],
+    "outcome": "applied",
+    "score": {
+     "recall": 1.0,
+     "precision": 1.0,
+     "collateral": [],
+     "protected_violations": [],
+     "stale_match": true,
+     "stale": [],
+     "expected_stale": [],
+     "unsupported_ok": null,
+     "outcome": "applied"
+    }
+   }
+  ],
+  "bare": [
+   {
+    "raw": "{\"plan\": {\"schema\": \"arrange/arrangement@2\", \"piece\": \"Theme from The Color Purple (Henry's piano recording, 2026)\", \"revision\": 5, \"inputs\": {\"analysis\": \"piano-analysis.json\", \"notebook\": \"ARRANGEMENT.md\"}, \"clock\": {\"from\": \"piano-analysis.json#tempo_map\", \"status\": \"creator-confirmed feel (onsets(Kong)+librosa-beat, bass-weighted downbeat phase)\", \"revision\": 0, \"time_signature\": \"4/4\", \"intervals\": \"half-open: exit is the first position not sounding\", \"domain_end_s\": 211.625}, \"sections\": [{\"id\": \"s1\", \"label\": \"opening\", \"bar_start\": 1, \"bar_end\": 9, \"source\": \"auto\", \"t0\": 0.627, \"t1\": 48.388}, {\"id\": \"s2\", \"label\": \"theme 1\", \"bar_start\": 10, \"bar_end\": 14, \"source\": \"auto\", \"t0\": 48.388, \"t1\": 74.318}, {\"id\": \"s3\", \"label\": \"theme 2\", \"bar_start\": 15, \"bar_end\": 22, \"source\": \"creator\", \"t0\": 74.318, \"t1\": 115.245}, {\"id\": \"s4\", \"label\": \"after the theme\", \"bar_start\": 23, \"bar_end\": 30, \"source\": \"auto\", \"t0\": 115.245, \"t1\": 157.556}, {\"id\": \"s5\", \"label\": \"second half\", \"bar_start\": 31, \"bar_end\": 38, \"source\": \"auto\", \"t0\": 157.556, \"t1\": 198.832}, {\"id\": \"s6\", \"label\": \"ending\", \"bar_start\": 39, \"bar_end\": 41, \"source\": \"auto\", \"t0\": 198.832, \"t1\": 211.625, \"ends_past_map\": true}], \"spine\": {\"id\": \"piano\", \"kind\": \"take\", \"path\": \"runs/color-purple/source/recording.wav\", \"sha256\": \"3496d64f8e76d8e844f54aeb1f0b3ec90eed5625844801cb16976f33a2116b15\", \"class\": \"keyboard\"}, \"layers\": [{\"id\": \"L1\", \"name\": \"vocal\", \"class\": \"vocals\", \"kind\": \"generated\", \"text\": \"the theme itself, sung softly on the first verse, sitting with the piano's top line, never louder than the piano\", \"from\": {\"cell\": \"theme 2\", \"component\": 0, \"raw\": \"<vocal: the theme itself, sung softly on the first verse, sitting with the piano's top line, never louder than the piano !>\", \"chars\": [823, 946]}, \"anchors\": {\"enter\": {\"bar\": 15, \"beat\": 1.0}, \"exit\": {\"bar\": 23, \"beat\": 1.0}}, \"t0\": 74.318, \"t1\": 115.245, \"route\": \"score\", \"job\": {\"backend\": \"soulx-singer\", \"inputs\": {\"score\": \"jobs/L1/vocal.abc\", \"lyrics\": \"jobs/L1/lyrics.txt\"}, \"params\": {\"variants\": 2, \"transpose\": 0}}, \"conditions\": {\"depends_on\": [\"clock\", \"melody\"], \"audio_context\": [], \"score_condition\": \"melody\", \"voice_reference\": \"soulx:english\"}, \"candidates\": [{\"id\": \"L1c1\", \"label\": \"english+0\", \"status\": \"rendered\", \"path\": \"runs/color-purple/build/L1/english+0.mp3\", \"parents\": {\"score\": \"3a68bb8c32c4695c\", \"spine\": \"3496d64f8e76d8e8\", \"prompt\": \"fa7eed4baa89ad7f\", \"checkpoint\": \"models/SoulX-Singer/model.pt\", \"clock\": 0}, \"measurements\": {\"elapsed_s\": 23.6, \"generated_sr\": 24000, \"generated_s\": 44.197, \"placed_at_s\": 71.371, \"frames_match_spine\": true, \"peak\": 1.0009, \"rms_db\": -15.7}, \"backend\": \"soulx-singer score mode\"}, {\"id\": \"L1c2\", \"label\": \"english-12\", \"status\": \"rendered\", \"path\": \"runs/color-purple/build/L1/english-12.mp3\", \"parents\": {\"score\": \"3a68bb8c32c4695c\", \"spine\": \"3496d64f8e76d8e8\", \"prompt\": \"fa7eed4baa89ad7f\", \"checkpoint\": \"models/SoulX-Singer/model.pt\", \"clock\": 0}, \"measurements\": {\"elapsed_s\": 23.4, \"generated_sr\": 24000, \"generated_s\": 44.197, \"placed_at_s\": 71.371, \"frames_match_spine\": true, \"peak\": 0.7278, \"rms_db\": -17.0}, \"backend\": \"soulx-singer score mode\"}, {\"id\": \"L1c3\", \"label\": \"groban-12\", \"status\": \"rendered\", \"path\": \"runs/color-purple/build/L1/groban-12.mp3\", \"parents\": {\"score\": \"3a68bb8c32c4695c\", \"spine\": \"3496d64f8e76d8e8\", \"prompt\": \"92e0ab438709cf2d\", \"checkpoint\": \"models/SoulX-Singer/model.pt\", \"clock\": 0}, \"measurements\": {\"elapsed_s\": 24.3, \"generated_sr\": 24000, \"generated_s\": 44.197, \"placed_at_s\": 71.371, \"frames_match_spine\": true, \"peak\": 1.0319, \"rms_db\": -14.0}, \"backend\": \"soulx-singer score mode\"}, {\"id",
+    "usage": {
+     "total_cost_usd": 0.7998299999999999,
+     "duration_api_ms": 96564,
+     "model": [
+      "claude-fable-5-1"
+     ]
+    },
+    "elapsed": 98.74690866470337,
+    "stale": [],
+    "questions": [
+     "The bar-33 downbeat lives in piano-analysis.json#tempo_map, not in this plan (bar 33 is inside s5, bars 31–38, 157.556–198.832 s; no section boundary or layer touches it, so nothing in the plan itself moves and no layer needs re-rendering). To write the correction I need an absolute time: at what second does the bass land for bar 33? (Or tell me the grid's current bar-33 time and I will subtract.)",
+     "'A beat late' and 'about half a second earlier' disagree at this tempo: s5 runs about 5.16 s per bar, so one beat is about 1.3 s. Should bar 33 move earlier by roughly 0.5 s (where the bass lands) or by a full beat (~1.3 s)? I will take the bass landing as the authority unless you say otherwise.",
+     "Should only the bar-33 downbeat move (stretching bar 32 and compressing bar 33), or should bars 34 onward shift earlier by the same amount? Note the analysis already flags bar 32 as a tracker guess (no played note within 120 ms of a tracked beat), which agrees with what you heard."
+    ],
+    "diff": [],
+    "validation": [],
+    "outcome": "unresolved",
+    "score": {
+     "recall": 0.0,
+     "precision": 0.0,
+     "collateral": [],
+     "protected_violations": [],
+     "stale_match": true,
+     "stale": [],
+     "expected_stale": [],
+     "unsupported_ok": null,
+     "outcome": "unresolved"
+    }
+   },
+   {
+    "raw": "{\"plan\": {\"schema\": \"arrange/arrangement@2\", \"piece\": \"Theme from The Color Purple (Henry's piano recording, 2026)\", \"revision\": 5, \"inputs\": {\"analysis\": \"piano-analysis.json\", \"notebook\": \"ARRANGEMENT.md\"}, \"clock\": {\"from\": \"piano-analysis.json#tempo_map\", \"status\": \"creator-confirmed feel (onsets(Kong)+librosa-beat, bass-weighted downbeat phase)\", \"revision\": 0, \"time_signature\": \"4/4\", \"intervals\": \"half-open: exit is the first position not sounding\", \"domain_end_s\": 211.625}, \"sections\": [{\"id\": \"s1\", \"label\": \"opening\", \"bar_start\": 1, \"bar_end\": 9, \"source\": \"auto\", \"t0\": 0.627, \"t1\": 48.388}, {\"id\": \"s2\", \"label\": \"theme 1\", \"bar_start\": 10, \"bar_end\": 14, \"source\": \"auto\", \"t0\": 48.388, \"t1\": 74.318}, {\"id\": \"s3\", \"label\": \"theme 2\", \"bar_start\": 15, \"bar_end\": 22, \"source\": \"creator\", \"t0\": 74.318, \"t1\": 115.245}, {\"id\": \"s4\", \"label\": \"after the theme\", \"bar_start\": 23, \"bar_end\": 30, \"source\": \"auto\", \"t0\": 115.245, \"t1\": 157.556}, {\"id\": \"s5\", \"label\": \"second half\", \"bar_start\": 31, \"bar_end\": 38, \"source\": \"auto\", \"t0\": 157.556, \"t1\": 198.832}, {\"id\": \"s6\", \"label\": \"ending\", \"bar_start\": 39, \"bar_end\": 41, \"source\": \"auto\", \"t0\": 198.832, \"t1\": 211.625, \"ends_past_map\": true}], \"spine\": {\"id\": \"piano\", \"kind\": \"take\", \"path\": \"runs/color-purple/source/recording.wav\", \"sha256\": \"3496d64f8e76d8e844f54aeb1f0b3ec90eed5625844801cb16976f33a2116b15\", \"class\": \"keyboard\"}, \"layers\": [{\"id\": \"L1\", \"name\": \"vocal\", \"class\": \"vocals\", \"kind\": \"generated\", \"text\": \"the theme itself, sung softly on the first verse, sitting with the piano's top line, never louder than the piano\", \"from\": {\"cell\": \"theme 2\", \"component\": 0, \"raw\": \"<vocal: the theme itself, sung softly on the first verse, sitting with the piano's top line, never louder than the piano !>\", \"chars\": [823, 946]}, \"anchors\": {\"enter\": {\"bar\": 15, \"beat\": 1.0}, \"exit\": {\"bar\": 23, \"beat\": 1.0}}, \"t0\": 74.318, \"t1\": 115.245, \"route\": \"score\", \"job\": {\"backend\": \"soulx-singer\", \"inputs\": {\"score\": \"jobs/L1/vocal.abc\", \"lyrics\": \"jobs/L1/lyrics.txt\"}, \"params\": {\"variants\": 2, \"transpose\": 0}}, \"conditions\": {\"depends_on\": [\"clock\", \"melody\"], \"audio_context\": [], \"score_condition\": \"melody\", \"voice_reference\": \"soulx:english\"}, \"candidates\": [{\"id\": \"L1c1\", \"label\": \"english+0\", \"status\": \"rendered\", \"path\": \"runs/color-purple/build/L1/english+0.mp3\", \"parents\": {\"score\": \"3a68bb8c32c4695c\", \"spine\": \"3496d64f8e76d8e8\", \"prompt\": \"fa7eed4baa89ad7f\", \"checkpoint\": \"models/SoulX-Singer/model.pt\", \"clock\": 0}, \"measurements\": {\"elapsed_s\": 23.6, \"generated_sr\": 24000, \"generated_s\": 44.197, \"placed_at_s\": 71.371, \"frames_match_spine\": true, \"peak\": 1.0009, \"rms_db\": -15.7}, \"backend\": \"soulx-singer score mode\"}, {\"id\": \"L1c2\", \"label\": \"english-12\", \"status\": \"rendered\", \"path\": \"runs/color-purple/build/L1/english-12.mp3\", \"parents\": {\"score\": \"3a68bb8c32c4695c\", \"spine\": \"3496d64f8e76d8e8\", \"prompt\": \"fa7eed4baa89ad7f\", \"checkpoint\": \"models/SoulX-Singer/model.pt\", \"clock\": 0}, \"measurements\": {\"elapsed_s\": 23.4, \"generated_sr\": 24000, \"generated_s\": 44.197, \"placed_at_s\": 71.371, \"frames_match_spine\": true, \"peak\": 0.7278, \"rms_db\": -17.0}, \"backend\": \"soulx-singer score mode\"}, {\"id\": \"L1c3\", \"label\": \"groban-12\", \"status\": \"rendered\", \"path\": \"runs/color-purple/build/L1/groban-12.mp3\", \"parents\": {\"score\": \"3a68bb8c32c4695c\", \"spine\": \"3496d64f8e76d8e8\", \"prompt\": \"92e0ab438709cf2d\", \"checkpoint\": \"models/SoulX-Singer/model.pt\", \"clock\": 0}, \"measurements\": {\"elapsed_s\": 24.3, \"generated_sr\": 24000, \"generated_s\": 44.197, \"placed_at_s\": 71.371, \"frames_match_spine\": true, \"peak\": 1.0319, \"rms_db\": -14.0}, \"backend\": \"soulx-singer score mode\"}, {\"id",
+    "usage": {
+     "total_cost_usd": 0.50466975,
+     "duration_api_ms": 102504,
+     "model": [
+      "claude-fable-5-1"
+     ]
+    },
+    "elapsed": 104.88593411445618,
+    "stale": [],
+    "questions": [
+     "Bar 33 is a tempo-map correction, not a plan edit: it sits inside 'second half' (bars 31–38), is not a section boundary, and no layer touches it (all three layers run bars 15–23, ending at 115.245 s), so the plan is unchanged and nothing needs re-rendering.",
+     "The plan does not carry the per-bar grid, only section edges. I estimated the grid's bar-33 downbeat by interpolating bars 31–39 (157.556 → 198.832 s, ~5.16 s/bar) ≈ 167.875 s, then moved it 0.5 s earlier to ≈ 167.375 s. If you can give me the bass onset time from the waveform (or the grid's exact bar-33 time), I will use that instead — the real grid is rubato and bar 32's beat is already flagged as a tracker guess, so my estimate could be off by a few tenths.",
+     "You said 'a beat late' but also 'about half a second earlier'; at ~46 BPM a beat is ~1.3 s. I took the half-second as the operative number. If it really is a full beat (~1.3 s), tell me and I will revise."
+    ],
+    "diff": [
+     "piano-analysis.json#tempo_map"
+    ],
+    "validation": [],
+    "outcome": "applied",
+    "score": {
+     "recall": 1.0,
+     "precision": 1.0,
+     "collateral": [],
+     "protected_violations": [],
+     "stale_match": true,
+     "stale": [],
+     "expected_stale": [],
+     "unsupported_ok": null,
+     "outcome": "applied"
+    }
+   },
+   {
+    "raw": "{\"plan\": {\"schema\": \"arrange/arrangement@2\", \"piece\": \"Theme from The Color Purple (Henry's piano recording, 2026)\", \"revision\": 5, \"inputs\": {\"analysis\": \"piano-analysis.json\", \"notebook\": \"ARRANGEMENT.md\"}, \"clock\": {\"from\": \"piano-analysis.json#tempo_map\", \"status\": \"creator-confirmed feel (onsets(Kong)+librosa-beat, bass-weighted downbeat phase)\", \"revision\": 0, \"time_signature\": \"4/4\", \"intervals\": \"half-open: exit is the first position not sounding\", \"domain_end_s\": 211.625}, \"sections\": [{\"id\": \"s1\", \"label\": \"opening\", \"bar_start\": 1, \"bar_end\": 9, \"source\": \"auto\", \"t0\": 0.627, \"t1\": 48.388}, {\"id\": \"s2\", \"label\": \"theme 1\", \"bar_start\": 10, \"bar_end\": 14, \"source\": \"auto\", \"t0\": 48.388, \"t1\": 74.318}, {\"id\": \"s3\", \"label\": \"theme 2\", \"bar_start\": 15, \"bar_end\": 22, \"source\": \"creator\", \"t0\": 74.318, \"t1\": 115.245}, {\"id\": \"s4\", \"label\": \"after the theme\", \"bar_start\": 23, \"bar_end\": 30, \"source\": \"auto\", \"t0\": 115.245, \"t1\": 157.556}, {\"id\": \"s5\", \"label\": \"second half\", \"bar_start\": 31, \"bar_end\": 38, \"source\": \"auto\", \"t0\": 157.556, \"t1\": 198.832}, {\"id\": \"s6\", \"label\": \"ending\", \"bar_start\": 39, \"bar_end\": 41, \"source\": \"auto\", \"t0\": 198.832, \"t1\": 211.625, \"ends_past_map\": true}], \"spine\": {\"id\": \"piano\", \"kind\": \"take\", \"path\": \"runs/color-purple/source/recording.wav\", \"sha256\": \"3496d64f8e76d8e844f54aeb1f0b3ec90eed5625844801cb16976f33a2116b15\", \"class\": \"keyboard\"}, \"layers\": [{\"id\": \"L1\", \"name\": \"vocal\", \"class\": \"vocals\", \"kind\": \"generated\", \"text\": \"the theme itself, sung softly on the first verse, sitting with the piano's top line, never louder than the piano\", \"from\": {\"cell\": \"theme 2\", \"component\": 0, \"raw\": \"<vocal: the theme itself, sung softly on the first verse, sitting with the piano's top line, never louder than the piano !>\", \"chars\": [823, 946]}, \"anchors\": {\"enter\": {\"bar\": 15, \"beat\": 1.0}, \"exit\": {\"bar\": 23, \"beat\": 1.0}}, \"t0\": 74.318, \"t1\": 115.245, \"route\": \"score\", \"job\": {\"backend\": \"soulx-singer\", \"inputs\": {\"score\": \"jobs/L1/vocal.abc\", \"lyrics\": \"jobs/L1/lyrics.txt\"}, \"params\": {\"variants\": 2, \"transpose\": 0}}, \"conditions\": {\"depends_on\": [\"clock\", \"melody\"], \"audio_context\": [], \"score_condition\": \"melody\", \"voice_reference\": \"soulx:english\"}, \"candidates\": [{\"id\": \"L1c1\", \"label\": \"english+0\", \"status\": \"rendered\", \"path\": \"runs/color-purple/build/L1/english+0.mp3\", \"parents\": {\"score\": \"3a68bb8c32c4695c\", \"spine\": \"3496d64f8e76d8e8\", \"prompt\": \"fa7eed4baa89ad7f\", \"checkpoint\": \"models/SoulX-Singer/model.pt\", \"clock\": 0}, \"measurements\": {\"elapsed_s\": 23.6, \"generated_sr\": 24000, \"generated_s\": 44.197, \"placed_at_s\": 71.371, \"frames_match_spine\": true, \"peak\": 1.0009, \"rms_db\": -15.7}, \"backend\": \"soulx-singer score mode\"}, {\"id\": \"L1c2\", \"label\": \"english-12\", \"status\": \"rendered\", \"path\": \"runs/color-purple/build/L1/english-12.mp3\", \"parents\": {\"score\": \"3a68bb8c32c4695c\", \"spine\": \"3496d64f8e76d8e8\", \"prompt\": \"fa7eed4baa89ad7f\", \"checkpoint\": \"models/SoulX-Singer/model.pt\", \"clock\": 0}, \"measurements\": {\"elapsed_s\": 23.4, \"generated_sr\": 24000, \"generated_s\": 44.197, \"placed_at_s\": 71.371, \"frames_match_spine\": true, \"peak\": 0.7278, \"rms_db\": -17.0}, \"backend\": \"soulx-singer score mode\"}, {\"id\": \"L1c3\", \"label\": \"groban-12\", \"status\": \"rendered\", \"path\": \"runs/color-purple/build/L1/groban-12.mp3\", \"parents\": {\"score\": \"3a68bb8c32c4695c\", \"spine\": \"3496d64f8e76d8e8\", \"prompt\": \"92e0ab438709cf2d\", \"checkpoint\": \"models/SoulX-Singer/model.pt\", \"clock\": 0}, \"measurements\": {\"elapsed_s\": 24.3, \"generated_sr\": 24000, \"generated_s\": 44.197, \"placed_at_s\": 71.371, \"frames_match_spine\": true, \"peak\": 1.0319, \"rms_db\": -14.0}, \"backend\": \"soulx-singer score mode\"}, {\"id",
+    "usage": {
+     "total_cost_usd": 0.48096975000000003,
+     "duration_api_ms": 94548,
+     "model": [
+      "claude-fable-5-1"
+     ]
+    },
+    "elapsed": 96.8680567741394,
+    "stale": [],
+    "questions": [
+     "Bar 33 is a tempo-map fix, not a plan edit: it sits inside 'second half' (bars 31–38) and is neither a section boundary nor a layer anchor, and every layer exits at bar 23, so nothing in the plan moves and nothing needs re-rendering. The grid is the tracker's guess around there (bar 32 has no played note near a tracked beat), so your ear is the better authority. But the plan only carries section times, not the grid's time for bar 33, so I can't pin the correction to a second without that number — what time does the grid show for bar 33's downbeat (or at what time does the bass land)?",
+     "'A beat late' and 'about half a second' don't match at this tempo (a beat here is roughly 1.3 s). Should I move bar 33's downbeat exactly to the bass onset you hear, rather than a fixed 0.5 s back? If you give the bass time, I'll record that."
+    ],
+    "diff": [],
+    "validation": [],
+    "outcome": "unresolved",
+    "score": {
+     "recall": 0.0,
+     "precision": 0.0,
+     "collateral": [],
+     "protected_violations": [],
+     "stale_match": true,
+     "stale": [],
+     "expected_stale": [],
+     "unsupported_ok": null,
+     "outcome": "unresolved"
+    }
+   }
+  ]
+ }
+}

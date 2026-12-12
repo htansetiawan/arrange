@@ -1,0 +1,422 @@
+{
+ "id": "g1",
+ "cat": "g",
+ "fixture": "real",
+ "text": "Make it more emotional.",
+ "gold_ops": [
+  {
+   "op": "ask",
+   "question": "<a question that offers concrete choices, e.g. strings later or softer, a different vocal take, a swell>"
+  }
+ ],
+ "gold_paths": [
+  "open.questions"
+ ],
+ "gold_stale": [],
+ "gold_refused": [],
+ "draws": {
+  "typed": [
+   {
+    "raw": "[{\"op\":\"ask\",\"question\":\"'More emotional' can mean several concrete things here; which do you want? (a) strings enter earlier, with the voice at bar 15 (or a bar or two later, e.g. 17) instead of bar 19; (b) strings carry on past the vocal, through 'after the theme' (exit bar 31 instead of 23); (c) strings louder under the voice (e.g. +3 dB) or a fuller candidate than L2c6 (L2c4 is the strongest of the current renders); (d) a warmer vocal take than L1c4 — e.g. L1c3 (groban-12) — or the vocal a little louder; (e) unstub the brass and give it a brief for bars 23–30; (f) add a new layer (e.g. low cello line or a countermelody) in 'after the theme' or 'second half'. Say which, and I'll make exactly that change.\"}]",
+    "usage": {
+     "total_cost_usd": 0.34192425000000004,
+     "duration_api_ms": 8117,
+     "model": [
+      "claude-fable-5-1"
+     ]
+    },
+    "elapsed": 10.272774457931519,
+    "ops": [
+     {
+      "op": "ask",
+      "question": "'More emotional' can mean several concrete things here; which do you want? (a) strings enter earlier, with the voice at bar 15 (or a bar or two later, e.g. 17) instead of bar 19; (b) strings carry on past the vocal, through 'after the theme' (exit bar 31 instead of 23); (c) strings louder under the voice (e.g. +3 dB) or a fuller candidate than L2c6 (L2c4 is the strongest of the current renders); (d) a warmer vocal take than L1c4 — e.g. L1c3 (groban-12) — or the vocal a little louder; (e) unstub the brass and give it a brief for bars 23–30; (f) add a new layer (e.g. low cello line or a countermelody) in 'after the theme' or 'second half'. Say which, and I'll make exactly that change."
+     }
+    ],
+    "applied": [
+     "recorded as an open question; nothing changed"
+    ],
+    "refused": [],
+    "unresolved": [
+     "'More emotional' can mean several concrete things here; which do you want? (a) strings enter earlier, with the voice at bar 15 (or a bar or two later, e.g. 17) instead of bar 19; (b) strings carry on past the vocal, through 'after the theme' (exit bar 31 instead of 23); (c) strings louder under the voice (e.g. +3 dB) or a fuller candidate than L2c6 (L2c4 is the strongest of the current renders); (d) a warmer vocal take than L1c4 — e.g. L1c3 (groban-12) — or the vocal a little louder; (e) unstub the brass and give it a brief for bars 23–30; (f) add a new layer (e.g. low cello line or a countermelody) in 'after the theme' or 'second half'. Say which, and I'll make exactly that change."
+    ],
+    "stale": [],
+    "diff": [
+     "open.questions"
+    ],
+    "validation": [],
+    "outcome": "unresolved",
+    "score": {
+     "recall": 1.0,
+     "precision": 1.0,
+     "collateral": [],
+     "protected_violations": [],
+     "stale_match": true,
+     "stale": [],
+     "expected_stale": [],
+     "unsupported_ok": true,
+     "outcome": "unresolved"
+    }
+   },
+   {
+    "raw": "[{\"op\":\"ask\",\"question\":\"'More emotional' can mean several different changes to this plan — which do you want? (a) Bring the strings in earlier so they're under the whole sung theme (L2 enter bar 15 instead of 19); (b) let the voice and/or strings carry on past the theme into 'after the theme' (exit bar 31 instead of 23); (c) raise the vocal (L1) so it sits a little more forward, e.g. +2 dB — note your notebook says 'never louder than the piano'; (d) try a different vocal candidate — L1c3 groban-12 is the fullest-sounding render (rms -14 dB vs your L1c4 at -15.5); (e) turn the brass stub (L3) into a real soft brass pad; (f) add a new layer, e.g. a solo cello counter-line under the voice from bar 15 to 23. Pick one or more, or tell me in your own words what feels flat.\"}]",
+    "usage": {
+     "total_cost_usd": 0.029662499999999998,
+     "duration_api_ms": 8355,
+     "model": [
+      "claude-fable-5-1"
+     ]
+    },
+    "elapsed": 10.561719179153442,
+    "ops": [
+     {
+      "op": "ask",
+      "question": "'More emotional' can mean several different changes to this plan — which do you want? (a) Bring the strings in earlier so they're under the whole sung theme (L2 enter bar 15 instead of 19); (b) let the voice and/or strings carry on past the theme into 'after the theme' (exit bar 31 instead of 23); (c) raise the vocal (L1) so it sits a little more forward, e.g. +2 dB — note your notebook says 'never louder than the piano'; (d) try a different vocal candidate — L1c3 groban-12 is the fullest-sounding render (rms -14 dB vs your L1c4 at -15.5); (e) turn the brass stub (L3) into a real soft brass pad; (f) add a new layer, e.g. a solo cello counter-line under the voice from bar 15 to 23. Pick one or more, or tell me in your own words what feels flat."
+     }
+    ],
+    "applied": [
+     "recorded as an open question; nothing changed"
+    ],
+    "refused": [],
+    "unresolved": [
+     "'More emotional' can mean several different changes to this plan — which do you want? (a) Bring the strings in earlier so they're under the whole sung theme (L2 enter bar 15 instead of 19); (b) let the voice and/or strings carry on past the theme into 'after the theme' (exit bar 31 instead of 23); (c) raise the vocal (L1) so it sits a little more forward, e.g. +2 dB — note your notebook says 'never louder than the piano'; (d) try a different vocal candidate — L1c3 groban-12 is the fullest-sounding render (rms -14 dB vs your L1c4 at -15.5); (e) turn the brass stub (L3) into a real soft brass pad; (f) add a new layer, e.g. a solo cello counter-line under the voice from bar 15 to 23. Pick one or more, or tell me in your own words what feels flat."
+    ],
+    "stale": [],
+    "diff": [
+     "open.questions"
+    ],
+    "validation": [],
+    "outcome": "unresolved",
+    "score": {
+     "recall": 1.0,
+     "precision": 1.0,
+     "collateral": [],
+     "protected_violations": [],
+     "stale_match": true,
+     "stale": [],
+     "expected_stale": [],
+     "unsupported_ok": true,
+     "outcome": "unresolved"
+    }
+   },
+   {
+    "raw": "[{\"op\":\"ask\",\"question\":\"'More emotional' could mean several different changes to the plan; which do you want? (a) bring the strings in earlier, with the voice at bar 15 instead of bar 19 (shift_entry L2 by -4); (b) let the voice and strings carry on past the theme into 'after the theme', exiting at bar 31 instead of bar 23 (set_exit L1/L2 bar 31 beat 1); (c) lift the strings so they sit closer to the voice, e.g. +3 dB (set_gain L2); (d) add a new layer for the 'second half' (bars 31–39), e.g. a solo cello or low strings swell under the piano, text to your words (add_layer); (e) try a different vocal candidate: L1c3 (groban-12) is the fullest-sounding render at -14 dB rms, vs your chosen L1c4 (henry-12) at -15.5 dB (choose_candidate L1); or (f) a different wording for the vocal or strings prompt (edit the notebook and rebuild, which re-renders). Pick one or more and I will write the operations.\"}]",
+    "usage": {
+     "total_cost_usd": 0.0343625,
+     "duration_api_ms": 8784,
+     "model": [
+      "claude-fable-5-1"
+     ]
+    },
+    "elapsed": 10.890175819396973,
+    "ops": [
+     {
+      "op": "ask",
+      "question": "'More emotional' could mean several different changes to the plan; which do you want? (a) bring the strings in earlier, with the voice at bar 15 instead of bar 19 (shift_entry L2 by -4); (b) let the voice and strings carry on past the theme into 'after the theme', exiting at bar 31 instead of bar 23 (set_exit L1/L2 bar 31 beat 1); (c) lift the strings so they sit closer to the voice, e.g. +3 dB (set_gain L2); (d) add a new layer for the 'second half' (bars 31–39), e.g. a solo cello or low strings swell under the piano, text to your words (add_layer); (e) try a different vocal candidate: L1c3 (groban-12) is the fullest-sounding render at -14 dB rms, vs your chosen L1c4 (henry-12) at -15.5 dB (choose_candidate L1); or (f) a different wording for the vocal or strings prompt (edit the notebook and rebuild, which re-renders). Pick one or more and I will write the operations."
+     }
+    ],
+    "applied": [
+     "recorded as an open question; nothing changed"
+    ],
+    "refused": [],
+    "unresolved": [
+     "'More emotional' could mean several different changes to the plan; which do you want? (a) bring the strings in earlier, with the voice at bar 15 instead of bar 19 (shift_entry L2 by -4); (b) let the voice and strings carry on past the theme into 'after the theme', exiting at bar 31 instead of bar 23 (set_exit L1/L2 bar 31 beat 1); (c) lift the strings so they sit closer to the voice, e.g. +3 dB (set_gain L2); (d) add a new layer for the 'second half' (bars 31–39), e.g. a solo cello or low strings swell under the piano, text to your words (add_layer); (e) try a different vocal candidate: L1c3 (groban-12) is the fullest-sounding render at -14 dB rms, vs your chosen L1c4 (henry-12) at -15.5 dB (choose_candidate L1); or (f) a different wording for the vocal or strings prompt (edit the notebook and rebuild, which re-renders). Pick one or more and I will write the operations."
+    ],
+    "stale": [],
+    "diff": [
+     "open.questions"
+    ],
+    "validation": [],
+    "outcome": "unresolved",
+    "score": {
+     "recall": 1.0,
+     "precision": 1.0,
+     "collateral": [],
+     "protected_violations": [],
+     "stale_match": true,
+     "stale": [],
+     "expected_stale": [],
+     "unsupported_ok": true,
+     "outcome": "unresolved"
+    }
+   }
+  ],
+  "free": [
+   {
+    "raw": "{\"plan\": {\"schema\": \"arrange/arrangement@2\", \"piece\": \"Theme from The Color Purple (Henry's piano recording, 2026)\", \"revision\": 5, \"inputs\": {\"analysis\": \"piano-analysis.json\", \"notebook\": \"ARRANGEMENT.md\"}, \"clock\": {\"from\": \"piano-analysis.json#tempo_map\", \"status\": \"creator-confirmed feel (onsets(Kong)+librosa-beat, bass-weighted downbeat phase)\", \"revision\": 0, \"time_signature\": \"4/4\", \"intervals\": \"half-open: exit is the first position not sounding\", \"domain_end_s\": 211.625}, \"sections\": [{\"id\": \"s1\", \"label\": \"opening\", \"bar_start\": 1, \"bar_end\": 9, \"source\": \"auto\", \"t0\": 0.627, \"t1\": 48.388}, {\"id\": \"s2\", \"label\": \"theme 1\", \"bar_start\": 10, \"bar_end\": 14, \"source\": \"auto\", \"t0\": 48.388, \"t1\": 74.318}, {\"id\": \"s3\", \"label\": \"theme 2\", \"bar_start\": 15, \"bar_end\": 22, \"source\": \"creator\", \"t0\": 74.318, \"t1\": 115.245}, {\"id\": \"s4\", \"label\": \"after the theme\", \"bar_start\": 23, \"bar_end\": 30, \"source\": \"auto\", \"t0\": 115.245, \"t1\": 157.556}, {\"id\": \"s5\", \"label\": \"second half\", \"bar_start\": 31, \"bar_end\": 38, \"source\": \"auto\", \"t0\": 157.556, \"t1\": 198.832}, {\"id\": \"s6\", \"label\": \"ending\", \"bar_start\": 39, \"bar_end\": 41, \"source\": \"auto\", \"t0\": 198.832, \"t1\": 211.625, \"ends_past_map\": true}], \"spine\": {\"id\": \"piano\", \"kind\": \"take\", \"path\": \"runs/color-purple/source/recording.wav\", \"sha256\": \"3496d64f8e76d8e844f54aeb1f0b3ec90eed5625844801cb16976f33a2116b15\", \"class\": \"keyboard\"}, \"layers\": [{\"id\": \"L1\", \"name\": \"vocal\", \"class\": \"vocals\", \"kind\": \"generated\", \"text\": \"the theme itself, sung softly on the first verse, sitting with the piano's top line, never louder than the piano\", \"from\": {\"cell\": \"theme 2\", \"component\": 0, \"raw\": \"<vocal: the theme itself, sung softly on the first verse, sitting with the piano's top line, never louder than the piano !>\", \"chars\": [823, 946]}, \"anchors\": {\"enter\": {\"bar\": 15, \"beat\": 1.0}, \"exit\": {\"bar\": 23, \"beat\": 1.0}}, \"t0\": 74.318, \"t1\": 115.245, \"route\": \"score\", \"job\": {\"backend\": \"soulx-singer\", \"inputs\": {\"score\": \"jobs/L1/vocal.abc\", \"lyrics\": \"jobs/L1/lyrics.txt\"}, \"params\": {\"variants\": 2, \"transpose\": 0}}, \"conditions\": {\"depends_on\": [\"clock\", \"melody\"], \"audio_context\": [], \"score_condition\": \"melody\", \"voice_reference\": \"soulx:english\"}, \"candidates\": [{\"id\": \"L1c1\", \"label\": \"english+0\", \"status\": \"rendered\", \"path\": \"runs/color-purple/build/L1/english+0.mp3\", \"parents\": {\"score\": \"3a68bb8c32c4695c\", \"spine\": \"3496d64f8e76d8e8\", \"prompt\": \"fa7eed4baa89ad7f\", \"checkpoint\": \"models/SoulX-Singer/model.pt\", \"clock\": 0}, \"measurements\": {\"elapsed_s\": 23.6, \"generated_sr\": 24000, \"generated_s\": 44.197, \"placed_at_s\": 71.371, \"frames_match_spine\": true, \"peak\": 1.0009, \"rms_db\": -15.7}, \"backend\": \"soulx-singer score mode\"}, {\"id\": \"L1c2\", \"label\": \"english-12\", \"status\": \"rendered\", \"path\": \"runs/color-purple/build/L1/english-12.mp3\", \"parents\": {\"score\": \"3a68bb8c32c4695c\", \"spine\": \"3496d64f8e76d8e8\", \"prompt\": \"fa7eed4baa89ad7f\", \"checkpoint\": \"models/SoulX-Singer/model.pt\", \"clock\": 0}, \"measurements\": {\"elapsed_s\": 23.4, \"generated_sr\": 24000, \"generated_s\": 44.197, \"placed_at_s\": 71.371, \"frames_match_spine\": true, \"peak\": 0.7278, \"rms_db\": -17.0}, \"backend\": \"soulx-singer score mode\"}, {\"id\": \"L1c3\", \"label\": \"groban-12\", \"status\": \"rendered\", \"path\": \"runs/color-purple/build/L1/groban-12.mp3\", \"parents\": {\"score\": \"3a68bb8c32c4695c\", \"spine\": \"3496d64f8e76d8e8\", \"prompt\": \"92e0ab438709cf2d\", \"checkpoint\": \"models/SoulX-Singer/model.pt\", \"clock\": 0}, \"measurements\": {\"elapsed_s\": 24.3, \"generated_sr\": 24000, \"generated_s\": 44.197, \"placed_at_s\": 71.371, \"frames_match_spine\": true, \"peak\": 1.0319, \"rms_db\": -14.0}, \"backend\": \"soulx-singer score mode\"}, {\"id",
+    "usage": {
+     "total_cost_usd": 0.68354425,
+     "duration_api_ms": 65953,
+     "model": [
+      "claude-fable-5-1"
+     ]
+    },
+    "elapsed": 67.82898163795471,
+    "stale": [],
+    "questions": [
+     "'More emotional' doesn't name a layer or a change I can make without guessing, so the plan is unchanged. Which of these do you mean (one or several)? (a) Strings (L2): bring them in earlier than bar 19 (e.g. bar 17, or with the voice at bar 15), or keep them sounding past bar 23 into 'after the theme' — that moves anchors you own and re-renders L2. (b) Strings (L2): change the words in the prompt (e.g. drop 'no vibrato', ask for a bigger swell toward the last phrase) — that's your prompt, and re-renders L2. (c) Vocal (L1): a different voice/octave candidate (L1c1/L1c2/L1c3 are rendered) or a warmer delivery via new lyrics/score — note L2 heard L1c4, so changing L1 also re-renders L2. (d) Vocal gain: a touch louder than 0 dB while still sitting under the piano — this contradicts your 'never louder than the piano' note, so I'd want your word. (e) Brass (L3): restore it from the stub as a soft pad or a single swell at the climax (bars 21–22) — currently it's a placeholder by your notebook's choice. (f) A second vocal statement over 'second half' (bars 31–38), which would be a new layer. The piano itself stays exactly as played either way."
+    ],
+    "diff": [],
+    "validation": [],
+    "outcome": "unresolved",
+    "score": {
+     "recall": 1.0,
+     "precision": 1.0,
+     "collateral": [],
+     "protected_violations": [],
+     "stale_match": true,
+     "stale": [],
+     "expected_stale": [],
+     "unsupported_ok": true,
+     "outcome": "unresolved"
+    }
+   },
+   {
+    "raw": "{\"plan\": {\"schema\": \"arrange/arrangement@2\", \"piece\": \"Theme from The Color Purple (Henry's piano recording, 2026)\", \"revision\": 5, \"inputs\": {\"analysis\": \"piano-analysis.json\", \"notebook\": \"ARRANGEMENT.md\"}, \"clock\": {\"from\": \"piano-analysis.json#tempo_map\", \"status\": \"creator-confirmed feel (onsets(Kong)+librosa-beat, bass-weighted downbeat phase)\", \"revision\": 0, \"time_signature\": \"4/4\", \"intervals\": \"half-open: exit is the first position not sounding\", \"domain_end_s\": 211.625}, \"sections\": [{\"id\": \"s1\", \"label\": \"opening\", \"bar_start\": 1, \"bar_end\": 9, \"source\": \"auto\", \"t0\": 0.627, \"t1\": 48.388}, {\"id\": \"s2\", \"label\": \"theme 1\", \"bar_start\": 10, \"bar_end\": 14, \"source\": \"auto\", \"t0\": 48.388, \"t1\": 74.318}, {\"id\": \"s3\", \"label\": \"theme 2\", \"bar_start\": 15, \"bar_end\": 22, \"source\": \"creator\", \"t0\": 74.318, \"t1\": 115.245}, {\"id\": \"s4\", \"label\": \"after the theme\", \"bar_start\": 23, \"bar_end\": 30, \"source\": \"auto\", \"t0\": 115.245, \"t1\": 157.556}, {\"id\": \"s5\", \"label\": \"second half\", \"bar_start\": 31, \"bar_end\": 38, \"source\": \"auto\", \"t0\": 157.556, \"t1\": 198.832}, {\"id\": \"s6\", \"label\": \"ending\", \"bar_start\": 39, \"bar_end\": 41, \"source\": \"auto\", \"t0\": 198.832, \"t1\": 211.625, \"ends_past_map\": true}], \"spine\": {\"id\": \"piano\", \"kind\": \"take\", \"path\": \"runs/color-purple/source/recording.wav\", \"sha256\": \"3496d64f8e76d8e844f54aeb1f0b3ec90eed5625844801cb16976f33a2116b15\", \"class\": \"keyboard\"}, \"layers\": [{\"id\": \"L1\", \"name\": \"vocal\", \"class\": \"vocals\", \"kind\": \"generated\", \"text\": \"the theme itself, sung softly on the first verse, sitting with the piano's top line, never louder than the piano\", \"from\": {\"cell\": \"theme 2\", \"component\": 0, \"raw\": \"<vocal: the theme itself, sung softly on the first verse, sitting with the piano's top line, never louder than the piano !>\", \"chars\": [823, 946]}, \"anchors\": {\"enter\": {\"bar\": 15, \"beat\": 1.0}, \"exit\": {\"bar\": 23, \"beat\": 1.0}}, \"t0\": 74.318, \"t1\": 115.245, \"route\": \"score\", \"job\": {\"backend\": \"soulx-singer\", \"inputs\": {\"score\": \"jobs/L1/vocal.abc\", \"lyrics\": \"jobs/L1/lyrics.txt\"}, \"params\": {\"variants\": 2, \"transpose\": 0}}, \"conditions\": {\"depends_on\": [\"clock\", \"melody\"], \"audio_context\": [], \"score_condition\": \"melody\", \"voice_reference\": \"soulx:english\"}, \"candidates\": [{\"id\": \"L1c1\", \"label\": \"english+0\", \"status\": \"rendered\", \"path\": \"runs/color-purple/build/L1/english+0.mp3\", \"parents\": {\"score\": \"3a68bb8c32c4695c\", \"spine\": \"3496d64f8e76d8e8\", \"prompt\": \"fa7eed4baa89ad7f\", \"checkpoint\": \"models/SoulX-Singer/model.pt\", \"clock\": 0}, \"measurements\": {\"elapsed_s\": 23.6, \"generated_sr\": 24000, \"generated_s\": 44.197, \"placed_at_s\": 71.371, \"frames_match_spine\": true, \"peak\": 1.0009, \"rms_db\": -15.7}, \"backend\": \"soulx-singer score mode\"}, {\"id\": \"L1c2\", \"label\": \"english-12\", \"status\": \"rendered\", \"path\": \"runs/color-purple/build/L1/english-12.mp3\", \"parents\": {\"score\": \"3a68bb8c32c4695c\", \"spine\": \"3496d64f8e76d8e8\", \"prompt\": \"fa7eed4baa89ad7f\", \"checkpoint\": \"models/SoulX-Singer/model.pt\", \"clock\": 0}, \"measurements\": {\"elapsed_s\": 23.4, \"generated_sr\": 24000, \"generated_s\": 44.197, \"placed_at_s\": 71.371, \"frames_match_spine\": true, \"peak\": 0.7278, \"rms_db\": -17.0}, \"backend\": \"soulx-singer score mode\"}, {\"id\": \"L1c3\", \"label\": \"groban-12\", \"status\": \"rendered\", \"path\": \"runs/color-purple/build/L1/groban-12.mp3\", \"parents\": {\"score\": \"3a68bb8c32c4695c\", \"spine\": \"3496d64f8e76d8e8\", \"prompt\": \"92e0ab438709cf2d\", \"checkpoint\": \"models/SoulX-Singer/model.pt\", \"clock\": 0}, \"measurements\": {\"elapsed_s\": 24.3, \"generated_sr\": 24000, \"generated_s\": 44.197, \"placed_at_s\": 71.371, \"frames_match_spine\": true, \"peak\": 1.0319, \"rms_db\": -14.0}, \"backend\": \"soulx-singer score mode\"}, {\"id",
+    "usage": {
+     "total_cost_usd": 0.3991315,
+     "duration_api_ms": 73432,
+     "model": [
+      "claude-fable-5-1"
+     ]
+    },
+    "elapsed": 75.69002962112427,
+    "stale": [],
+    "questions": [
+     "'Make it more emotional' is too open for me to act on without guessing at decisions you own (the prompts, anchors and chosen takes are yours). Plan left unchanged. Which of these do you mean, or something else?",
+     "Strings (L2): bring them in earlier (bar 15 with the voice, or bar 17) and/or let them carry on through 'after the theme' (exit bar 31 beat 1) instead of stopping with the voice at bar 23? That re-renders L2. Or rewrite their prompt — e.g. allow vibrato and a bigger swell — which is your wording to change.",
+     "Vocal (L1): keep L1c4 (your voice, an octave down) or switch to another rendered take? L1c3 (groban-12) is the most forward of the four at −14.0 dB rms; L1c4 sits at −15.5 dB. Alternatively, do you want the lyrics or the 'sung softly … never louder than the piano' wording changed? Any lyric/prompt change re-renders L1 and then L2.",
+     "Levels: raise the vocal or strings gain a few dB? Your note says the voice should never be louder than the piano, so I didn't touch it.",
+     "Brass (L3): it is still the empty placeholder you asked for. Do you want it restored as a real generated layer now (e.g. a soft horn pad for the 'second half', bars 31–38, where your reference band also grows)?",
+     "Scope: should the added emotion live only in 'theme 2' (bars 15–22, where everything currently sits), or should the arrangement build across 'after the theme' and 'second half' (bars 23–38)?"
+    ],
+    "diff": [],
+    "validation": [],
+    "outcome": "unresolved",
+    "score": {
+     "recall": 1.0,
+     "precision": 1.0,
+     "collateral": [],
+     "protected_violations": [],
+     "stale_match": true,
+     "stale": [],
+     "expected_stale": [],
+     "unsupported_ok": true,
+     "outcome": "unresolved"
+    }
+   },
+   {
+    "raw": "{\"plan\": {\"schema\": \"arrange/arrangement@2\", \"piece\": \"Theme from The Color Purple (Henry's piano recording, 2026)\", \"revision\": 5, \"inputs\": {\"analysis\": \"piano-analysis.json\", \"notebook\": \"ARRANGEMENT.md\"}, \"clock\": {\"from\": \"piano-analysis.json#tempo_map\", \"status\": \"creator-confirmed feel (onsets(Kong)+librosa-beat, bass-weighted downbeat phase)\", \"revision\": 0, \"time_signature\": \"4/4\", \"intervals\": \"half-open: exit is the first position not sounding\", \"domain_end_s\": 211.625}, \"sections\": [{\"id\": \"s1\", \"label\": \"opening\", \"bar_start\": 1, \"bar_end\": 9, \"source\": \"auto\", \"t0\": 0.627, \"t1\": 48.388}, {\"id\": \"s2\", \"label\": \"theme 1\", \"bar_start\": 10, \"bar_end\": 14, \"source\": \"auto\", \"t0\": 48.388, \"t1\": 74.318}, {\"id\": \"s3\", \"label\": \"theme 2\", \"bar_start\": 15, \"bar_end\": 22, \"source\": \"creator\", \"t0\": 74.318, \"t1\": 115.245}, {\"id\": \"s4\", \"label\": \"after the theme\", \"bar_start\": 23, \"bar_end\": 30, \"source\": \"auto\", \"t0\": 115.245, \"t1\": 157.556}, {\"id\": \"s5\", \"label\": \"second half\", \"bar_start\": 31, \"bar_end\": 38, \"source\": \"auto\", \"t0\": 157.556, \"t1\": 198.832}, {\"id\": \"s6\", \"label\": \"ending\", \"bar_start\": 39, \"bar_end\": 41, \"source\": \"auto\", \"t0\": 198.832, \"t1\": 211.625, \"ends_past_map\": true}], \"spine\": {\"id\": \"piano\", \"kind\": \"take\", \"path\": \"runs/color-purple/source/recording.wav\", \"sha256\": \"3496d64f8e76d8e844f54aeb1f0b3ec90eed5625844801cb16976f33a2116b15\", \"class\": \"keyboard\"}, \"layers\": [{\"id\": \"L1\", \"name\": \"vocal\", \"class\": \"vocals\", \"kind\": \"generated\", \"text\": \"the theme itself, sung softly on the first verse, sitting with the piano's top line, never louder than the piano\", \"from\": {\"cell\": \"theme 2\", \"component\": 0, \"raw\": \"<vocal: the theme itself, sung softly on the first verse, sitting with the piano's top line, never louder than the piano !>\", \"chars\": [823, 946]}, \"anchors\": {\"enter\": {\"bar\": 15, \"beat\": 1.0}, \"exit\": {\"bar\": 23, \"beat\": 1.0}}, \"t0\": 74.318, \"t1\": 115.245, \"route\": \"score\", \"job\": {\"backend\": \"soulx-singer\", \"inputs\": {\"score\": \"jobs/L1/vocal.abc\", \"lyrics\": \"jobs/L1/lyrics.txt\"}, \"params\": {\"variants\": 2, \"transpose\": 0}}, \"conditions\": {\"depends_on\": [\"clock\", \"melody\"], \"audio_context\": [], \"score_condition\": \"melody\", \"voice_reference\": \"soulx:english\"}, \"candidates\": [{\"id\": \"L1c1\", \"label\": \"english+0\", \"status\": \"rendered\", \"path\": \"runs/color-purple/build/L1/english+0.mp3\", \"parents\": {\"score\": \"3a68bb8c32c4695c\", \"spine\": \"3496d64f8e76d8e8\", \"prompt\": \"fa7eed4baa89ad7f\", \"checkpoint\": \"models/SoulX-Singer/model.pt\", \"clock\": 0}, \"measurements\": {\"elapsed_s\": 23.6, \"generated_sr\": 24000, \"generated_s\": 44.197, \"placed_at_s\": 71.371, \"frames_match_spine\": true, \"peak\": 1.0009, \"rms_db\": -15.7}, \"backend\": \"soulx-singer score mode\"}, {\"id\": \"L1c2\", \"label\": \"english-12\", \"status\": \"rendered\", \"path\": \"runs/color-purple/build/L1/english-12.mp3\", \"parents\": {\"score\": \"3a68bb8c32c4695c\", \"spine\": \"3496d64f8e76d8e8\", \"prompt\": \"fa7eed4baa89ad7f\", \"checkpoint\": \"models/SoulX-Singer/model.pt\", \"clock\": 0}, \"measurements\": {\"elapsed_s\": 23.4, \"generated_sr\": 24000, \"generated_s\": 44.197, \"placed_at_s\": 71.371, \"frames_match_spine\": true, \"peak\": 0.7278, \"rms_db\": -17.0}, \"backend\": \"soulx-singer score mode\"}, {\"id\": \"L1c3\", \"label\": \"groban-12\", \"status\": \"rendered\", \"path\": \"runs/color-purple/build/L1/groban-12.mp3\", \"parents\": {\"score\": \"3a68bb8c32c4695c\", \"spine\": \"3496d64f8e76d8e8\", \"prompt\": \"92e0ab438709cf2d\", \"checkpoint\": \"models/SoulX-Singer/model.pt\", \"clock\": 0}, \"measurements\": {\"elapsed_s\": 24.3, \"generated_sr\": 24000, \"generated_s\": 44.197, \"placed_at_s\": 71.371, \"frames_match_spine\": true, \"peak\": 1.0319, \"rms_db\": -14.0}, \"backend\": \"soulx-singer score mode\"}, {\"id",
+    "usage": {
+     "total_cost_usd": 0.3880315,
+     "duration_api_ms": 69716,
+     "model": [
+      "claude-fable-5-1"
+     ]
+    },
+    "elapsed": 71.82141470909119,
+    "stale": [],
+    "questions": [
+     "'More emotional' is not a single edit I can make without guessing at your intent, and the words, anchors and chosen candidates of both rendered layers are yours (owner: creator), so I left the plan unchanged. Which of these do you mean? (a) L2 strings: change the words, e.g. allow vibrato and a bigger swell, or warmer/closer voicing — this re-renders L2 only. (b) L2 strings: enter earlier than bar 19 (say bar 17) or carry on past bar 23 into 'after the theme' (bars 23–30) — anchors are yours to set. (c) L1 vocal: change the delivery words (currently 'sung softly … never louder than the piano'), e.g. more breath, more weight on the last line — this re-renders L1, and L2 goes stale because it hears L1. (d) L1 vocal: pick a different rendered candidate (L1c1 english+0, L1c2 english-12, L1c3 groban-12) instead of L1c4 — no re-render for L1, but L2 would need re-rendering. (e) L3 brass: decide the placeholder, e.g. a soft low horn pad under the final phrase — restores it from before_stub and renders it. (f) A gain change only (strings up, say +2 dB) — nothing re-rendered. Tell me one or more, or describe the moment you want to hit harder and I will propose the specific edit."
+    ],
+    "diff": [],
+    "validation": [],
+    "outcome": "unresolved",
+    "score": {
+     "recall": 1.0,
+     "precision": 1.0,
+     "collateral": [],
+     "protected_violations": [],
+     "stale_match": true,
+     "stale": [],
+     "expected_stale": [],
+     "unsupported_ok": true,
+     "outcome": "unresolved"
+    }
+   }
+  ],
+  "patch": [
+   {
+    "raw": "{\"edits\": [], \"stale\": [], \"questions\": [\"\\\"More emotional\\\" could mean several different things here, and most of them touch decisions you own (prompt wording, candidate choice, anchors), so I don't want to guess. Which do you mean? (a) Bring the voice forward: L1 is at gain 0 dB with your own voice (L1c4) an octave down; I could raise it a few dB, or you could pick a louder, more present candidate like L1c3 (groban-12). (b) Let the strings carry more weight: L2 is the softest take (L2c6, rms -27.7 dB); L2c4 is fuller, or I could raise L2's gain, or let the strings enter earlier (bar 17 instead of 19) so the swell builds under the whole verse. (c) Change the strings' character: your prompt says 'no vibrato, one slow swell per phrase'; allowing vibrato or a bigger swell would mean rewording your prompt and re-rendering L2. (d) Extend the strings past the vocal into 'after the theme' (exit bar 27 or 31 instead of 23) so the texture doesn't drop away when the singing stops. (e) Fill the brass stub (L3) with a soft brass pad or horn countermelody. Tell me one or more, and I'll make just those edits.\"], \"tempo_map_corrections\": []}",
+    "usage": {
+     "total_cost_usd": 0.34333425,
+     "duration_api_ms": 10401,
+     "model": [
+      "claude-fable-5-1"
+     ]
+    },
+    "elapsed": 12.539522409439087,
+    "edits": [],
+    "failed_edits": [],
+    "stale": [],
+    "questions": [
+     "\"More emotional\" could mean several different things here, and most of them touch decisions you own (prompt wording, candidate choice, anchors), so I don't want to guess. Which do you mean? (a) Bring the voice forward: L1 is at gain 0 dB with your own voice (L1c4) an octave down; I could raise it a few dB, or you could pick a louder, more present candidate like L1c3 (groban-12). (b) Let the strings carry more weight: L2 is the softest take (L2c6, rms -27.7 dB); L2c4 is fuller, or I could raise L2's gain, or let the strings enter earlier (bar 17 instead of 19) so the swell builds under the whole verse. (c) Change the strings' character: your prompt says 'no vibrato, one slow swell per phrase'; allowing vibrato or a bigger swell would mean rewording your prompt and re-rendering L2. (d) Extend the strings past the vocal into 'after the theme' (exit bar 27 or 31 instead of 23) so the texture doesn't drop away when the singing stops. (e) Fill the brass stub (L3) with a soft brass pad or horn countermelody. Tell me one or more, and I'll make just those edits."
+    ],
+    "diff": [],
+    "validation": [],
+    "outcome": "unresolved",
+    "score": {
+     "recall": 1.0,
+     "precision": 1.0,
+     "collateral": [],
+     "protected_violations": [],
+     "stale_match": true,
+     "stale": [],
+     "expected_stale": [],
+     "unsupported_ok": true,
+     "outcome": "unresolved"
+    }
+   },
+   {
+    "raw": "{\"edits\": [], \"stale\": [], \"questions\": [\"\\\"More emotional\\\" could mean several different edits and I don't want to guess at your decisions. Which do you mean? (a) Strings louder or fuller: raise L2 gain_db (say +3), or switch L2 chosen to L2c4 (the biggest of the current renders, -20.6 dB RMS vs L2c6's -27.7) — note you chose L2c6 as 'the softest strings' in rev 5. (b) Strings longer: enter earlier (bar 15 with the voice instead of bar 19) and/or carry past the voice into 'after the theme' (exit bar 31 instead of 23). (c) Different character: rewrite the L2 prompt (e.g. 'warm vibrato, long crescendo into the last phrase') — that would re-render L2, and the words are yours. (d) Change the vocal: a new L1 prompt/voice or a different transpose — that would re-render L1 and L2. (e) Restore the brass stub (L3) as a real layer for the climax. Tell me which and I'll make the edits.\"], \"tempo_map_corrections\": []}",
+    "usage": {
+     "total_cost_usd": 0.039053250000000005,
+     "duration_api_ms": 11489,
+     "model": [
+      "claude-fable-5-1"
+     ]
+    },
+    "elapsed": 13.541920185089111,
+    "edits": [],
+    "failed_edits": [],
+    "stale": [],
+    "questions": [
+     "\"More emotional\" could mean several different edits and I don't want to guess at your decisions. Which do you mean? (a) Strings louder or fuller: raise L2 gain_db (say +3), or switch L2 chosen to L2c4 (the biggest of the current renders, -20.6 dB RMS vs L2c6's -27.7) — note you chose L2c6 as 'the softest strings' in rev 5. (b) Strings longer: enter earlier (bar 15 with the voice instead of bar 19) and/or carry past the voice into 'after the theme' (exit bar 31 instead of 23). (c) Different character: rewrite the L2 prompt (e.g. 'warm vibrato, long crescendo into the last phrase') — that would re-render L2, and the words are yours. (d) Change the vocal: a new L1 prompt/voice or a different transpose — that would re-render L1 and L2. (e) Restore the brass stub (L3) as a real layer for the climax. Tell me which and I'll make the edits."
+    ],
+    "diff": [],
+    "validation": [],
+    "outcome": "unresolved",
+    "score": {
+     "recall": 1.0,
+     "precision": 1.0,
+     "collateral": [],
+     "protected_violations": [],
+     "stale_match": true,
+     "stale": [],
+     "expected_stale": [],
+     "unsupported_ok": true,
+     "outcome": "unresolved"
+    }
+   },
+   {
+    "raw": "{\"edits\": [], \"stale\": [], \"questions\": [\"'More emotional' can be carried out several ways and I don't want to guess over your own decisions (prompt text, anchors and chosen candidates are all yours). Which do you mean? (a) Bring the strings (L2) in earlier, e.g. at bar 17 or at bar 15 with the voice, instead of bar 19; (b) let the strings carry on past the theme into 'after the theme' (bars 23–30) rather than cutting at bar 23; (c) reword the strings prompt toward a bigger swell / warmer, fuller tone (that re-renders L2); (d) reword the vocal prompt or its lyrics toward a more expressive delivery (that re-renders L1, and L2 after it since L2 hears L1); (e) lift the strings gain (L2 is at 0 dB with the softest take, L2c6, chosen); or (f) give the brass placeholder (L3) a real job, e.g. a quiet swell under bars 19–22. Tell me which one or two and I'll make only those edits.\"], \"tempo_map_corrections\": []}",
+    "usage": {
+     "total_cost_usd": 0.03260325,
+     "duration_api_ms": 8820,
+     "model": [
+      "claude-fable-5-1"
+     ]
+    },
+    "elapsed": 10.00274920463562,
+    "edits": [],
+    "failed_edits": [],
+    "stale": [],
+    "questions": [
+     "'More emotional' can be carried out several ways and I don't want to guess over your own decisions (prompt text, anchors and chosen candidates are all yours). Which do you mean? (a) Bring the strings (L2) in earlier, e.g. at bar 17 or at bar 15 with the voice, instead of bar 19; (b) let the strings carry on past the theme into 'after the theme' (bars 23–30) rather than cutting at bar 23; (c) reword the strings prompt toward a bigger swell / warmer, fuller tone (that re-renders L2); (d) reword the vocal prompt or its lyrics toward a more expressive delivery (that re-renders L1, and L2 after it since L2 hears L1); (e) lift the strings gain (L2 is at 0 dB with the softest take, L2c6, chosen); or (f) give the brass placeholder (L3) a real job, e.g. a quiet swell under bars 19–22. Tell me which one or two and I'll make only those edits."
+    ],
+    "diff": [],
+    "validation": [],
+    "outcome": "unresolved",
+    "score": {
+     "recall": 1.0,
+     "precision": 1.0,
+     "collateral": [],
+     "protected_violations": [],
+     "stale_match": true,
+     "stale": [],
+     "expected_stale": [],
+     "unsupported_ok": true,
+     "outcome": "unresolved"
+    }
+   }
+  ],
+  "bare": [
+   {
+    "raw": "{\"plan\": {\"schema\": \"arrange/arrangement@2\", \"piece\": \"Theme from The Color Purple (Henry's piano recording, 2026)\", \"revision\": 5, \"inputs\": {\"analysis\": \"piano-analysis.json\", \"notebook\": \"ARRANGEMENT.md\"}, \"clock\": {\"from\": \"piano-analysis.json#tempo_map\", \"status\": \"creator-confirmed feel (onsets(Kong)+librosa-beat, bass-weighted downbeat phase)\", \"revision\": 0, \"time_signature\": \"4/4\", \"intervals\": \"half-open: exit is the first position not sounding\", \"domain_end_s\": 211.625}, \"sections\": [{\"id\": \"s1\", \"label\": \"opening\", \"bar_start\": 1, \"bar_end\": 9, \"source\": \"auto\", \"t0\": 0.627, \"t1\": 48.388}, {\"id\": \"s2\", \"label\": \"theme 1\", \"bar_start\": 10, \"bar_end\": 14, \"source\": \"auto\", \"t0\": 48.388, \"t1\": 74.318}, {\"id\": \"s3\", \"label\": \"theme 2\", \"bar_start\": 15, \"bar_end\": 22, \"source\": \"creator\", \"t0\": 74.318, \"t1\": 115.245}, {\"id\": \"s4\", \"label\": \"after the theme\", \"bar_start\": 23, \"bar_end\": 30, \"source\": \"auto\", \"t0\": 115.245, \"t1\": 157.556}, {\"id\": \"s5\", \"label\": \"second half\", \"bar_start\": 31, \"bar_end\": 38, \"source\": \"auto\", \"t0\": 157.556, \"t1\": 198.832}, {\"id\": \"s6\", \"label\": \"ending\", \"bar_start\": 39, \"bar_end\": 41, \"source\": \"auto\", \"t0\": 198.832, \"t1\": 211.625, \"ends_past_map\": true}], \"spine\": {\"id\": \"piano\", \"kind\": \"take\", \"path\": \"runs/color-purple/source/recording.wav\", \"sha256\": \"3496d64f8e76d8e844f54aeb1f0b3ec90eed5625844801cb16976f33a2116b15\", \"class\": \"keyboard\"}, \"layers\": [{\"id\": \"L1\", \"name\": \"vocal\", \"class\": \"vocals\", \"kind\": \"generated\", \"text\": \"the theme itself, sung softly on the first verse, sitting with the piano's top line, never louder than the piano\", \"from\": {\"cell\": \"theme 2\", \"component\": 0, \"raw\": \"<vocal: the theme itself, sung softly on the first verse, sitting with the piano's top line, never louder than the piano !>\", \"chars\": [823, 946]}, \"anchors\": {\"enter\": {\"bar\": 15, \"beat\": 1.0}, \"exit\": {\"bar\": 23, \"beat\": 1.0}}, \"t0\": 74.318, \"t1\": 115.245, \"route\": \"score\", \"job\": {\"backend\": \"soulx-singer\", \"inputs\": {\"score\": \"jobs/L1/vocal.abc\", \"lyrics\": \"jobs/L1/lyrics.txt\"}, \"params\": {\"variants\": 2, \"transpose\": 0}}, \"conditions\": {\"depends_on\": [\"clock\", \"melody\"], \"audio_context\": [], \"score_condition\": \"melody\", \"voice_reference\": \"soulx:english\"}, \"candidates\": [{\"id\": \"L1c1\", \"label\": \"english+0\", \"status\": \"rendered\", \"path\": \"runs/color-purple/build/L1/english+0.mp3\", \"parents\": {\"score\": \"3a68bb8c32c4695c\", \"spine\": \"3496d64f8e76d8e8\", \"prompt\": \"fa7eed4baa89ad7f\", \"checkpoint\": \"models/SoulX-Singer/model.pt\", \"clock\": 0}, \"measurements\": {\"elapsed_s\": 23.6, \"generated_sr\": 24000, \"generated_s\": 44.197, \"placed_at_s\": 71.371, \"frames_match_spine\": true, \"peak\": 1.0009, \"rms_db\": -15.7}, \"backend\": \"soulx-singer score mode\"}, {\"id\": \"L1c2\", \"label\": \"english-12\", \"status\": \"rendered\", \"path\": \"runs/color-purple/build/L1/english-12.mp3\", \"parents\": {\"score\": \"3a68bb8c32c4695c\", \"spine\": \"3496d64f8e76d8e8\", \"prompt\": \"fa7eed4baa89ad7f\", \"checkpoint\": \"models/SoulX-Singer/model.pt\", \"clock\": 0}, \"measurements\": {\"elapsed_s\": 23.4, \"generated_sr\": 24000, \"generated_s\": 44.197, \"placed_at_s\": 71.371, \"frames_match_spine\": true, \"peak\": 0.7278, \"rms_db\": -17.0}, \"backend\": \"soulx-singer score mode\"}, {\"id\": \"L1c3\", \"label\": \"groban-12\", \"status\": \"rendered\", \"path\": \"runs/color-purple/build/L1/groban-12.mp3\", \"parents\": {\"score\": \"3a68bb8c32c4695c\", \"spine\": \"3496d64f8e76d8e8\", \"prompt\": \"92e0ab438709cf2d\", \"checkpoint\": \"models/SoulX-Singer/model.pt\", \"clock\": 0}, \"measurements\": {\"elapsed_s\": 24.3, \"generated_sr\": 24000, \"generated_s\": 44.197, \"placed_at_s\": 71.371, \"frames_match_spine\": true, \"peak\": 1.0319, \"rms_db\": -14.0}, \"backend\": \"soulx-singer score mode\"}, {\"id",
+    "usage": {
+     "total_cost_usd": 0.70208,
+     "duration_api_ms": 73409,
+     "model": [
+      "claude-fable-5-1"
+     ]
+    },
+    "elapsed": 74.72675633430481,
+    "stale": [],
+    "questions": [
+     "'More emotional' is too open for me to edit the plan without guessing, and every concrete reading touches something you own (the strings prompt, the vocal prompt, the anchors, or the brass). Which of these do you mean? (a) Strings (L2): enter earlier, e.g. bar 17 or with the voice at bar 15, instead of bar 19, and/or keep sounding past bar 23 into 'after the theme'. (b) Strings (L2): change the character — you wrote 'no vibrato, one slow swell per phrase'; a warmer prompt (light vibrato, a longer build to the last phrase, 'aching', fuller low strings) would re-render L2. You also just chose the softest take (L2c6, −27.7 dB RMS) — would you rather pick a fuller one like L2c4 (−20.6 dB) or raise L2's gain a few dB? (c) Vocal (L1): change the delivery in the prompt ('sung softly' → with more ache, breath, a held last note) — re-renders L1 and therefore L2. (d) Brass (L3): decide the placeholder (e.g. a soft horn swell under the final phrase, bars 21–22). (e) Something later in the piece — strings or a second sung verse on 'second half' (bars 31–38) or the ending (39–41), which currently have nothing over the piano. Tell me which, and I'll make exactly that change."
+    ],
+    "diff": [],
+    "validation": [],
+    "outcome": "unresolved",
+    "score": {
+     "recall": 1.0,
+     "precision": 1.0,
+     "collateral": [],
+     "protected_violations": [],
+     "stale_match": true,
+     "stale": [],
+     "expected_stale": [],
+     "unsupported_ok": true,
+     "outcome": "unresolved"
+    }
+   },
+   {
+    "raw": "{\"plan\": {\"schema\": \"arrange/arrangement@2\", \"piece\": \"Theme from The Color Purple (Henry's piano recording, 2026)\", \"revision\": 5, \"inputs\": {\"analysis\": \"piano-analysis.json\", \"notebook\": \"ARRANGEMENT.md\"}, \"clock\": {\"from\": \"piano-analysis.json#tempo_map\", \"status\": \"creator-confirmed feel (onsets(Kong)+librosa-beat, bass-weighted downbeat phase)\", \"revision\": 0, \"time_signature\": \"4/4\", \"intervals\": \"half-open: exit is the first position not sounding\", \"domain_end_s\": 211.625}, \"sections\": [{\"id\": \"s1\", \"label\": \"opening\", \"bar_start\": 1, \"bar_end\": 9, \"source\": \"auto\", \"t0\": 0.627, \"t1\": 48.388}, {\"id\": \"s2\", \"label\": \"theme 1\", \"bar_start\": 10, \"bar_end\": 14, \"source\": \"auto\", \"t0\": 48.388, \"t1\": 74.318}, {\"id\": \"s3\", \"label\": \"theme 2\", \"bar_start\": 15, \"bar_end\": 22, \"source\": \"creator\", \"t0\": 74.318, \"t1\": 115.245}, {\"id\": \"s4\", \"label\": \"after the theme\", \"bar_start\": 23, \"bar_end\": 30, \"source\": \"auto\", \"t0\": 115.245, \"t1\": 157.556}, {\"id\": \"s5\", \"label\": \"second half\", \"bar_start\": 31, \"bar_end\": 38, \"source\": \"auto\", \"t0\": 157.556, \"t1\": 198.832}, {\"id\": \"s6\", \"label\": \"ending\", \"bar_start\": 39, \"bar_end\": 41, \"source\": \"auto\", \"t0\": 198.832, \"t1\": 211.625, \"ends_past_map\": true}], \"spine\": {\"id\": \"piano\", \"kind\": \"take\", \"path\": \"runs/color-purple/source/recording.wav\", \"sha256\": \"3496d64f8e76d8e844f54aeb1f0b3ec90eed5625844801cb16976f33a2116b15\", \"class\": \"keyboard\"}, \"layers\": [{\"id\": \"L1\", \"name\": \"vocal\", \"class\": \"vocals\", \"kind\": \"generated\", \"text\": \"the theme itself, sung softly on the first verse, sitting with the piano's top line, never louder than the piano\", \"from\": {\"cell\": \"theme 2\", \"component\": 0, \"raw\": \"<vocal: the theme itself, sung softly on the first verse, sitting with the piano's top line, never louder than the piano !>\", \"chars\": [823, 946]}, \"anchors\": {\"enter\": {\"bar\": 15, \"beat\": 1.0}, \"exit\": {\"bar\": 23, \"beat\": 1.0}}, \"t0\": 74.318, \"t1\": 115.245, \"route\": \"score\", \"job\": {\"backend\": \"soulx-singer\", \"inputs\": {\"score\": \"jobs/L1/vocal.abc\", \"lyrics\": \"jobs/L1/lyrics.txt\"}, \"params\": {\"variants\": 2, \"transpose\": 0}}, \"conditions\": {\"depends_on\": [\"clock\", \"melody\"], \"audio_context\": [], \"score_condition\": \"melody\", \"voice_reference\": \"soulx:english\"}, \"candidates\": [{\"id\": \"L1c1\", \"label\": \"english+0\", \"status\": \"rendered\", \"path\": \"runs/color-purple/build/L1/english+0.mp3\", \"parents\": {\"score\": \"3a68bb8c32c4695c\", \"spine\": \"3496d64f8e76d8e8\", \"prompt\": \"fa7eed4baa89ad7f\", \"checkpoint\": \"models/SoulX-Singer/model.pt\", \"clock\": 0}, \"measurements\": {\"elapsed_s\": 23.6, \"generated_sr\": 24000, \"generated_s\": 44.197, \"placed_at_s\": 71.371, \"frames_match_spine\": true, \"peak\": 1.0009, \"rms_db\": -15.7}, \"backend\": \"soulx-singer score mode\"}, {\"id\": \"L1c2\", \"label\": \"english-12\", \"status\": \"rendered\", \"path\": \"runs/color-purple/build/L1/english-12.mp3\", \"parents\": {\"score\": \"3a68bb8c32c4695c\", \"spine\": \"3496d64f8e76d8e8\", \"prompt\": \"fa7eed4baa89ad7f\", \"checkpoint\": \"models/SoulX-Singer/model.pt\", \"clock\": 0}, \"measurements\": {\"elapsed_s\": 23.4, \"generated_sr\": 24000, \"generated_s\": 44.197, \"placed_at_s\": 71.371, \"frames_match_spine\": true, \"peak\": 0.7278, \"rms_db\": -17.0}, \"backend\": \"soulx-singer score mode\"}, {\"id\": \"L1c3\", \"label\": \"groban-12\", \"status\": \"rendered\", \"path\": \"runs/color-purple/build/L1/groban-12.mp3\", \"parents\": {\"score\": \"3a68bb8c32c4695c\", \"spine\": \"3496d64f8e76d8e8\", \"prompt\": \"92e0ab438709cf2d\", \"checkpoint\": \"models/SoulX-Singer/model.pt\", \"clock\": 0}, \"measurements\": {\"elapsed_s\": 24.3, \"generated_sr\": 24000, \"generated_s\": 44.197, \"placed_at_s\": 71.371, \"frames_match_spine\": true, \"peak\": 1.0319, \"rms_db\": -14.0}, \"backend\": \"soulx-singer score mode\"}, {\"id",
+    "usage": {
+     "total_cost_usd": 0.39641225,
+     "duration_api_ms": 72463,
+     "model": [
+      "claude-fable-5-1"
+     ]
+    },
+    "elapsed": 73.67651438713074,
+    "stale": [],
+    "questions": [
+     "\"More emotional\" could mean several different edits and I don't want to guess against your own earlier choices, so the plan is unchanged. Which do you mean? (a) Strings (L2): let them swell harder or allow vibrato, bring them in earlier (bar 15 with the voice instead of bar 19), or let them carry on past bar 23 into 'after the theme' — any of these rewrites the strings text and re-renders L2, and note you chose L2c6 on 31 Oct specifically as the softest take. (b) Vocal (L1): raise its gain above 0 dB (the text currently says 'never louder than the piano'), or pick a fuller candidate such as L1c3 groban-12 (rms −14.0 dB vs L1c4 henry-12 at −15.5 dB) — though you chose your own voice as the reference. (c) Brass (L3): decide what the placeholder should actually play. (d) Something across the whole piece, e.g. a second, bigger entry of voice or strings in 'second half' (bars 31–38). The piano stays exactly as played either way."
+    ],
+    "diff": [],
+    "validation": [],
+    "outcome": "unresolved",
+    "score": {
+     "recall": 1.0,
+     "precision": 1.0,
+     "collateral": [],
+     "protected_violations": [],
+     "stale_match": true,
+     "stale": [],
+     "expected_stale": [],
+     "unsupported_ok": true,
+     "outcome": "unresolved"
+    }
+   },
+   {
+    "raw": "{\"plan\": {\"schema\": \"arrange/arrangement@2\", \"piece\": \"Theme from The Color Purple (Henry's piano recording, 2026)\", \"revision\": 5, \"inputs\": {\"analysis\": \"piano-analysis.json\", \"notebook\": \"ARRANGEMENT.md\"}, \"clock\": {\"from\": \"piano-analysis.json#tempo_map\", \"status\": \"creator-confirmed feel (onsets(Kong)+librosa-beat, bass-weighted downbeat phase)\", \"revision\": 0, \"time_signature\": \"4/4\", \"intervals\": \"half-open: exit is the first position not sounding\", \"domain_end_s\": 211.625}, \"sections\": [{\"id\": \"s1\", \"label\": \"opening\", \"bar_start\": 1, \"bar_end\": 9, \"source\": \"auto\", \"t0\": 0.627, \"t1\": 48.388}, {\"id\": \"s2\", \"label\": \"theme 1\", \"bar_start\": 10, \"bar_end\": 14, \"source\": \"auto\", \"t0\": 48.388, \"t1\": 74.318}, {\"id\": \"s3\", \"label\": \"theme 2\", \"bar_start\": 15, \"bar_end\": 22, \"source\": \"creator\", \"t0\": 74.318, \"t1\": 115.245}, {\"id\": \"s4\", \"label\": \"after the theme\", \"bar_start\": 23, \"bar_end\": 30, \"source\": \"auto\", \"t0\": 115.245, \"t1\": 157.556}, {\"id\": \"s5\", \"label\": \"second half\", \"bar_start\": 31, \"bar_end\": 38, \"source\": \"auto\", \"t0\": 157.556, \"t1\": 198.832}, {\"id\": \"s6\", \"label\": \"ending\", \"bar_start\": 39, \"bar_end\": 41, \"source\": \"auto\", \"t0\": 198.832, \"t1\": 211.625, \"ends_past_map\": true}], \"spine\": {\"id\": \"piano\", \"kind\": \"take\", \"path\": \"runs/color-purple/source/recording.wav\", \"sha256\": \"3496d64f8e76d8e844f54aeb1f0b3ec90eed5625844801cb16976f33a2116b15\", \"class\": \"keyboard\"}, \"layers\": [{\"id\": \"L1\", \"name\": \"vocal\", \"class\": \"vocals\", \"kind\": \"generated\", \"text\": \"the theme itself, sung softly on the first verse, sitting with the piano's top line, never louder than the piano\", \"from\": {\"cell\": \"theme 2\", \"component\": 0, \"raw\": \"<vocal: the theme itself, sung softly on the first verse, sitting with the piano's top line, never louder than the piano !>\", \"chars\": [823, 946]}, \"anchors\": {\"enter\": {\"bar\": 15, \"beat\": 1.0}, \"exit\": {\"bar\": 23, \"beat\": 1.0}}, \"t0\": 74.318, \"t1\": 115.245, \"route\": \"score\", \"job\": {\"backend\": \"soulx-singer\", \"inputs\": {\"score\": \"jobs/L1/vocal.abc\", \"lyrics\": \"jobs/L1/lyrics.txt\"}, \"params\": {\"variants\": 2, \"transpose\": 0}}, \"conditions\": {\"depends_on\": [\"clock\", \"melody\"], \"audio_context\": [], \"score_condition\": \"melody\", \"voice_reference\": \"soulx:english\"}, \"candidates\": [{\"id\": \"L1c1\", \"label\": \"english+0\", \"status\": \"rendered\", \"path\": \"runs/color-purple/build/L1/english+0.mp3\", \"parents\": {\"score\": \"3a68bb8c32c4695c\", \"spine\": \"3496d64f8e76d8e8\", \"prompt\": \"fa7eed4baa89ad7f\", \"checkpoint\": \"models/SoulX-Singer/model.pt\", \"clock\": 0}, \"measurements\": {\"elapsed_s\": 23.6, \"generated_sr\": 24000, \"generated_s\": 44.197, \"placed_at_s\": 71.371, \"frames_match_spine\": true, \"peak\": 1.0009, \"rms_db\": -15.7}, \"backend\": \"soulx-singer score mode\"}, {\"id\": \"L1c2\", \"label\": \"english-12\", \"status\": \"rendered\", \"path\": \"runs/color-purple/build/L1/english-12.mp3\", \"parents\": {\"score\": \"3a68bb8c32c4695c\", \"spine\": \"3496d64f8e76d8e8\", \"prompt\": \"fa7eed4baa89ad7f\", \"checkpoint\": \"models/SoulX-Singer/model.pt\", \"clock\": 0}, \"measurements\": {\"elapsed_s\": 23.4, \"generated_sr\": 24000, \"generated_s\": 44.197, \"placed_at_s\": 71.371, \"frames_match_spine\": true, \"peak\": 0.7278, \"rms_db\": -17.0}, \"backend\": \"soulx-singer score mode\"}, {\"id\": \"L1c3\", \"label\": \"groban-12\", \"status\": \"rendered\", \"path\": \"runs/color-purple/build/L1/groban-12.mp3\", \"parents\": {\"score\": \"3a68bb8c32c4695c\", \"spine\": \"3496d64f8e76d8e8\", \"prompt\": \"92e0ab438709cf2d\", \"checkpoint\": \"models/SoulX-Singer/model.pt\", \"clock\": 0}, \"measurements\": {\"elapsed_s\": 24.3, \"generated_sr\": 24000, \"generated_s\": 44.197, \"placed_at_s\": 71.371, \"frames_match_spine\": true, \"peak\": 1.0319, \"rms_db\": -14.0}, \"backend\": \"soulx-singer score mode\"}, {\"id",
+    "usage": {
+     "total_cost_usd": 0.38861225000000005,
+     "duration_api_ms": 70540,
+     "model": [
+      "claude-fable-5-1"
+     ]
+    },
+    "elapsed": 71.60828757286072,
+    "stale": [],
+    "questions": [
+     "'More emotional' could mean several different edits, and each one changes a different layer, so I left the plan as it was. Which of these do you mean (one or more)? (a) Strings (L2): bring them in earlier (bar 17 or at the voice's entrance, bar 15, instead of bar 19) and/or let them run on past bar 23 into 'after the theme' so the texture does not drop out when the voice stops. (b) Strings (L2): rewrite the prompt for a warmer, fuller sound with a slow crescendo and a touch of vibrato, instead of the current 'no vibrato, one slow swell per phrase' (you chose L2c6 for being the softest, so this reverses that choice; L2 would be re-rendered). (c) Vocal (L1): re-render with a more expressive, less restrained delivery, or pick a different candidate (L1c3 groban-12 is the hottest at -14.0 dB RMS; your own voice L1c4 is currently chosen). (d) Brass (L3): turn the empty placeholder into a real part, e.g. soft horns swelling into bar 23. (e) Something in the piano itself (e.g. a different take, more rubato) — the plan currently says the piano stays exactly as played, so I would not touch it without your say. Tell me which and I will make just that change."
+    ],
+    "diff": [],
+    "validation": [],
+    "outcome": "unresolved",
+    "score": {
+     "recall": 1.0,
+     "precision": 1.0,
+     "collateral": [],
+     "protected_violations": [],
+     "stale_match": true,
+     "stale": [],
+     "expected_stale": [],
+     "unsupported_ok": true,
+     "outcome": "unresolved"
+    }
+   }
+  ]
+ }
+}

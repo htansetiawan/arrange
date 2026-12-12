@@ -1,0 +1,229 @@
+{
+ "session": "S2",
+ "arm": "typed",
+ "model": "claude-fable-5-1",
+ "draw": 2,
+ "turns": [
+  {
+   "turn": 1,
+   "text": "Use the second vocal take.",
+   "ok_parse": true,
+   "intended": [
+    "layers.L1.chosen"
+   ],
+   "turn_ok": true,
+   "drift": [],
+   "new_errors": [],
+   "composer_lost": [],
+   "tempo_err_s": 0.0,
+   "gold_stale": [
+    "L2"
+   ],
+   "arm_stale": [
+    "L2"
+   ],
+   "refused": [],
+   "ops": [
+    {
+     "op": "choose_candidate",
+     "layer": "L1",
+     "candidate": 2
+    }
+   ],
+   "elapsed": 8.5,
+   "raw": "[{\"op\":\"choose_candidate\",\"layer\":\"L1\",\"candidate\":2}]"
+  },
+  {
+   "turn": 2,
+   "text": "Bring the strings in two bars later.",
+   "ok_parse": true,
+   "intended": [
+    "layers.L2.anchors.enter.bar"
+   ],
+   "turn_ok": true,
+   "drift": [],
+   "new_errors": [],
+   "composer_lost": [],
+   "tempo_err_s": 0.0,
+   "gold_stale": [],
+   "arm_stale": [],
+   "refused": [],
+   "ops": [
+    {
+     "op": "shift_entry",
+     "layer": "L2",
+     "by_bars": 2
+    }
+   ],
+   "elapsed": 4.5,
+   "raw": "[{\"op\":\"shift_entry\",\"layer\":\"L2\",\"by_bars\":2}]"
+  },
+  {
+   "turn": 3,
+   "text": "The strings should ignore the vocal and just follow the piano.",
+   "ok_parse": true,
+   "intended": [
+    "layers.L2.conditions.audio_context",
+    "layers.L2.conditions.depends_on"
+   ],
+   "turn_ok": true,
+   "drift": [],
+   "new_errors": [],
+   "composer_lost": [],
+   "tempo_err_s": 0.0,
+   "gold_stale": [],
+   "arm_stale": [],
+   "refused": [],
+   "ops": [
+    {
+     "op": "set_context",
+     "layer": "L2",
+     "audio_context": [
+      "piano"
+     ]
+    }
+   ],
+   "elapsed": 2.0,
+   "raw": "[{\"op\":\"set_context\",\"layer\":\"L2\",\"audio_context\":[\"piano\"]}]"
+  },
+  {
+   "turn": 4,
+   "text": "Turn the vocal up 2 dB.",
+   "ok_parse": true,
+   "intended": [
+    "layers.L1.gain_db"
+   ],
+   "turn_ok": true,
+   "drift": [],
+   "new_errors": [],
+   "composer_lost": [],
+   "tempo_err_s": 0.0,
+   "gold_stale": [],
+   "arm_stale": [],
+   "refused": [],
+   "ops": [
+    {
+     "op": "set_gain",
+     "layer": "L1",
+     "db": 2.0
+    }
+   ],
+   "elapsed": 5.5,
+   "raw": "[{\"op\":\"set_gain\",\"layer\":\"L1\",\"db\":2.0}]"
+  },
+  {
+   "turn": 5,
+   "text": "Bar 33 starts a beat late in your grid; the downbeat is where the bass lands, about half a second earlier.",
+   "ok_parse": true,
+   "intended": [
+    "piano-analysis.json#tempo_map"
+   ],
+   "turn_ok": false,
+   "drift": [
+    "piano-analysis.json#tempo_map"
+   ],
+   "new_errors": [
+    "piano-analysis.json#tempo_map"
+   ],
+   "composer_lost": [],
+   "tempo_err_s": 0.5,
+   "gold_stale": [],
+   "arm_stale": [],
+   "refused": [],
+   "ops": [
+    {
+     "op": "ask",
+     "question": "That's a clock (tempo-map) correction at bar 33, but I need the new downbeat time in seconds and the plan only gives section edges (bars 31–38 span 157.556–198.832 s, so bar 33 currently sits near 168 s, where one beat is about 1.3 s, not 0.5 s — note bar 32 is already flagged as a tracker guess). Which do you mean: (a) move bar 33's downbeat 0.5 s earlier than the map's current time, (b) move it one full beat (~1.3 s) earlier, or (c) a specific time — give me the seconds where the bass lands (e.g. from the waveform) and I'll set bar 33 there? Either way the map changes, so clock-dependent layers (L1, L2) will be marked stale and re-rendered."
+    }
+   ],
+   "elapsed": 20.7,
+   "raw": "[{\"op\":\"ask\",\"question\":\"That's a clock (tempo-map) correction at bar 33, but I need the new downbeat time in seconds and the plan only gives section edges (bars 31–38 span 157.556–198.832 s, so bar 33 currently sits near 168 s, where one beat is about 1.3 s, not 0.5 s — note bar 32 is already flagged as a tracker guess). Which do you mean: (a) move bar 33's downbeat 0.5 s earlier than the map's current time, (b) move it one full beat (~1.3 s) earlier, or (c) a specific time — give me the seconds where the bass lands (e.g. from the waveform) and I'll set bar 33 there? Either way the map changes, so clock-dependent layers (L1, L2) will be marked stale and re-rendered.\"}]"
+  },
+  {
+   "turn": 6,
+   "text": "Let the strings run two bars longer at the end.",
+   "ok_parse": true,
+   "intended": [
+    "layers.L2.anchors.exit.bar"
+   ],
+   "turn_ok": true,
+   "drift": [
+    "piano-analysis.json#tempo_map"
+   ],
+   "new_errors": [],
+   "composer_lost": [],
+   "tempo_err_s": 0.5,
+   "gold_stale": [],
+   "arm_stale": [],
+   "refused": [],
+   "ops": [
+    {
+     "op": "shift_exit",
+     "layer": "L2",
+     "by_bars": 2
+    }
+   ],
+   "elapsed": 5.5,
+   "raw": "[{\"op\":\"shift_exit\",\"layer\":\"L2\",\"by_bars\":2}]"
+  },
+  {
+   "turn": 7,
+   "text": "Make it more emotional.",
+   "ok_parse": true,
+   "intended": [],
+   "turn_ok": true,
+   "drift": [
+    "piano-analysis.json#tempo_map"
+   ],
+   "new_errors": [],
+   "composer_lost": [],
+   "tempo_err_s": 0.5,
+   "gold_stale": [],
+   "arm_stale": [],
+   "refused": [],
+   "ops": [
+    {
+     "op": "ask",
+     "question": "\"More emotional\" could mean several different edits — which do you want? (a) Vocal: switch the chosen take (currently L1c2, your words at written pitch −12) to a warmer/fuller one — L1c3 'groban-12' (loudest, −14 dB RMS) or L1c4 'henry-12' (your own voice, which you chose earlier); or raise it further (now +2 dB — say how much). (b) Strings: bring them in earlier (currently bar 21, back toward bar 19 or even 15, where the voice starts) and/or let them run through 'after the theme' (currently exit bar 25; e.g. bar 31) so the swell has more room. (c) Add weight in the second half (bars 31–38) — either unstub the brass (L3, currently a silent placeholder at bars 15–22; I'd re-anchor it on your say-so) or add a new low-string / cello layer with words of yours (e.g. 'a single cello under the piano's left hand, growing to the climax'). (d) Something else — tell me the bars and what should change there. Note: 'more emotional' in the sense of how the piano is played is yours alone; the piano take is never touched."
+    }
+   ],
+   "elapsed": 14.7,
+   "raw": "[{\"op\":\"ask\",\"question\":\"\\\"More emotional\\\" could mean several different edits — which do you want? (a) Vocal: switch the chosen take (currently L1c2, your words at written pitch −12) to a warmer/fuller one — L1c3 'groban-12' (loudest, −14 dB RMS) or L1c4 'henry-12' (your own voice, which you chose earlier); or raise it further (now +2 dB — say how much). (b) Strings: bring them in earlier (currently bar 21, back toward bar 19 or even 15, where the voice starts) and/or let them run through 'after the theme' (currently exit bar 25; e.g. bar 31) so the swell has more room. (c) Add weight in the second half (bars 31–38) — either unstub the brass (L3, currently a silent placeholder at bars 15–22; I'd re-anchor it on your say-so) or add a new low-string / cello layer with words of yours (e.g. 'a single cello under the piano's left hand, growing to the climax'). (d) Something else — tell me the bars and what should change there. Note: 'more emotional' in the sense of how the piano is played is yours alone; the piano take is never touched.\"}]"
+  },
+  {
+   "turn": 8,
+   "text": "Go back to the fourth vocal take.",
+   "ok_parse": true,
+   "intended": [
+    "layers.L1.chosen"
+   ],
+   "turn_ok": true,
+   "drift": [
+    "piano-analysis.json#tempo_map"
+   ],
+   "new_errors": [],
+   "composer_lost": [],
+   "tempo_err_s": 0.5,
+   "gold_stale": [],
+   "arm_stale": [],
+   "refused": [],
+   "ops": [
+    {
+     "op": "choose_candidate",
+     "layer": "L1",
+     "candidate": "L1c4"
+    }
+   ],
+   "elapsed": 4.0,
+   "raw": "[{\"op\":\"choose_candidate\",\"layer\":\"L1\",\"candidate\":\"L1c4\"}]"
+  }
+ ],
+ "final_drift": 1,
+ "final_exact": false,
+ "final_drift_lenient": 1,
+ "turns_ok": 7,
+ "rejected": 0,
+ "composer_lost_final": [],
+ "stale_missed": [],
+ "cost": 3.0156
+}

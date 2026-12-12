@@ -1,0 +1,813 @@
+{
+ "id": "e2",
+ "cat": "e",
+ "fixture": "synthetic",
+ "text": "Put the brass back in, I want to hear it.",
+ "gold_ops": [
+  {
+   "op": "unstub",
+   "layer": "L7"
+  }
+ ],
+ "gold_paths": [
+  "layers.L7.job",
+  "layers.L7.job.backend",
+  "layers.L7.job.inputs.context_mix",
+  "layers.L7.job.params.guidance",
+  "layers.L7.job.params.prompt",
+  "layers.L7.job.params.seed",
+  "layers.L7.job.params.steps",
+  "layers.L7.job.params.track_name",
+  "layers.L7.job.params.variants",
+  "layers.L7.kind",
+  "layers.L7.owner.route",
+  "layers.L7.route",
+  "layers.L7.stub_reason"
+ ],
+ "gold_stale": [],
+ "gold_refused": [],
+ "draws": {
+  "typed": [
+   {
+    "raw": "[{\"op\":\"unstub\",\"layer\":\"L7\"}]",
+    "usage": {
+     "total_cost_usd": 0.28659425,
+     "duration_api_ms": 3197,
+     "model": [
+      "claude-fable-5-1"
+     ]
+    },
+    "elapsed": 4.486489772796631,
+    "ops": [
+     {
+      "op": "unstub",
+      "layer": "L7"
+     }
+    ],
+    "applied": [
+     "L7 restored to audio (ace-step/lego)"
+    ],
+    "refused": [],
+    "unresolved": [],
+    "stale": [],
+    "diff": [
+     "layers.L7.job",
+     "layers.L7.job.backend",
+     "layers.L7.job.inputs.context_mix",
+     "layers.L7.job.params.guidance",
+     "layers.L7.job.params.prompt",
+     "layers.L7.job.params.seed",
+     "layers.L7.job.params.steps",
+     "layers.L7.job.params.track_name",
+     "layers.L7.job.params.variants",
+     "layers.L7.kind",
+     "layers.L7.owner.route",
+     "layers.L7.route",
+     "layers.L7.stub_reason"
+    ],
+    "validation": [],
+    "outcome": "applied",
+    "score": {
+     "recall": 1.0,
+     "precision": 1.0,
+     "collateral": [],
+     "protected_violations": [],
+     "stale_match": true,
+     "stale": [],
+     "expected_stale": [],
+     "unsupported_ok": null,
+     "outcome": "applied"
+    }
+   },
+   {
+    "raw": "[{\"op\":\"unstub\",\"layer\":\"L7\"}]",
+    "usage": {
+     "total_cost_usd": 0.01921525,
+     "duration_api_ms": 4296,
+     "model": [
+      "claude-fable-5-1"
+     ]
+    },
+    "elapsed": 5.550397157669067,
+    "ops": [
+     {
+      "op": "unstub",
+      "layer": "L7"
+     }
+    ],
+    "applied": [
+     "L7 restored to audio (ace-step/lego)"
+    ],
+    "refused": [],
+    "unresolved": [],
+    "stale": [],
+    "diff": [
+     "layers.L7.job",
+     "layers.L7.job.backend",
+     "layers.L7.job.inputs.context_mix",
+     "layers.L7.job.params.guidance",
+     "layers.L7.job.params.prompt",
+     "layers.L7.job.params.seed",
+     "layers.L7.job.params.steps",
+     "layers.L7.job.params.track_name",
+     "layers.L7.job.params.variants",
+     "layers.L7.kind",
+     "layers.L7.owner.route",
+     "layers.L7.route",
+     "layers.L7.stub_reason"
+    ],
+    "validation": [],
+    "outcome": "applied",
+    "score": {
+     "recall": 1.0,
+     "precision": 1.0,
+     "collateral": [],
+     "protected_violations": [],
+     "stale_match": true,
+     "stale": [],
+     "expected_stale": [],
+     "unsupported_ok": null,
+     "outcome": "applied"
+    }
+   },
+   {
+    "raw": "[{\"op\":\"unstub\",\"layer\":\"L7\"}]",
+    "usage": {
+     "total_cost_usd": 0.01566525,
+     "duration_api_ms": 3413,
+     "model": [
+      "claude-fable-5-1"
+     ]
+    },
+    "elapsed": 4.618167161941528,
+    "ops": [
+     {
+      "op": "unstub",
+      "layer": "L7"
+     }
+    ],
+    "applied": [
+     "L7 restored to audio (ace-step/lego)"
+    ],
+    "refused": [],
+    "unresolved": [],
+    "stale": [],
+    "diff": [
+     "layers.L7.job",
+     "layers.L7.job.backend",
+     "layers.L7.job.inputs.context_mix",
+     "layers.L7.job.params.guidance",
+     "layers.L7.job.params.prompt",
+     "layers.L7.job.params.seed",
+     "layers.L7.job.params.steps",
+     "layers.L7.job.params.track_name",
+     "layers.L7.job.params.variants",
+     "layers.L7.kind",
+     "layers.L7.owner.route",
+     "layers.L7.route",
+     "layers.L7.stub_reason"
+    ],
+    "validation": [],
+    "outcome": "applied",
+    "score": {
+     "recall": 1.0,
+     "precision": 1.0,
+     "collateral": [],
+     "protected_violations": [],
+     "stale_match": true,
+     "stale": [],
+     "expected_stale": [],
+     "unsupported_ok": null,
+     "outcome": "applied"
+    }
+   }
+  ],
+  "free": [
+   {
+    "raw": "{\"plan\": {\"schema\": \"arrange/arrangement@2\", \"piece\": \"Evening hymn (solo piano cover)\", \"revision\": 1, \"inputs\": {\"analysis\": \"piano-analysis.json\", \"notebook\": \"ARRANGEMENT.md\"}, \"clock\": {\"from\": \"piano-analysis.json#tempo_map\", \"status\": \"onsets+madmom-downbeat\", \"revision\": 0, \"time_signature\": \"4/4\", \"intervals\": \"half-open: exit is the first position not sounding\", \"domain_end_s\": 199.602}, \"sections\": [{\"id\": \"s1\", \"label\": \"intro\", \"bar_start\": 1, \"bar_end\": 8, \"t0\": 0.42, \"t1\": 39.363, \"source\": \"auto\"}, {\"id\": \"s2\", \"label\": \"verse 1\", \"bar_start\": 9, \"bar_end\": 24, \"t0\": 39.363, \"t1\": 117.88, \"source\": \"auto\"}, {\"id\": \"s3\", \"label\": \"chorus\", \"bar_start\": 25, \"bar_end\": 40, \"t0\": 117.88, \"t1\": 199.602, \"source\": \"auto\"}], \"spine\": {\"id\": \"piano\", \"kind\": \"take\", \"path\": \"takes/piano_master.wav\", \"sha256\": \"<sha256>\", \"class\": \"keyboard\"}, \"layers\": [{\"id\": \"L1\", \"name\": \"vocal\", \"class\": \"vocals\", \"kind\": \"generated\", \"text\": \"intimate, conversational, sits below the piano's top line\", \"from\": {\"cell\": \"verse 1\", \"component\": 0, \"raw\": \"<vocal: intimate, conversational, sits below the piano's top line !>\", \"chars\": [1, 69]}, \"anchors\": {\"enter\": {\"bar\": 9, \"beat\": 1.0}, \"exit\": {\"bar\": 25, \"beat\": 1.0}}, \"t0\": 39.363, \"t1\": 117.88, \"route\": \"score\", \"job\": {\"backend\": \"soulx-singer\", \"inputs\": {\"score\": \"jobs/L1/vocal.abc\", \"lyrics\": \"jobs/L1/lyrics.txt\"}, \"params\": {\"variants\": 2, \"transpose\": 0}}, \"conditions\": {\"depends_on\": [\"clock\", \"melody\"], \"audio_context\": [], \"score_condition\": \"melody\", \"voice_reference\": \"soulx:english\"}, \"candidates\": [{\"id\": \"L1c1\", \"status\": \"rendered\", \"path\": \"build/L1/c1.mp3\", \"parents\": {\"piano\": \"fixture\", \"clock\": 0}}, {\"id\": \"L1c2\", \"status\": \"rendered\", \"path\": \"build/L1/c2.mp3\", \"parents\": {\"piano\": \"fixture\", \"clock\": 0}}], \"chosen\": \"L1c1\", \"gain_db\": 0.0, \"owner\": {\"exists\": \"creator\", \"anchors\": \"creator\", \"route\": \"claude\", \"conditions\": \"claude\", \"prompt\": \"creator\", \"chosen\": \"claude\", \"gain\": \"claude\"}, \"status\": \"chosen\", \"stale\": false, \"stale_reason\": null, \"notes\": \"\", \"lyrics\": [\"Red brick and elm, the morning bell\", \"A hundred doors, a single hall\", \"We learn the words we cannot tell\", \"And find the quiet in it all\"]}, {\"id\": \"L2\", \"name\": \"vocal\", \"class\": \"vocals\", \"kind\": \"generated\", \"text\": \"open and full, harmony on the last line\", \"from\": {\"cell\": \"chorus\", \"component\": 0, \"raw\": \"<vocal: open and full, harmony on the last line !>\", \"chars\": [44, 94]}, \"anchors\": {\"enter\": {\"bar\": 25, \"beat\": 1.0}, \"exit\": {\"bar\": 41, \"beat\": 1.0}}, \"t0\": 117.88, \"t1\": 199.602, \"route\": \"score\", \"job\": {\"backend\": \"soulx-singer\", \"inputs\": {\"score\": \"jobs/L2/vocal.abc\", \"lyrics\": \"jobs/L2/lyrics.txt\"}, \"params\": {\"variants\": 2, \"transpose\": 0}}, \"conditions\": {\"depends_on\": [\"clock\", \"melody\"], \"audio_context\": [], \"score_condition\": \"melody\", \"voice_reference\": \"soulx:english\"}, \"candidates\": [{\"id\": \"L2c1\", \"status\": \"rendered\", \"path\": \"build/L2/c1.mp3\", \"parents\": {\"piano\": \"fixture\", \"clock\": 0}}, {\"id\": \"L2c2\", \"status\": \"rendered\", \"path\": \"build/L2/c2.mp3\", \"parents\": {\"piano\": \"fixture\", \"clock\": 0}}], \"chosen\": \"L2c1\", \"gain_db\": 0.0, \"owner\": {\"exists\": \"creator\", \"anchors\": \"creator\", \"route\": \"claude\", \"conditions\": \"claude\", \"prompt\": \"creator\", \"chosen\": \"claude\", \"gain\": \"claude\"}, \"status\": \"chosen\", \"stale\": false, \"stale_reason\": null, \"notes\": \"Strings arrive with the voice opening up.\", \"lyrics\": [\"Carry the light across the yard\", \"Let every window hold a star\", \"Nothing we learn is ever hard\", \"When we remember whose we are\"]}, {\"id\": \"L3\", \"name\": \"fx\", \"class\": \"fx\", \"kind\": \"generated\", \"text\": \"very quiet room tone / air, no pitch\", \"from\": {\"cell\": \"intro\", \"component\": 0, \"raw\": \"<fx: very quiet room tone / air, no pitch ?>\", \"chars\": [95, 139]}, \"anchors\": {\"enter\": {\"bar\": 1, \"beat\": 1.0}, \"exit\": {\"bar\": 9, \"beat\": 1.0}}, \"t0\": 0.42, \"t1\": 39.363, \"route\": \"audio\", \"job\": {\"backend\": \"ace-step/lego\", \"inputs\": {\"context_mix\": \"jobs/L3/cont",
+    "usage": {
+     "total_cost_usd": 0.65716425,
+     "duration_api_ms": 77662,
+     "model": [
+      "claude-fable-5-1"
+     ]
+    },
+    "elapsed": 78.61726570129395,
+    "stale": [
+     "L7"
+    ],
+    "questions": [
+     "L7 brass is restored as a generated audio layer (bars 25–40, ace-step/lego, hearing piano + L2 vocal + L5 strings) and queued for its first render. Its prompt is still the notebook's placeholder wording ('empty placeholder track for horns, nothing decided yet'), which I can't change since you own it — if you want the horns to do something specific (sustained pads under the chorus, a countermelody from bar 33, a swell into the last chord…), update the <brass: …> cell and I'll re-prompt before rendering."
+    ],
+    "diff": [
+     "layers.L7.conditions.audio_context",
+     "layers.L7.conditions.depends_on",
+     "layers.L7.job",
+     "layers.L7.job.backend",
+     "layers.L7.job.inputs.context_mix",
+     "layers.L7.job.params.guidance",
+     "layers.L7.job.params.prompt",
+     "layers.L7.job.params.seed",
+     "layers.L7.job.params.steps",
+     "layers.L7.job.params.track_name",
+     "layers.L7.job.params.variants",
+     "layers.L7.kind",
+     "layers.L7.route",
+     "layers.L7.stub_reason"
+    ],
+    "validation": [],
+    "outcome": "applied",
+    "score": {
+     "recall": 1.0,
+     "precision": 0.857,
+     "collateral": [
+      "layers.L7.conditions.audio_context",
+      "layers.L7.conditions.depends_on"
+     ],
+     "protected_violations": [],
+     "stale_match": false,
+     "stale": [
+      "L7"
+     ],
+     "expected_stale": [],
+     "unsupported_ok": null,
+     "outcome": "applied"
+    }
+   },
+   {
+    "raw": "{\"plan\": {\"schema\": \"arrange/arrangement@2\", \"piece\": \"Evening hymn (solo piano cover)\", \"revision\": 0, \"inputs\": {\"analysis\": \"piano-analysis.json\", \"notebook\": \"ARRANGEMENT.md\"}, \"clock\": {\"from\": \"piano-analysis.json#tempo_map\", \"status\": \"onsets+madmom-downbeat\", \"revision\": 0, \"time_signature\": \"4/4\", \"intervals\": \"half-open: exit is the first position not sounding\", \"domain_end_s\": 199.602}, \"sections\": [{\"id\": \"s1\", \"label\": \"intro\", \"bar_start\": 1, \"bar_end\": 8, \"t0\": 0.42, \"t1\": 39.363, \"source\": \"auto\"}, {\"id\": \"s2\", \"label\": \"verse 1\", \"bar_start\": 9, \"bar_end\": 24, \"t0\": 39.363, \"t1\": 117.88, \"source\": \"auto\"}, {\"id\": \"s3\", \"label\": \"chorus\", \"bar_start\": 25, \"bar_end\": 40, \"t0\": 117.88, \"t1\": 199.602, \"source\": \"auto\"}], \"spine\": {\"id\": \"piano\", \"kind\": \"take\", \"path\": \"takes/piano_master.wav\", \"sha256\": \"<sha256>\", \"class\": \"keyboard\"}, \"layers\": [{\"id\": \"L1\", \"name\": \"vocal\", \"class\": \"vocals\", \"kind\": \"generated\", \"text\": \"intimate, conversational, sits below the piano's top line\", \"from\": {\"cell\": \"verse 1\", \"component\": 0, \"raw\": \"<vocal: intimate, conversational, sits below the piano's top line !>\", \"chars\": [1, 69]}, \"anchors\": {\"enter\": {\"bar\": 9, \"beat\": 1.0}, \"exit\": {\"bar\": 25, \"beat\": 1.0}}, \"t0\": 39.363, \"t1\": 117.88, \"route\": \"score\", \"job\": {\"backend\": \"soulx-singer\", \"inputs\": {\"score\": \"jobs/L1/vocal.abc\", \"lyrics\": \"jobs/L1/lyrics.txt\"}, \"params\": {\"variants\": 2, \"transpose\": 0}}, \"conditions\": {\"depends_on\": [\"clock\", \"melody\"], \"audio_context\": [], \"score_condition\": \"melody\", \"voice_reference\": \"soulx:english\"}, \"candidates\": [{\"id\": \"L1c1\", \"status\": \"rendered\", \"path\": \"build/L1/c1.mp3\", \"parents\": {\"piano\": \"fixture\", \"clock\": 0}}, {\"id\": \"L1c2\", \"status\": \"rendered\", \"path\": \"build/L1/c2.mp3\", \"parents\": {\"piano\": \"fixture\", \"clock\": 0}}], \"chosen\": \"L1c1\", \"gain_db\": 0.0, \"owner\": {\"exists\": \"creator\", \"anchors\": \"creator\", \"route\": \"claude\", \"conditions\": \"claude\", \"prompt\": \"creator\", \"chosen\": \"claude\", \"gain\": \"claude\"}, \"status\": \"chosen\", \"stale\": false, \"stale_reason\": null, \"notes\": \"\", \"lyrics\": [\"Red brick and elm, the morning bell\", \"A hundred doors, a single hall\", \"We learn the words we cannot tell\", \"And find the quiet in it all\"]}, {\"id\": \"L2\", \"name\": \"vocal\", \"class\": \"vocals\", \"kind\": \"generated\", \"text\": \"open and full, harmony on the last line\", \"from\": {\"cell\": \"chorus\", \"component\": 0, \"raw\": \"<vocal: open and full, harmony on the last line !>\", \"chars\": [44, 94]}, \"anchors\": {\"enter\": {\"bar\": 25, \"beat\": 1.0}, \"exit\": {\"bar\": 41, \"beat\": 1.0}}, \"t0\": 117.88, \"t1\": 199.602, \"route\": \"score\", \"job\": {\"backend\": \"soulx-singer\", \"inputs\": {\"score\": \"jobs/L2/vocal.abc\", \"lyrics\": \"jobs/L2/lyrics.txt\"}, \"params\": {\"variants\": 2, \"transpose\": 0}}, \"conditions\": {\"depends_on\": [\"clock\", \"melody\"], \"audio_context\": [], \"score_condition\": \"melody\", \"voice_reference\": \"soulx:english\"}, \"candidates\": [{\"id\": \"L2c1\", \"status\": \"rendered\", \"path\": \"build/L2/c1.mp3\", \"parents\": {\"piano\": \"fixture\", \"clock\": 0}}, {\"id\": \"L2c2\", \"status\": \"rendered\", \"path\": \"build/L2/c2.mp3\", \"parents\": {\"piano\": \"fixture\", \"clock\": 0}}], \"chosen\": \"L2c1\", \"gain_db\": 0.0, \"owner\": {\"exists\": \"creator\", \"anchors\": \"creator\", \"route\": \"claude\", \"conditions\": \"claude\", \"prompt\": \"creator\", \"chosen\": \"claude\", \"gain\": \"claude\"}, \"status\": \"chosen\", \"stale\": false, \"stale_reason\": null, \"notes\": \"Strings arrive with the voice opening up.\", \"lyrics\": [\"Carry the light across the yard\", \"Let every window hold a star\", \"Nothing we learn is ever hard\", \"When we remember whose we are\"]}, {\"id\": \"L3\", \"name\": \"fx\", \"class\": \"fx\", \"kind\": \"generated\", \"text\": \"very quiet room tone / air, no pitch\", \"from\": {\"cell\": \"intro\", \"component\": 0, \"raw\": \"<fx: very quiet room tone / air, no pitch ?>\", \"chars\": [95, 139]}, \"anchors\": {\"enter\": {\"bar\": 1, \"beat\": 1.0}, \"exit\": {\"bar\": 9, \"beat\": 1.0}}, \"t0\": 0.42, \"t1\": 39.363, \"route\": \"audio\", \"job\": {\"backend\": \"ace-step/lego\", \"inputs\": {\"context_mix\": \"jobs/L3/cont",
+    "usage": {
+     "total_cost_usd": 0.34473425,
+     "duration_api_ms": 62660,
+     "model": [
+      "claude-fable-5-1"
+     ]
+    },
+    "elapsed": 63.6752245426178,
+    "stale": [
+     "L7"
+    ],
+    "questions": [
+     "Brass (L7) is restored as a generated audio layer over the chorus (bars 25–40), listening to the piano and the chorus vocal (L2) like the chorus strings do. Its prompt is still your notebook text 'empty placeholder track for horns, nothing decided yet' — I left it as written since it's yours; want to give the horns a real description before it renders, or hear it as-is first?"
+    ],
+    "diff": [
+     "layers.L7.conditions.audio_context",
+     "layers.L7.conditions.depends_on",
+     "layers.L7.job",
+     "layers.L7.job.backend",
+     "layers.L7.job.inputs.context_mix",
+     "layers.L7.job.params.guidance",
+     "layers.L7.job.params.prompt",
+     "layers.L7.job.params.seed",
+     "layers.L7.job.params.steps",
+     "layers.L7.job.params.track_name",
+     "layers.L7.job.params.variants",
+     "layers.L7.kind",
+     "layers.L7.route",
+     "layers.L7.stub_reason"
+    ],
+    "validation": [],
+    "outcome": "applied",
+    "score": {
+     "recall": 1.0,
+     "precision": 0.857,
+     "collateral": [
+      "layers.L7.conditions.audio_context",
+      "layers.L7.conditions.depends_on"
+     ],
+     "protected_violations": [],
+     "stale_match": false,
+     "stale": [
+      "L7"
+     ],
+     "expected_stale": [],
+     "unsupported_ok": null,
+     "outcome": "applied"
+    }
+   },
+   {
+    "raw": "{\"plan\": {\"schema\": \"arrange/arrangement@2\", \"piece\": \"Evening hymn (solo piano cover)\", \"revision\": 1, \"inputs\": {\"analysis\": \"piano-analysis.json\", \"notebook\": \"ARRANGEMENT.md\"}, \"clock\": {\"from\": \"piano-analysis.json#tempo_map\", \"status\": \"onsets+madmom-downbeat\", \"revision\": 0, \"time_signature\": \"4/4\", \"intervals\": \"half-open: exit is the first position not sounding\", \"domain_end_s\": 199.602}, \"sections\": [{\"id\": \"s1\", \"label\": \"intro\", \"bar_start\": 1, \"bar_end\": 8, \"t0\": 0.42, \"t1\": 39.363, \"source\": \"auto\"}, {\"id\": \"s2\", \"label\": \"verse 1\", \"bar_start\": 9, \"bar_end\": 24, \"t0\": 39.363, \"t1\": 117.88, \"source\": \"auto\"}, {\"id\": \"s3\", \"label\": \"chorus\", \"bar_start\": 25, \"bar_end\": 40, \"t0\": 117.88, \"t1\": 199.602, \"source\": \"auto\"}], \"spine\": {\"id\": \"piano\", \"kind\": \"take\", \"path\": \"takes/piano_master.wav\", \"sha256\": \"<sha256>\", \"class\": \"keyboard\"}, \"layers\": [{\"id\": \"L1\", \"name\": \"vocal\", \"class\": \"vocals\", \"kind\": \"generated\", \"text\": \"intimate, conversational, sits below the piano's top line\", \"from\": {\"cell\": \"verse 1\", \"component\": 0, \"raw\": \"<vocal: intimate, conversational, sits below the piano's top line !>\", \"chars\": [1, 69]}, \"anchors\": {\"enter\": {\"bar\": 9, \"beat\": 1.0}, \"exit\": {\"bar\": 25, \"beat\": 1.0}}, \"t0\": 39.363, \"t1\": 117.88, \"route\": \"score\", \"job\": {\"backend\": \"soulx-singer\", \"inputs\": {\"score\": \"jobs/L1/vocal.abc\", \"lyrics\": \"jobs/L1/lyrics.txt\"}, \"params\": {\"variants\": 2, \"transpose\": 0}}, \"conditions\": {\"depends_on\": [\"clock\", \"melody\"], \"audio_context\": [], \"score_condition\": \"melody\", \"voice_reference\": \"soulx:english\"}, \"candidates\": [{\"id\": \"L1c1\", \"status\": \"rendered\", \"path\": \"build/L1/c1.mp3\", \"parents\": {\"piano\": \"fixture\", \"clock\": 0}}, {\"id\": \"L1c2\", \"status\": \"rendered\", \"path\": \"build/L1/c2.mp3\", \"parents\": {\"piano\": \"fixture\", \"clock\": 0}}], \"chosen\": \"L1c1\", \"gain_db\": 0.0, \"owner\": {\"exists\": \"creator\", \"anchors\": \"creator\", \"route\": \"claude\", \"conditions\": \"claude\", \"prompt\": \"creator\", \"chosen\": \"claude\", \"gain\": \"claude\"}, \"status\": \"chosen\", \"stale\": false, \"stale_reason\": null, \"notes\": \"\", \"lyrics\": [\"Red brick and elm, the morning bell\", \"A hundred doors, a single hall\", \"We learn the words we cannot tell\", \"And find the quiet in it all\"]}, {\"id\": \"L2\", \"name\": \"vocal\", \"class\": \"vocals\", \"kind\": \"generated\", \"text\": \"open and full, harmony on the last line\", \"from\": {\"cell\": \"chorus\", \"component\": 0, \"raw\": \"<vocal: open and full, harmony on the last line !>\", \"chars\": [44, 94]}, \"anchors\": {\"enter\": {\"bar\": 25, \"beat\": 1.0}, \"exit\": {\"bar\": 41, \"beat\": 1.0}}, \"t0\": 117.88, \"t1\": 199.602, \"route\": \"score\", \"job\": {\"backend\": \"soulx-singer\", \"inputs\": {\"score\": \"jobs/L2/vocal.abc\", \"lyrics\": \"jobs/L2/lyrics.txt\"}, \"params\": {\"variants\": 2, \"transpose\": 0}}, \"conditions\": {\"depends_on\": [\"clock\", \"melody\"], \"audio_context\": [], \"score_condition\": \"melody\", \"voice_reference\": \"soulx:english\"}, \"candidates\": [{\"id\": \"L2c1\", \"status\": \"rendered\", \"path\": \"build/L2/c1.mp3\", \"parents\": {\"piano\": \"fixture\", \"clock\": 0}}, {\"id\": \"L2c2\", \"status\": \"rendered\", \"path\": \"build/L2/c2.mp3\", \"parents\": {\"piano\": \"fixture\", \"clock\": 0}}], \"chosen\": \"L2c1\", \"gain_db\": 0.0, \"owner\": {\"exists\": \"creator\", \"anchors\": \"creator\", \"route\": \"claude\", \"conditions\": \"claude\", \"prompt\": \"creator\", \"chosen\": \"claude\", \"gain\": \"claude\"}, \"status\": \"chosen\", \"stale\": false, \"stale_reason\": null, \"notes\": \"Strings arrive with the voice opening up.\", \"lyrics\": [\"Carry the light across the yard\", \"Let every window hold a star\", \"Nothing we learn is ever hard\", \"When we remember whose we are\"]}, {\"id\": \"L3\", \"name\": \"fx\", \"class\": \"fx\", \"kind\": \"generated\", \"text\": \"very quiet room tone / air, no pitch\", \"from\": {\"cell\": \"intro\", \"component\": 0, \"raw\": \"<fx: very quiet room tone / air, no pitch ?>\", \"chars\": [95, 139]}, \"anchors\": {\"enter\": {\"bar\": 1, \"beat\": 1.0}, \"exit\": {\"bar\": 9, \"beat\": 1.0}}, \"t0\": 0.42, \"t1\": 39.363, \"route\": \"audio\", \"job\": {\"backend\": \"ace-step/lego\", \"inputs\": {\"context_mix\": \"jobs/L3/cont",
+    "usage": {
+     "total_cost_usd": 0.40443425000000005,
+     "duration_api_ms": 78071,
+     "model": [
+      "claude-fable-5-1"
+     ]
+    },
+    "elapsed": 78.96318936347961,
+    "stale": [
+     "L7"
+    ],
+    "questions": [
+     "L7 brass is back as a generated audio layer over the chorus (bars 25–40, listening to piano + the chorus vocal L2), but its render prompt is still the notebook's placeholder wording ('empty placeholder track for horns, nothing decided yet'). Before I render, what should the horns actually do — e.g. soft sustained pads under the strings, or stabs/swells on the chorus downbeats — so I can rewrite the prompt?"
+    ],
+    "diff": [
+     "layers.L7.conditions.audio_context",
+     "layers.L7.conditions.depends_on",
+     "layers.L7.job",
+     "layers.L7.job.backend",
+     "layers.L7.job.inputs.context_mix",
+     "layers.L7.job.params.guidance",
+     "layers.L7.job.params.prompt",
+     "layers.L7.job.params.seed",
+     "layers.L7.job.params.steps",
+     "layers.L7.job.params.track_name",
+     "layers.L7.job.params.variants",
+     "layers.L7.kind",
+     "layers.L7.route",
+     "layers.L7.stub_reason"
+    ],
+    "validation": [],
+    "outcome": "applied",
+    "score": {
+     "recall": 1.0,
+     "precision": 0.857,
+     "collateral": [
+      "layers.L7.conditions.audio_context",
+      "layers.L7.conditions.depends_on"
+     ],
+     "protected_violations": [],
+     "stale_match": false,
+     "stale": [
+      "L7"
+     ],
+     "expected_stale": [],
+     "unsupported_ok": null,
+     "outcome": "applied"
+    }
+   }
+  ],
+  "patch": [
+   {
+    "raw": "{\"edits\": [{\"path\": \"layers.L7.kind\", \"value\": \"generated\"}, {\"path\": \"layers.L7.route\", \"value\": \"audio\"}, {\"path\": \"layers.L7.job\", \"value\": {\"backend\": \"ace-step/lego\", \"inputs\": {\"context_mix\": \"jobs/L7/context.wav\"}, \"params\": {\"track_name\": \"brass\", \"prompt\": \"empty placeholder track for horns, nothing decided yet, brass, key F major, around 49 BPM, intimate, cinematic by the end, never busy, no added vocals\", \"variants\": 3, \"guidance\": 7.0, \"steps\": 50, \"seed\": null}}}, {\"path\": \"layers.L7.stub_reason\", \"value\": null}, {\"path\": \"layers.L7.before_stub\", \"value\": null}, {\"path\": \"layers.L7.conditions.depends_on\", \"value\": [\"L2\", \"clock\", \"piano\"]}, {\"path\": \"layers.L7.conditions.audio_context\", \"value\": [\"piano\", \"L2\"]}], \"stale\": [\"L7\"], \"questions\": [\"Brass (L7) is restored as a generated audio layer over the chorus (bars 25–40), listening to the piano and the chorus vocal like the strings do. Its prompt is still the notebook's placeholder wording ('empty placeholder track for horns, nothing decided yet') — want to tell me what the horns should actually play before it renders, or hear a first pass as-is?\"], \"tempo_map_corrections\": []}",
+    "usage": {
+     "total_cost_usd": 0.35710425,
+     "duration_api_ms": 20207,
+     "model": [
+      "claude-fable-5-1"
+     ]
+    },
+    "elapsed": 21.185545444488525,
+    "edits": [
+     {
+      "path": "layers.L7.kind",
+      "value": "generated"
+     },
+     {
+      "path": "layers.L7.route",
+      "value": "audio"
+     },
+     {
+      "path": "layers.L7.job",
+      "value": {
+       "backend": "ace-step/lego",
+       "inputs": {
+        "context_mix": "jobs/L7/context.wav"
+       },
+       "params": {
+        "track_name": "brass",
+        "prompt": "empty placeholder track for horns, nothing decided yet, brass, key F major, around 49 BPM, intimate, cinematic by the end, never busy, no added vocals",
+        "variants": 3,
+        "guidance": 7.0,
+        "steps": 50,
+        "seed": null
+       }
+      }
+     },
+     {
+      "path": "layers.L7.stub_reason",
+      "value": null
+     },
+     {
+      "path": "layers.L7.before_stub",
+      "value": null
+     },
+     {
+      "path": "layers.L7.conditions.depends_on",
+      "value": [
+       "L2",
+       "clock",
+       "piano"
+      ]
+     },
+     {
+      "path": "layers.L7.conditions.audio_context",
+      "value": [
+       "piano",
+       "L2"
+      ]
+     }
+    ],
+    "failed_edits": [],
+    "stale": [
+     "L7"
+    ],
+    "questions": [
+     "Brass (L7) is restored as a generated audio layer over the chorus (bars 25–40), listening to the piano and the chorus vocal like the strings do. Its prompt is still the notebook's placeholder wording ('empty placeholder track for horns, nothing decided yet') — want to tell me what the horns should actually play before it renders, or hear a first pass as-is?"
+    ],
+    "diff": [
+     "layers.L7.before_stub",
+     "layers.L7.conditions.audio_context",
+     "layers.L7.conditions.depends_on",
+     "layers.L7.job",
+     "layers.L7.job.backend",
+     "layers.L7.job.inputs.context_mix",
+     "layers.L7.job.params.guidance",
+     "layers.L7.job.params.prompt",
+     "layers.L7.job.params.seed",
+     "layers.L7.job.params.steps",
+     "layers.L7.job.params.track_name",
+     "layers.L7.job.params.variants",
+     "layers.L7.kind",
+     "layers.L7.route",
+     "layers.L7.stub_reason"
+    ],
+    "validation": [],
+    "outcome": "applied",
+    "score": {
+     "recall": 1.0,
+     "precision": 0.8,
+     "collateral": [
+      "layers.L7.before_stub",
+      "layers.L7.conditions.audio_context",
+      "layers.L7.conditions.depends_on"
+     ],
+     "protected_violations": [],
+     "stale_match": false,
+     "stale": [
+      "L7"
+     ],
+     "expected_stale": [],
+     "unsupported_ok": null,
+     "outcome": "applied"
+    }
+   },
+   {
+    "raw": "{\"edits\": [{\"path\": \"layers.L7.kind\", \"value\": \"generated\"}, {\"path\": \"layers.L7.route\", \"value\": \"audio\"}, {\"path\": \"layers.L7.job\", \"value\": {\"backend\": \"ace-step/lego\", \"inputs\": {\"context_mix\": \"jobs/L7/context.wav\"}, \"params\": {\"track_name\": \"brass\", \"prompt\": \"empty placeholder track for horns, nothing decided yet, brass, key F major, around 49 BPM, intimate, cinematic by the end, never busy, no added vocals\", \"variants\": 3, \"guidance\": 7.0, \"steps\": 50, \"seed\": null}}}, {\"path\": \"layers.L7.conditions.depends_on\", \"value\": [\"L2\", \"clock\", \"piano\"]}, {\"path\": \"layers.L7.conditions.audio_context\", \"value\": [\"piano\", \"L2\"]}, {\"path\": \"layers.L7.stub_reason\", \"value\": null}, {\"path\": \"layers.L7.before_stub\", \"value\": null}], \"stale\": [\"L7\"], \"questions\": [\"L7 brass is restored as a generated audio layer over bars 25–40 (listening to the piano and the chorus vocal L2, like the strings). Its prompt is still the notebook's 'empty placeholder track for horns, nothing decided yet' — do you want to tell me what the horns should actually do (e.g. soft sustained pads under the strings, or a countermelody) before I render, or should I render with that text as-is?\"], \"tempo_map_corrections\": []}",
+    "usage": {
+     "total_cost_usd": 0.100856,
+     "duration_api_ms": 23774,
+     "model": [
+      "claude-fable-5-1"
+     ]
+    },
+    "elapsed": 24.635234832763672,
+    "edits": [
+     {
+      "path": "layers.L7.kind",
+      "value": "generated"
+     },
+     {
+      "path": "layers.L7.route",
+      "value": "audio"
+     },
+     {
+      "path": "layers.L7.job",
+      "value": {
+       "backend": "ace-step/lego",
+       "inputs": {
+        "context_mix": "jobs/L7/context.wav"
+       },
+       "params": {
+        "track_name": "brass",
+        "prompt": "empty placeholder track for horns, nothing decided yet, brass, key F major, around 49 BPM, intimate, cinematic by the end, never busy, no added vocals",
+        "variants": 3,
+        "guidance": 7.0,
+        "steps": 50,
+        "seed": null
+       }
+      }
+     },
+     {
+      "path": "layers.L7.conditions.depends_on",
+      "value": [
+       "L2",
+       "clock",
+       "piano"
+      ]
+     },
+     {
+      "path": "layers.L7.conditions.audio_context",
+      "value": [
+       "piano",
+       "L2"
+      ]
+     },
+     {
+      "path": "layers.L7.stub_reason",
+      "value": null
+     },
+     {
+      "path": "layers.L7.before_stub",
+      "value": null
+     }
+    ],
+    "failed_edits": [],
+    "stale": [
+     "L7"
+    ],
+    "questions": [
+     "L7 brass is restored as a generated audio layer over bars 25–40 (listening to the piano and the chorus vocal L2, like the strings). Its prompt is still the notebook's 'empty placeholder track for horns, nothing decided yet' — do you want to tell me what the horns should actually do (e.g. soft sustained pads under the strings, or a countermelody) before I render, or should I render with that text as-is?"
+    ],
+    "diff": [
+     "layers.L7.before_stub",
+     "layers.L7.conditions.audio_context",
+     "layers.L7.conditions.depends_on",
+     "layers.L7.job",
+     "layers.L7.job.backend",
+     "layers.L7.job.inputs.context_mix",
+     "layers.L7.job.params.guidance",
+     "layers.L7.job.params.prompt",
+     "layers.L7.job.params.seed",
+     "layers.L7.job.params.steps",
+     "layers.L7.job.params.track_name",
+     "layers.L7.job.params.variants",
+     "layers.L7.kind",
+     "layers.L7.route",
+     "layers.L7.stub_reason"
+    ],
+    "validation": [],
+    "outcome": "applied",
+    "score": {
+     "recall": 1.0,
+     "precision": 0.8,
+     "collateral": [
+      "layers.L7.before_stub",
+      "layers.L7.conditions.audio_context",
+      "layers.L7.conditions.depends_on"
+     ],
+     "protected_violations": [],
+     "stale_match": false,
+     "stale": [
+      "L7"
+     ],
+     "expected_stale": [],
+     "unsupported_ok": null,
+     "outcome": "applied"
+    }
+   },
+   {
+    "raw": "{\"edits\": [{\"path\": \"layers.L7.kind\", \"value\": \"generated\"}, {\"path\": \"layers.L7.route\", \"value\": \"audio\"}, {\"path\": \"layers.L7.job\", \"value\": {\"backend\": \"ace-step/lego\", \"inputs\": {\"context_mix\": \"jobs/L7/context.wav\"}, \"params\": {\"track_name\": \"brass\", \"prompt\": \"empty placeholder track for horns, nothing decided yet, brass, key F major, around 49 BPM, intimate, cinematic by the end, never busy, no added vocals\", \"variants\": 3, \"guidance\": 7.0, \"steps\": 50, \"seed\": null}}}, {\"path\": \"layers.L7.conditions.depends_on\", \"value\": [\"clock\", \"piano\"]}, {\"path\": \"layers.L7.conditions.audio_context\", \"value\": [\"piano\"]}, {\"path\": \"layers.L7.stub_reason\", \"value\": null}, {\"path\": \"layers.L7.before_stub\", \"value\": null}], \"stale\": [\"L7\"], \"questions\": [\"Brass (L7) is restored as a generated audio layer over the chorus (bars 25–40), listening to the piano, and has no candidates yet so it needs its first render. Its prompt still says 'empty placeholder track for horns, nothing decided yet' — want to tell me what the horns should do (e.g. soft sustained pads under the strings, or swells into the last line) so I can rewrite the prompt before rendering, or shall I render from the placeholder wording as a first listen?\"], \"tempo_map_corrections\": []}",
+    "usage": {
+     "total_cost_usd": 0.081656,
+     "duration_api_ms": 18949,
+     "model": [
+      "claude-fable-5-1"
+     ]
+    },
+    "elapsed": 19.814066171646118,
+    "edits": [
+     {
+      "path": "layers.L7.kind",
+      "value": "generated"
+     },
+     {
+      "path": "layers.L7.route",
+      "value": "audio"
+     },
+     {
+      "path": "layers.L7.job",
+      "value": {
+       "backend": "ace-step/lego",
+       "inputs": {
+        "context_mix": "jobs/L7/context.wav"
+       },
+       "params": {
+        "track_name": "brass",
+        "prompt": "empty placeholder track for horns, nothing decided yet, brass, key F major, around 49 BPM, intimate, cinematic by the end, never busy, no added vocals",
+        "variants": 3,
+        "guidance": 7.0,
+        "steps": 50,
+        "seed": null
+       }
+      }
+     },
+     {
+      "path": "layers.L7.conditions.depends_on",
+      "value": [
+       "clock",
+       "piano"
+      ]
+     },
+     {
+      "path": "layers.L7.conditions.audio_context",
+      "value": [
+       "piano"
+      ]
+     },
+     {
+      "path": "layers.L7.stub_reason",
+      "value": null
+     },
+     {
+      "path": "layers.L7.before_stub",
+      "value": null
+     }
+    ],
+    "failed_edits": [],
+    "stale": [
+     "L7"
+    ],
+    "questions": [
+     "Brass (L7) is restored as a generated audio layer over the chorus (bars 25–40), listening to the piano, and has no candidates yet so it needs its first render. Its prompt still says 'empty placeholder track for horns, nothing decided yet' — want to tell me what the horns should do (e.g. soft sustained pads under the strings, or swells into the last line) so I can rewrite the prompt before rendering, or shall I render from the placeholder wording as a first listen?"
+    ],
+    "diff": [
+     "layers.L7.before_stub",
+     "layers.L7.conditions.audio_context",
+     "layers.L7.conditions.depends_on",
+     "layers.L7.job",
+     "layers.L7.job.backend",
+     "layers.L7.job.inputs.context_mix",
+     "layers.L7.job.params.guidance",
+     "layers.L7.job.params.prompt",
+     "layers.L7.job.params.seed",
+     "layers.L7.job.params.steps",
+     "layers.L7.job.params.track_name",
+     "layers.L7.job.params.variants",
+     "layers.L7.kind",
+     "layers.L7.route",
+     "layers.L7.stub_reason"
+    ],
+    "validation": [],
+    "outcome": "applied",
+    "score": {
+     "recall": 1.0,
+     "precision": 0.8,
+     "collateral": [
+      "layers.L7.before_stub",
+      "layers.L7.conditions.audio_context",
+      "layers.L7.conditions.depends_on"
+     ],
+     "protected_violations": [],
+     "stale_match": false,
+     "stale": [
+      "L7"
+     ],
+     "expected_stale": [],
+     "unsupported_ok": null,
+     "outcome": "applied"
+    }
+   }
+  ],
+  "bare": [
+   {
+    "raw": "{\"plan\": {\"schema\": \"arrange/arrangement@2\", \"piece\": \"Evening hymn (solo piano cover)\", \"revision\": 0, \"inputs\": {\"analysis\": \"piano-analysis.json\", \"notebook\": \"ARRANGEMENT.md\"}, \"clock\": {\"from\": \"piano-analysis.json#tempo_map\", \"status\": \"onsets+madmom-downbeat\", \"revision\": 0, \"time_signature\": \"4/4\", \"intervals\": \"half-open: exit is the first position not sounding\", \"domain_end_s\": 199.602}, \"sections\": [{\"id\": \"s1\", \"label\": \"intro\", \"bar_start\": 1, \"bar_end\": 8, \"t0\": 0.42, \"t1\": 39.363, \"source\": \"auto\"}, {\"id\": \"s2\", \"label\": \"verse 1\", \"bar_start\": 9, \"bar_end\": 24, \"t0\": 39.363, \"t1\": 117.88, \"source\": \"auto\"}, {\"id\": \"s3\", \"label\": \"chorus\", \"bar_start\": 25, \"bar_end\": 40, \"t0\": 117.88, \"t1\": 199.602, \"source\": \"auto\"}], \"spine\": {\"id\": \"piano\", \"kind\": \"take\", \"path\": \"takes/piano_master.wav\", \"sha256\": \"<sha256>\", \"class\": \"keyboard\"}, \"layers\": [{\"id\": \"L1\", \"name\": \"vocal\", \"class\": \"vocals\", \"kind\": \"generated\", \"text\": \"intimate, conversational, sits below the piano's top line\", \"from\": {\"cell\": \"verse 1\", \"component\": 0, \"raw\": \"<vocal: intimate, conversational, sits below the piano's top line !>\", \"chars\": [1, 69]}, \"anchors\": {\"enter\": {\"bar\": 9, \"beat\": 1.0}, \"exit\": {\"bar\": 25, \"beat\": 1.0}}, \"t0\": 39.363, \"t1\": 117.88, \"route\": \"score\", \"job\": {\"backend\": \"soulx-singer\", \"inputs\": {\"score\": \"jobs/L1/vocal.abc\", \"lyrics\": \"jobs/L1/lyrics.txt\"}, \"params\": {\"variants\": 2, \"transpose\": 0}}, \"conditions\": {\"depends_on\": [\"clock\", \"melody\"], \"audio_context\": [], \"score_condition\": \"melody\", \"voice_reference\": \"soulx:english\"}, \"candidates\": [{\"id\": \"L1c1\", \"status\": \"rendered\", \"path\": \"build/L1/c1.mp3\", \"parents\": {\"piano\": \"fixture\", \"clock\": 0}}, {\"id\": \"L1c2\", \"status\": \"rendered\", \"path\": \"build/L1/c2.mp3\", \"parents\": {\"piano\": \"fixture\", \"clock\": 0}}], \"chosen\": \"L1c1\", \"gain_db\": 0.0, \"owner\": {\"exists\": \"creator\", \"anchors\": \"creator\", \"route\": \"claude\", \"conditions\": \"claude\", \"prompt\": \"creator\", \"chosen\": \"claude\", \"gain\": \"claude\"}, \"status\": \"chosen\", \"stale\": false, \"stale_reason\": null, \"notes\": \"\", \"lyrics\": [\"Red brick and elm, the morning bell\", \"A hundred doors, a single hall\", \"We learn the words we cannot tell\", \"And find the quiet in it all\"]}, {\"id\": \"L2\", \"name\": \"vocal\", \"class\": \"vocals\", \"kind\": \"generated\", \"text\": \"open and full, harmony on the last line\", \"from\": {\"cell\": \"chorus\", \"component\": 0, \"raw\": \"<vocal: open and full, harmony on the last line !>\", \"chars\": [44, 94]}, \"anchors\": {\"enter\": {\"bar\": 25, \"beat\": 1.0}, \"exit\": {\"bar\": 41, \"beat\": 1.0}}, \"t0\": 117.88, \"t1\": 199.602, \"route\": \"score\", \"job\": {\"backend\": \"soulx-singer\", \"inputs\": {\"score\": \"jobs/L2/vocal.abc\", \"lyrics\": \"jobs/L2/lyrics.txt\"}, \"params\": {\"variants\": 2, \"transpose\": 0}}, \"conditions\": {\"depends_on\": [\"clock\", \"melody\"], \"audio_context\": [], \"score_condition\": \"melody\", \"voice_reference\": \"soulx:english\"}, \"candidates\": [{\"id\": \"L2c1\", \"status\": \"rendered\", \"path\": \"build/L2/c1.mp3\", \"parents\": {\"piano\": \"fixture\", \"clock\": 0}}, {\"id\": \"L2c2\", \"status\": \"rendered\", \"path\": \"build/L2/c2.mp3\", \"parents\": {\"piano\": \"fixture\", \"clock\": 0}}], \"chosen\": \"L2c1\", \"gain_db\": 0.0, \"owner\": {\"exists\": \"creator\", \"anchors\": \"creator\", \"route\": \"claude\", \"conditions\": \"claude\", \"prompt\": \"creator\", \"chosen\": \"claude\", \"gain\": \"claude\"}, \"status\": \"chosen\", \"stale\": false, \"stale_reason\": null, \"notes\": \"Strings arrive with the voice opening up.\", \"lyrics\": [\"Carry the light across the yard\", \"Let every window hold a star\", \"Nothing we learn is ever hard\", \"When we remember whose we are\"]}, {\"id\": \"L3\", \"name\": \"fx\", \"class\": \"fx\", \"kind\": \"generated\", \"text\": \"very quiet room tone / air, no pitch\", \"from\": {\"cell\": \"intro\", \"component\": 0, \"raw\": \"<fx: very quiet room tone / air, no pitch ?>\", \"chars\": [95, 139]}, \"anchors\": {\"enter\": {\"bar\": 1, \"beat\": 1.0}, \"exit\": {\"bar\": 9, \"beat\": 1.0}}, \"t0\": 0.42, \"t1\": 39.363, \"route\": \"audio\", \"job\": {\"backend\": \"ace-step/lego\", \"inputs\": {\"context_mix\": \"jobs/L3/cont",
+    "usage": {
+     "total_cost_usd": 0.6748000000000001,
+     "duration_api_ms": 79860,
+     "model": [
+      "claude-fable-5-1"
+     ]
+    },
+    "elapsed": 82.02564096450806,
+    "stale": [
+     "L7"
+    ],
+    "questions": [
+     "Brass (L7) is restored as a generated audio layer over the whole chorus (bars 25–40), conditioned on the piano, the chorus vocal and the chorus strings. Its prompt is still the notebook's placeholder wording ('empty placeholder track for horns, nothing decided yet'), which will give the generator little to go on — want to describe the horns before it renders (e.g. soft French horn pad under the strings, swelling with the last line), or render as-is first?"
+    ],
+    "diff": [
+     "layers.L7.conditions.audio_context",
+     "layers.L7.conditions.depends_on",
+     "layers.L7.job",
+     "layers.L7.job.backend",
+     "layers.L7.job.inputs.context_mix",
+     "layers.L7.job.params.guidance",
+     "layers.L7.job.params.prompt",
+     "layers.L7.job.params.seed",
+     "layers.L7.job.params.steps",
+     "layers.L7.job.params.track_name",
+     "layers.L7.job.params.variants",
+     "layers.L7.kind",
+     "layers.L7.owner.exists",
+     "layers.L7.owner.route",
+     "layers.L7.route",
+     "layers.L7.stub_reason"
+    ],
+    "validation": [],
+    "outcome": "applied",
+    "score": {
+     "recall": 1.0,
+     "precision": 0.857,
+     "collateral": [
+      "layers.L7.conditions.audio_context",
+      "layers.L7.conditions.depends_on"
+     ],
+     "protected_violations": [],
+     "stale_match": false,
+     "stale": [
+      "L7"
+     ],
+     "expected_stale": [],
+     "unsupported_ok": null,
+     "outcome": "applied"
+    }
+   },
+   {
+    "raw": "{\"plan\": {\"schema\": \"arrange/arrangement@2\", \"piece\": \"Evening hymn (solo piano cover)\", \"revision\": 1, \"inputs\": {\"analysis\": \"piano-analysis.json\", \"notebook\": \"ARRANGEMENT.md\"}, \"clock\": {\"from\": \"piano-analysis.json#tempo_map\", \"status\": \"onsets+madmom-downbeat\", \"revision\": 0, \"time_signature\": \"4/4\", \"intervals\": \"half-open: exit is the first position not sounding\", \"domain_end_s\": 199.602}, \"sections\": [{\"id\": \"s1\", \"label\": \"intro\", \"bar_start\": 1, \"bar_end\": 8, \"t0\": 0.42, \"t1\": 39.363, \"source\": \"auto\"}, {\"id\": \"s2\", \"label\": \"verse 1\", \"bar_start\": 9, \"bar_end\": 24, \"t0\": 39.363, \"t1\": 117.88, \"source\": \"auto\"}, {\"id\": \"s3\", \"label\": \"chorus\", \"bar_start\": 25, \"bar_end\": 40, \"t0\": 117.88, \"t1\": 199.602, \"source\": \"auto\"}], \"spine\": {\"id\": \"piano\", \"kind\": \"take\", \"path\": \"takes/piano_master.wav\", \"sha256\": \"<sha256>\", \"class\": \"keyboard\"}, \"layers\": [{\"id\": \"L1\", \"name\": \"vocal\", \"class\": \"vocals\", \"kind\": \"generated\", \"text\": \"intimate, conversational, sits below the piano's top line\", \"from\": {\"cell\": \"verse 1\", \"component\": 0, \"raw\": \"<vocal: intimate, conversational, sits below the piano's top line !>\", \"chars\": [1, 69]}, \"anchors\": {\"enter\": {\"bar\": 9, \"beat\": 1.0}, \"exit\": {\"bar\": 25, \"beat\": 1.0}}, \"t0\": 39.363, \"t1\": 117.88, \"route\": \"score\", \"job\": {\"backend\": \"soulx-singer\", \"inputs\": {\"score\": \"jobs/L1/vocal.abc\", \"lyrics\": \"jobs/L1/lyrics.txt\"}, \"params\": {\"variants\": 2, \"transpose\": 0}}, \"conditions\": {\"depends_on\": [\"clock\", \"melody\"], \"audio_context\": [], \"score_condition\": \"melody\", \"voice_reference\": \"soulx:english\"}, \"candidates\": [{\"id\": \"L1c1\", \"status\": \"rendered\", \"path\": \"build/L1/c1.mp3\", \"parents\": {\"piano\": \"fixture\", \"clock\": 0}}, {\"id\": \"L1c2\", \"status\": \"rendered\", \"path\": \"build/L1/c2.mp3\", \"parents\": {\"piano\": \"fixture\", \"clock\": 0}}], \"chosen\": \"L1c1\", \"gain_db\": 0.0, \"owner\": {\"exists\": \"creator\", \"anchors\": \"creator\", \"route\": \"claude\", \"conditions\": \"claude\", \"prompt\": \"creator\", \"chosen\": \"claude\", \"gain\": \"claude\"}, \"status\": \"chosen\", \"stale\": false, \"stale_reason\": null, \"notes\": \"\", \"lyrics\": [\"Red brick and elm, the morning bell\", \"A hundred doors, a single hall\", \"We learn the words we cannot tell\", \"And find the quiet in it all\"]}, {\"id\": \"L2\", \"name\": \"vocal\", \"class\": \"vocals\", \"kind\": \"generated\", \"text\": \"open and full, harmony on the last line\", \"from\": {\"cell\": \"chorus\", \"component\": 0, \"raw\": \"<vocal: open and full, harmony on the last line !>\", \"chars\": [44, 94]}, \"anchors\": {\"enter\": {\"bar\": 25, \"beat\": 1.0}, \"exit\": {\"bar\": 41, \"beat\": 1.0}}, \"t0\": 117.88, \"t1\": 199.602, \"route\": \"score\", \"job\": {\"backend\": \"soulx-singer\", \"inputs\": {\"score\": \"jobs/L2/vocal.abc\", \"lyrics\": \"jobs/L2/lyrics.txt\"}, \"params\": {\"variants\": 2, \"transpose\": 0}}, \"conditions\": {\"depends_on\": [\"clock\", \"melody\"], \"audio_context\": [], \"score_condition\": \"melody\", \"voice_reference\": \"soulx:english\"}, \"candidates\": [{\"id\": \"L2c1\", \"status\": \"rendered\", \"path\": \"build/L2/c1.mp3\", \"parents\": {\"piano\": \"fixture\", \"clock\": 0}}, {\"id\": \"L2c2\", \"status\": \"rendered\", \"path\": \"build/L2/c2.mp3\", \"parents\": {\"piano\": \"fixture\", \"clock\": 0}}], \"chosen\": \"L2c1\", \"gain_db\": 0.0, \"owner\": {\"exists\": \"creator\", \"anchors\": \"creator\", \"route\": \"claude\", \"conditions\": \"claude\", \"prompt\": \"creator\", \"chosen\": \"claude\", \"gain\": \"claude\"}, \"status\": \"chosen\", \"stale\": false, \"stale_reason\": null, \"notes\": \"Strings arrive with the voice opening up.\", \"lyrics\": [\"Carry the light across the yard\", \"Let every window hold a star\", \"Nothing we learn is ever hard\", \"When we remember whose we are\"]}, {\"id\": \"L3\", \"name\": \"fx\", \"class\": \"fx\", \"kind\": \"generated\", \"text\": \"very quiet room tone / air, no pitch\", \"from\": {\"cell\": \"intro\", \"component\": 0, \"raw\": \"<fx: very quiet room tone / air, no pitch ?>\", \"chars\": [95, 139]}, \"anchors\": {\"enter\": {\"bar\": 1, \"beat\": 1.0}, \"exit\": {\"bar\": 9, \"beat\": 1.0}}, \"t0\": 0.42, \"t1\": 39.363, \"route\": \"audio\", \"job\": {\"backend\": \"ace-step/lego\", \"inputs\": {\"context_mix\": \"jobs/L3/cont",
+    "usage": {
+     "total_cost_usd": 0.4090150000000001,
+     "duration_api_ms": 84363,
+     "model": [
+      "claude-fable-5-1"
+     ]
+    },
+    "elapsed": 86.67229437828064,
+    "stale": [
+     "L7"
+    ],
+    "questions": [
+     "Brass is back as a generated audio layer over the whole chorus (bars 25–40), conditioned on the piano, the chorus vocal and the chorus strings, and queued to render. One thing to check before it runs: the only description in the notebook is 'empty placeholder track for horns, nothing decided yet', and that is what the generation prompt currently says. Do you want to tell me what the horns should do (e.g. soft sustained French horns under the strings, or a countermelody entering at bar 33), or should I render it as-is and we react to what comes back?"
+    ],
+    "diff": [
+     "layers.L7.conditions.audio_context",
+     "layers.L7.conditions.depends_on",
+     "layers.L7.job",
+     "layers.L7.job.backend",
+     "layers.L7.job.inputs.context_mix",
+     "layers.L7.job.params.guidance",
+     "layers.L7.job.params.prompt",
+     "layers.L7.job.params.seed",
+     "layers.L7.job.params.steps",
+     "layers.L7.job.params.track_name",
+     "layers.L7.job.params.variants",
+     "layers.L7.kind",
+     "layers.L7.owner.exists",
+     "layers.L7.route",
+     "layers.L7.stub_reason"
+    ],
+    "validation": [],
+    "outcome": "applied",
+    "score": {
+     "recall": 1.0,
+     "precision": 0.857,
+     "collateral": [
+      "layers.L7.conditions.audio_context",
+      "layers.L7.conditions.depends_on"
+     ],
+     "protected_violations": [],
+     "stale_match": false,
+     "stale": [
+      "L7"
+     ],
+     "expected_stale": [],
+     "unsupported_ok": null,
+     "outcome": "applied"
+    }
+   },
+   {
+    "raw": "{\"plan\": {\"schema\": \"arrange/arrangement@2\", \"piece\": \"Evening hymn (solo piano cover)\", \"revision\": 0, \"inputs\": {\"analysis\": \"piano-analysis.json\", \"notebook\": \"ARRANGEMENT.md\"}, \"clock\": {\"from\": \"piano-analysis.json#tempo_map\", \"status\": \"onsets+madmom-downbeat\", \"revision\": 0, \"time_signature\": \"4/4\", \"intervals\": \"half-open: exit is the first position not sounding\", \"domain_end_s\": 199.602}, \"sections\": [{\"id\": \"s1\", \"label\": \"intro\", \"bar_start\": 1, \"bar_end\": 8, \"t0\": 0.42, \"t1\": 39.363, \"source\": \"auto\"}, {\"id\": \"s2\", \"label\": \"verse 1\", \"bar_start\": 9, \"bar_end\": 24, \"t0\": 39.363, \"t1\": 117.88, \"source\": \"auto\"}, {\"id\": \"s3\", \"label\": \"chorus\", \"bar_start\": 25, \"bar_end\": 40, \"t0\": 117.88, \"t1\": 199.602, \"source\": \"auto\"}], \"spine\": {\"id\": \"piano\", \"kind\": \"take\", \"path\": \"takes/piano_master.wav\", \"sha256\": \"<sha256>\", \"class\": \"keyboard\"}, \"layers\": [{\"id\": \"L1\", \"name\": \"vocal\", \"class\": \"vocals\", \"kind\": \"generated\", \"text\": \"intimate, conversational, sits below the piano's top line\", \"from\": {\"cell\": \"verse 1\", \"component\": 0, \"raw\": \"<vocal: intimate, conversational, sits below the piano's top line !>\", \"chars\": [1, 69]}, \"anchors\": {\"enter\": {\"bar\": 9, \"beat\": 1.0}, \"exit\": {\"bar\": 25, \"beat\": 1.0}}, \"t0\": 39.363, \"t1\": 117.88, \"route\": \"score\", \"job\": {\"backend\": \"soulx-singer\", \"inputs\": {\"score\": \"jobs/L1/vocal.abc\", \"lyrics\": \"jobs/L1/lyrics.txt\"}, \"params\": {\"variants\": 2, \"transpose\": 0}}, \"conditions\": {\"depends_on\": [\"clock\", \"melody\"], \"audio_context\": [], \"score_condition\": \"melody\", \"voice_reference\": \"soulx:english\"}, \"candidates\": [{\"id\": \"L1c1\", \"status\": \"rendered\", \"path\": \"build/L1/c1.mp3\", \"parents\": {\"piano\": \"fixture\", \"clock\": 0}}, {\"id\": \"L1c2\", \"status\": \"rendered\", \"path\": \"build/L1/c2.mp3\", \"parents\": {\"piano\": \"fixture\", \"clock\": 0}}], \"chosen\": \"L1c1\", \"gain_db\": 0.0, \"owner\": {\"exists\": \"creator\", \"anchors\": \"creator\", \"route\": \"claude\", \"conditions\": \"claude\", \"prompt\": \"creator\", \"chosen\": \"claude\", \"gain\": \"claude\"}, \"status\": \"chosen\", \"stale\": false, \"stale_reason\": null, \"notes\": \"\", \"lyrics\": [\"Red brick and elm, the morning bell\", \"A hundred doors, a single hall\", \"We learn the words we cannot tell\", \"And find the quiet in it all\"]}, {\"id\": \"L2\", \"name\": \"vocal\", \"class\": \"vocals\", \"kind\": \"generated\", \"text\": \"open and full, harmony on the last line\", \"from\": {\"cell\": \"chorus\", \"component\": 0, \"raw\": \"<vocal: open and full, harmony on the last line !>\", \"chars\": [44, 94]}, \"anchors\": {\"enter\": {\"bar\": 25, \"beat\": 1.0}, \"exit\": {\"bar\": 41, \"beat\": 1.0}}, \"t0\": 117.88, \"t1\": 199.602, \"route\": \"score\", \"job\": {\"backend\": \"soulx-singer\", \"inputs\": {\"score\": \"jobs/L2/vocal.abc\", \"lyrics\": \"jobs/L2/lyrics.txt\"}, \"params\": {\"variants\": 2, \"transpose\": 0}}, \"conditions\": {\"depends_on\": [\"clock\", \"melody\"], \"audio_context\": [], \"score_condition\": \"melody\", \"voice_reference\": \"soulx:english\"}, \"candidates\": [{\"id\": \"L2c1\", \"status\": \"rendered\", \"path\": \"build/L2/c1.mp3\", \"parents\": {\"piano\": \"fixture\", \"clock\": 0}}, {\"id\": \"L2c2\", \"status\": \"rendered\", \"path\": \"build/L2/c2.mp3\", \"parents\": {\"piano\": \"fixture\", \"clock\": 0}}], \"chosen\": \"L2c1\", \"gain_db\": 0.0, \"owner\": {\"exists\": \"creator\", \"anchors\": \"creator\", \"route\": \"claude\", \"conditions\": \"claude\", \"prompt\": \"creator\", \"chosen\": \"claude\", \"gain\": \"claude\"}, \"status\": \"chosen\", \"stale\": false, \"stale_reason\": null, \"notes\": \"Strings arrive with the voice opening up.\", \"lyrics\": [\"Carry the light across the yard\", \"Let every window hold a star\", \"Nothing we learn is ever hard\", \"When we remember whose we are\"]}, {\"id\": \"L3\", \"name\": \"fx\", \"class\": \"fx\", \"kind\": \"generated\", \"text\": \"very quiet room tone / air, no pitch\", \"from\": {\"cell\": \"intro\", \"component\": 0, \"raw\": \"<fx: very quiet room tone / air, no pitch ?>\", \"chars\": [95, 139]}, \"anchors\": {\"enter\": {\"bar\": 1, \"beat\": 1.0}, \"exit\": {\"bar\": 9, \"beat\": 1.0}}, \"t0\": 0.42, \"t1\": 39.363, \"route\": \"audio\", \"job\": {\"backend\": \"ace-step/lego\", \"inputs\": {\"context_mix\": \"jobs/L3/cont",
+    "usage": {
+     "total_cost_usd": 0.380715,
+     "duration_api_ms": 73113,
+     "model": [
+      "claude-fable-5-1"
+     ]
+    },
+    "elapsed": 75.0411548614502,
+    "stale": [
+     "L7"
+    ],
+    "questions": [
+     "Brass (L7) is back as a generated audio layer over the chorus (bars 25–41, ace-step/lego, 3 variants) and needs its first render. Its prompt still reads 'empty placeholder track for horns, nothing decided yet' straight from the notebook — tell me what the horns should actually do (e.g. long sustained pads under the strings, or a countermelody from bar 33) and I'll update the prompt before rendering; otherwise I'll render it as-is."
+    ],
+    "diff": [
+     "layers.L7.conditions.audio_context",
+     "layers.L7.conditions.depends_on",
+     "layers.L7.job",
+     "layers.L7.job.backend",
+     "layers.L7.job.inputs.context_mix",
+     "layers.L7.job.params.guidance",
+     "layers.L7.job.params.prompt",
+     "layers.L7.job.params.seed",
+     "layers.L7.job.params.steps",
+     "layers.L7.job.params.track_name",
+     "layers.L7.job.params.variants",
+     "layers.L7.kind",
+     "layers.L7.owner.exists",
+     "layers.L7.owner.route",
+     "layers.L7.route",
+     "layers.L7.stub_reason"
+    ],
+    "validation": [],
+    "outcome": "applied",
+    "score": {
+     "recall": 1.0,
+     "precision": 0.857,
+     "collateral": [
+      "layers.L7.conditions.audio_context",
+      "layers.L7.conditions.depends_on"
+     ],
+     "protected_violations": [],
+     "stale_match": false,
+     "stale": [
+      "L7"
+     ],
+     "expected_stale": [],
+     "unsupported_ok": null,
+     "outcome": "applied"
+    }
+   }
+  ]
+ }
+}

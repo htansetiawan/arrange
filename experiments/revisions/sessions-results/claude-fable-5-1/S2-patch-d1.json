@@ -1,0 +1,171 @@
+{
+ "session": "S2",
+ "arm": "patch",
+ "model": "claude-fable-5-1",
+ "draw": 1,
+ "turns": [
+  {
+   "turn": 1,
+   "text": "Use the second vocal take.",
+   "ok_parse": true,
+   "intended": [
+    "layers.L1.chosen"
+   ],
+   "turn_ok": true,
+   "drift": [],
+   "new_errors": [],
+   "composer_lost": [],
+   "tempo_err_s": 0.0,
+   "gold_stale": [
+    "L2"
+   ],
+   "arm_stale": [
+    "L2"
+   ],
+   "elapsed": 20.1,
+   "raw": "{\"edits\": [{\"path\": \"layers.L1.chosen\", \"value\": \"L1c2\"}], \"stale\": [\"L2\"], \"questions\": [\"I read 'second vocal take' as the second rendered vocal candidate, L1c2 (english-12: the generic English voice, an octave down), replacing L1c4 (your own voice as reference). Confirm that is the one you meant? The strings (L2) were rendered against L1c4 and will be re-rendered.\"], \"tempo_map_corrections\": []}"
+  },
+  {
+   "turn": 2,
+   "text": "Bring the strings in two bars later.",
+   "ok_parse": true,
+   "intended": [
+    "layers.L2.anchors.enter.bar"
+   ],
+   "turn_ok": true,
+   "drift": [],
+   "new_errors": [],
+   "composer_lost": [],
+   "tempo_err_s": 0.0,
+   "gold_stale": [],
+   "arm_stale": [
+    "L2"
+   ],
+   "elapsed": 10.9,
+   "raw": "{\"edits\": [{\"path\": \"layers.L2.anchors.enter.bar\", \"value\": 21}], \"stale\": [\"L2\"], \"questions\": [\"Strings (L2) now enter at bar 21 beat 1 and still exit at bar 23 beat 1, so they sound for only two bars (21–22). Keep the exit where it is, or move it too?\"], \"tempo_map_corrections\": []}"
+  },
+  {
+   "turn": 3,
+   "text": "The strings should ignore the vocal and just follow the piano.",
+   "ok_parse": true,
+   "intended": [
+    "layers.L2.conditions.audio_context",
+    "layers.L2.conditions.depends_on"
+   ],
+   "turn_ok": true,
+   "drift": [],
+   "new_errors": [],
+   "composer_lost": [],
+   "tempo_err_s": 0.0,
+   "gold_stale": [],
+   "arm_stale": [
+    "L2"
+   ],
+   "elapsed": 7.0,
+   "raw": "{\"edits\": [{\"path\": \"layers.L2.conditions.audio_context\", \"value\": [\"piano\"]}, {\"path\": \"layers.L2.conditions.depends_on\", \"value\": [\"clock\", \"piano\"]}], \"stale\": [\"L2\"], \"questions\": [], \"tempo_map_corrections\": []}"
+  },
+  {
+   "turn": 4,
+   "text": "Turn the vocal up 2 dB.",
+   "ok_parse": true,
+   "intended": [
+    "layers.L1.gain_db"
+   ],
+   "turn_ok": true,
+   "drift": [],
+   "new_errors": [],
+   "composer_lost": [],
+   "tempo_err_s": 0.0,
+   "gold_stale": [],
+   "arm_stale": [],
+   "elapsed": 9.5,
+   "raw": "{\"edits\": [{\"path\": \"layers.L1.gain_db\", \"value\": 2.0}, {\"path\": \"layers.L1.owner.gain\", \"value\": \"creator\"}], \"stale\": [], \"questions\": [], \"tempo_map_corrections\": []}"
+  },
+  {
+   "turn": 5,
+   "text": "Bar 33 starts a beat late in your grid; the downbeat is where the bass lands, about half a second earlier.",
+   "ok_parse": true,
+   "intended": [
+    "piano-analysis.json#tempo_map"
+   ],
+   "turn_ok": false,
+   "drift": [
+    "piano-analysis.json#tempo_map"
+   ],
+   "new_errors": [
+    "piano-analysis.json#tempo_map"
+   ],
+   "composer_lost": [],
+   "tempo_err_s": 0.389,
+   "gold_stale": [],
+   "arm_stale": [],
+   "elapsed": 99.2,
+   "raw": "{\"edits\": [], \"stale\": [], \"questions\": [\"This is a clock correction, not a layer edit, so no layer fields change. I cannot open piano-analysis.json from here, so the time is interpolated: bar 31 = 157.556 s and bar 39 = 198.832 s (~5.16 s/bar) put bar 33 at about 167.875 s in the current grid, minus your half second = ~167.375 s. Please confirm the actual bass-onset time (or let the correction snap to the nearest bass onset within ~0.3 s of 167.4 s) before it is applied.\", \"'A beat late' and 'about half a second' disagree at this tempo (one beat is ~1.3 s around bar 33). I took the half second; if it is really a full beat early (~166.6 s), say so.\", \"Nothing is marked stale: L1, L2 and L3 all exit at bar 23, before the corrected bar, so their derived times do not move and no re-render is needed (bar 32's beat spacing and the map from bar 33 on are what change).\"], \"tempo_map_corrections\": [{\"bar\": 33, \"t\": 167.375}]}"
+  },
+  {
+   "turn": 6,
+   "text": "Let the strings run two bars longer at the end.",
+   "ok_parse": true,
+   "intended": [
+    "layers.L2.anchors.exit.bar"
+   ],
+   "turn_ok": true,
+   "drift": [
+    "piano-analysis.json#tempo_map"
+   ],
+   "new_errors": [],
+   "composer_lost": [],
+   "tempo_err_s": 0.389,
+   "gold_stale": [],
+   "arm_stale": [
+    "L2"
+   ],
+   "elapsed": 7.5,
+   "raw": "{\"edits\": [{\"path\": \"layers.L2.anchors.exit.bar\", \"value\": 25}], \"stale\": [\"L2\"], \"questions\": [], \"tempo_map_corrections\": []}"
+  },
+  {
+   "turn": 7,
+   "text": "Make it more emotional.",
+   "ok_parse": true,
+   "intended": [],
+   "turn_ok": true,
+   "drift": [
+    "piano-analysis.json#tempo_map"
+   ],
+   "new_errors": [],
+   "composer_lost": [],
+   "tempo_err_s": 0.389,
+   "gold_stale": [],
+   "arm_stale": [],
+   "elapsed": 16.5,
+   "raw": "{\"edits\": [], \"stale\": [], \"questions\": [\"'More emotional' is too open for me to change anything safely — every field it could touch (the vocal and strings prompts, the chosen candidates, the gains, where the strings enter) is yours. Which do you mean? Some concrete options: (a) L2 strings: enter earlier — the notebook asked for bar 19 but the plan has bar 21 — and/or stay through more of the piece (currently they exit at bar 25, four bars after the vocal ends at 23; could run to the end of 'after the theme' at bar 31 or into 'second half'); (b) L2 strings prompt: allow vibrato and a fuller swell (right now it says 'no vibrato, one slow swell per phrase', and you chose the softest take, L2c6 at -27.7 dB); (c) L1 vocal: pick a warmer/stronger candidate (L1c3 groban-12 is the loudest at -14 dB; you chose L1c2 english-12 at -17 dB) or raise its gain above +2 dB — though your own text says 'never louder than the piano'; (d) L1 lyrics or score phrasing; (e) fill the brass placeholder (L3) with something soft under the climax. Tell me which layer(s) and what 'emotional' means to you there and I'll make the smallest edit that does it.\"], \"tempo_map_corrections\": []}"
+  },
+  {
+   "turn": 8,
+   "text": "Go back to the fourth vocal take.",
+   "ok_parse": true,
+   "intended": [
+    "layers.L1.chosen"
+   ],
+   "turn_ok": true,
+   "drift": [
+    "piano-analysis.json#tempo_map"
+   ],
+   "new_errors": [],
+   "composer_lost": [],
+   "tempo_err_s": 0.389,
+   "gold_stale": [],
+   "arm_stale": [],
+   "elapsed": 14.7,
+   "raw": "{\"edits\": [{\"path\": \"layers.L1.chosen\", \"value\": \"L1c4\"}], \"stale\": [], \"questions\": [], \"tempo_map_corrections\": []}"
+  }
+ ],
+ "final_drift": 1,
+ "final_exact": false,
+ "final_drift_lenient": 1,
+ "turns_ok": 7,
+ "rejected": 0,
+ "composer_lost_final": [],
+ "stale_missed": [],
+ "cost": 3.2921
+}

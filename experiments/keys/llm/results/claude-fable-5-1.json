@@ -1,0 +1,965 @@
+{
+ "model": "claude-fable-5-1",
+ "rows": [
+  {
+   "case": "attya/buble",
+   "cond": "name",
+   "draw": 1,
+   "shift": -5,
+   "gold": -8,
+   "answer": "{\"shift\": -5, \"why\": \"Dropping a fourth puts the tune at F#3–A4 with the tessitura centered around A#3 and the 90th percentile at F#4, right in Bublé's warm crooner sweet spot, while the A4 climax stays within the belted top he uses on his own records.\"}",
+   "cost": 0.44301,
+   "elapsed": 43.7
+  },
+  {
+   "case": "attya/buble",
+   "cond": "name",
+   "draw": 2,
+   "shift": -6,
+   "gold": -8,
+   "answer": "{\"shift\": -6, \"why\": \"Dropping a tritone puts the melody at F3–G#4 with its median around A3 and the climax on G#4, squarely in Bublé's warm baritone-crooner sweet spot where his tone stays rich on the low phrases and the top notes carry his signature bright, effortless lift without straining.\"}",
+   "cost": 0.10155175,
+   "elapsed": 32.9
+  },
+  {
+   "case": "attya/buble",
+   "cond": "name",
+   "draw": 3,
+   "shift": -5,
+   "gold": -8,
+   "answer": "{\"shift\": -5, \"why\": \"Dropping a perfect fourth puts the melody at F#3–A4 with the median around A#3/B3 and the upper tenth around F#4, which sits squarely in Bublé's crooning baritone sweet spot while the A4 climax stays a note he sings with ease rather than straining at a D5.\"}",
+   "cost": 0.15860174999999999,
+   "elapsed": 48.7
+  },
+  {
+   "case": "attya/buble",
+   "cond": "numbers",
+   "draw": 1,
+   "shift": -7,
+   "gold": -8,
+   "answer": "{\"shift\": -7, \"why\": \"Dropping a fifth puts the melody's floor (B3→E3) right on the singer's 10th percentile and its median (D#4→G#3) just under his A3 median, so the bulk of the tune sits in his G3–B3 sweet spot while only the brief peaks (B4→E4, D5→G4) poke slightly above his measured D4 top.\"}",
+   "cost": 0.22853325,
+   "elapsed": 17.8
+  },
+  {
+   "case": "attya/buble",
+   "cond": "numbers",
+   "draw": 2,
+   "shift": -7,
+   "gold": -8,
+   "answer": "{\"shift\": -7, \"why\": \"Down a fifth puts the melody's 10th percentile exactly on Bublé's E3, its median on G#3 right beside his A3 center, and its 90th on E4 only a tone above his D4, so the song's weight sits in his warmest baritone zone while the D5 peak lands on a sustainable G4.\"}",
+   "cost": 0.10381625,
+   "elapsed": 30.7
+  },
+  {
+   "case": "attya/buble",
+   "cond": "numbers",
+   "draw": 3,
+   "shift": -7,
+   "gold": -8,
+   "answer": "{\"shift\": -7, \"why\": \"Dropping 7 semitones puts the melody's floor (B3→E3) exactly on the singer's 10th percentile and its median (D#4→G#3) right beside his measured A3 median, while the top of the tune (B4→E4, peak G4) sits only a step or two above his 90th percentile D4 rather than a 5th above it, so nearly all the singing lands where the clone was actually trained.\"",
+   "cost": 0.07221625,
+   "elapsed": 19.7
+  },
+  {
+   "case": "attya/buble",
+   "cond": "anon",
+   "draw": 1,
+   "shift": -7,
+   "gold": -8,
+   "answer": "{\"shift\": -7, \"why\": \"Dropping a fifth puts the melody's 10th-percentile B3 right on the singer's E3 floor, its median D#4 at G#3 inside the singer's dense G3–A3 zone, and its 90th-percentile B4 at E4 only a step above the singer's D4 ceiling, so the brief G4 peak is the only stretch while the bulk of the tune sits where this voice actually lives.\"",
+   "cost": 0.28227325,
+   "elapsed": 31.4
+  },
+  {
+   "case": "attya/buble",
+   "cond": "anon",
+   "draw": 2,
+   "shift": -7,
+   "gold": -8,
+   "answer": "{\"shift\": -7, \"why\": \"Dropping a fifth puts the melody's floor (B3→E3) exactly on the singer's 10th percentile and its time-weighted median (D#4→G#3) right beside the singer's median A3, so the bulk of the tune sits in the G3–B3 sweet spot while the B4 climaxes land at E4, only a touch above the singer's 90th percentile D4.\"",
+   "cost": 0.0672155,
+   "elapsed": 18.5
+  },
+  {
+   "case": "attya/buble",
+   "cond": "anon",
+   "draw": 3,
+   "shift": -8,
+   "gold": -8,
+   "answer": "{\"shift\": -8, \"why\": \"Dropping a minor sixth centers the melody's B3–B4 body (→ D#3–D#4) over the singer's E3–D4 core, putting the time-weighted median at G3 inside their G3–B3 sweet spot while keeping the D5 climax down at F#4 so the clone never has to reach far above its recorded ceiling.\"}",
+   "cost": 0.11311550000000001,
+   "elapsed": 31.7
+  },
+  {
+   "case": "attya/buble",
+   "cond": "image",
+   "draw": 1,
+   "shift": -8,
+   "gold": -8,
+   "answer": "{\"shift\": -8, \"why\": \"Voice A's recording lives between roughly E3 and a hard ceiling at E4 (median ~A3) while the melody spans B3–D5 (median D#4); dropping 8 semitones maps the song's B3–D5 onto D#3–E4 so the climactic B4/C5/D5 land on D4–E4 where the voice still has real time instead of above its ceiling, while the frequent low B3/C4 fall on D#3/E3 at the quiet-but-sung bottom of the range.\"}",
+   "cost": 1.389365,
+   "elapsed": 179.6
+  },
+  {
+   "case": "attya/buble",
+   "cond": "image",
+   "draw": 2,
+   "shift": -7,
+   "gold": -8,
+   "answer": "{\"shift\": -7, \"why\": \"Voice A lives between E3 and E4 (peaks G3–A3, median A3, nothing above E4), so dropping the B3–D5 melody a fifth to E3–G4 puts its heavy B3–D#4 and G#4–B4 blocks squarely on E3–G#3 and C#4–E4 with only the two brief top notes (C5/D5 → F4/G4) grazing the ceiling, whereas −8 pushes 14% of the song down to a D#3 the singer barely uses and −6 leaves 17% above E4.\"}",
+   "cost": 1.03056925,
+   "elapsed": 143.9
+  },
+  {
+   "case": "attya/buble",
+   "cond": "image",
+   "draw": 3,
+   "shift": -7,
+   "gold": -8,
+   "answer": "{\"shift\": -7, \"why\": \"Dropping a fifth puts the song's working span B3–B4 onto E3–E4, exactly the octave Voice A actually sings, with the melody's median D#4 landing at G#3 inside the singer's G3–A3 sweet spot; only the rare C5/D5 (≈4% of the song) poke just above their E4 ceiling, whereas -6 would push 16% of the song above E4 and -8 would drop 13% below E3.\"}",
+   "cost": 0.616881,
+   "elapsed": 102.9
+  },
+  {
+   "case": "attya/jackson",
+   "cond": "name",
+   "draw": 1,
+   "shift": -3,
+   "gold": -4,
+   "answer": "{\"shift\": -3, \"why\": \"Moving down a minor third puts the melody at G#3–B4 with its median around C4, which centres the long sustained tones in Michael Jackson's light-tenor sweet spot (roughly A3–E4) and caps the climactic peak at B4, a note he sang in full voice without pushing into falsetto or strain.\"}",
+   "cost": 0.24522325,
+   "elapsed": 25.2
+  },
+  {
+   "case": "attya/jackson",
+   "cond": "name",
+   "draw": 2,
+   "shift": 0,
+   "gold": -4,
+   "answer": "{\"shift\": 0, \"why\": \"The written melody already sits B3–B4 with a brief D5 peak, which lands squarely in Michael Jackson's bright tenor chest/mix tessitura (think Billie Jean verses up through Man in the Mirror belts), so any upward move would push 10% of the song above C5 into strain and any downward move would drop the body into his thinner low register.\"}",
+   "cost": 0.11685174999999999,
+   "elapsed": 37.2
+  },
+  {
+   "case": "attya/jackson",
+   "cond": "name",
+   "draw": 3,
+   "shift": 2,
+   "gold": -4,
+   "answer": "{\"shift\": 2, \"why\": \"Moving up a whole step puts the melody at C#4–E5 with a median around F4 and the top 10% at C#5–E5, which centers it in Michael Jackson's bright tenor sweet spot (his verses live around E4–G4 and his iconic chorus belts sit at B4–Eb5), while lifting the heavily-used bottom note off B3 where his voice turns thin and breathy.\"}",
+   "cost": 0.5426517500000001,
+   "elapsed": 161.3
+  },
+  {
+   "case": "attya/jackson",
+   "cond": "numbers",
+   "draw": 1,
+   "shift": -1,
+   "gold": -4,
+   "answer": "{\"shift\": -1, \"why\": \"Dropping a half step puts the melody's median (D#4→D4) exactly on the singer's measured median and tucks its 90th percentile (B4→A#4) under his B4, keeping the whole body of the tune in his best-sounding D4–G#4 zone while the brief C#5 peak stays within the upper reach he actually uses.\"}",
+   "cost": 0.22165325000000002,
+   "elapsed": 15.9
+  },
+  {
+   "case": "attya/jackson",
+   "cond": "numbers",
+   "draw": 2,
+   "shift": -2,
+   "gold": -4,
+   "answer": "{\"shift\": -2, \"why\": \"Down a whole step centers the melody's B3–B4 core on Michael's G3–B4 working band (median lands on C#4 next to his D4), keeps the D5 climax at C5 just a hair above his 90th-percentile B4, and still leaves the low notes at A3 comfortably above his G3 floor.\"}",
+   "cost": 0.047316500000000004,
+   "elapsed": 13.6
+  },
+  {
+   "case": "attya/jackson",
+   "cond": "numbers",
+   "draw": 3,
+   "shift": -1,
+   "gold": -4,
+   "answer": "{\"shift\": -1, \"why\": \"A one-semitone drop puts the melody's median D#4 exactly on Jackson's median D4 and tucks the 90th percentile (B4→Bb4) just under his, keeping everything in his densest, best-sounding register while the low end (Bb3) stays well clear of his G3 floor.\"}",
+   "cost": 0.0359665,
+   "elapsed": 9.9
+  },
+  {
+   "case": "attya/jackson",
+   "cond": "anon",
+   "draw": 1,
+   "shift": -2,
+   "gold": -4,
+   "answer": "{\"shift\": -2, \"why\": \"Dropping a whole step puts the melody's median at C#4 and its 90th percentile at A4, nestling the tune inside the singer's D4-centred tessitura with peaks at C5 just brushing their B4 top and lows at A3 comfortably above their G3 floor.\"}",
+   "cost": 0.21414324999999998,
+   "elapsed": 12.9
+  },
+  {
+   "case": "attya/jackson",
+   "cond": "anon",
+   "draw": 2,
+   "shift": -2,
+   "gold": -4,
+   "answer": "{\"shift\": -2, \"why\": \"Dropping a whole step puts the melody's median at C#4 next to the singer's D4 center, keeps the 90th-percentile A4 under the singer's B4, and brings the climactic D5 down to C5 so the clone never strains at the top while the lowest note (A3) stays well above the singer's G3 floor.\"}",
+   "cost": 0.07141575,
+   "elapsed": 21.6
+  },
+  {
+   "case": "attya/jackson",
+   "cond": "anon",
+   "draw": 3,
+   "shift": -2,
+   "gold": -4,
+   "answer": "{\"shift\": -2, \"why\": \"Dropping two semitones puts the melody's median at C#4 next to the singer's D4 center, keeps the bulk (A3–A4) well inside the G3–B4 band the voice actually lives in, and brings the climactic D5 down to C5, just a touch above the singer's B4 90th percentile so the peak rings rather than strains.\"}",
+   "cost": 0.07246575,
+   "elapsed": 19.8
+  },
+  {
+   "case": "attya/jackson",
+   "cond": "image",
+   "draw": 1,
+   "shift": -3,
+   "gold": -4,
+   "answer": "{\"shift\": -3, \"why\": \"Voice A lives between about G3 and B4 (median D4, strongest notes A3/D4/G#4) and essentially never sings above B4, so dropping the melody a minor third puts its climactic D5 on their top usable B4, moves the heavily-used B4 onto their best note G#4, and keeps the whole melody (G#3–B4) inside the 5th–95th percentile of where this singer actually sings.\"}",
+   "cost": 1.54766175,
+   "elapsed": 172.9
+  },
+  {
+   "case": "attya/jackson",
+   "cond": "image",
+   "draw": 2,
+   "shift": -2,
+   "gold": -4,
+   "answer": "```json\n{\"shift\": -2, \"why\": \"Voice A lives between G3 and B4 (median D4, almost nothing above C5), so dropping the melody a whole tone puts its core octave B3–B4 at A3–A4 — dead centre of the singer's range — brings the top D5 down to C5 (their ceiling, where they still genuinely sing) and keeps the bottom at A3, one of their strongest notes.\"}\n```",
+   "cost": 1.2607039999999998,
+   "elapsed": 218.0
+  },
+  {
+   "case": "attya/jackson",
+   "cond": "image",
+   "draw": 3,
+   "shift": -3,
+   "gold": -4,
+   "answer": "All measurements are done; the scoring table above gives me what I need, so no further tool calls — here is the decision.\n\nSinger's recorded tessitura: 10th pct G3, median D4, 90th pct A#4, 95th pct B4; essentially nothing above C5. The written melody (B3–D5) already sits a touch high for that: at shift 0, the C5/D5 notes (4% of the song, including the climax) land where the singer has almost no data, and at −1/−2 the top note still falls on C#5/C5, the thin edge of their range. −3 is the smallest shift that puts every note inside the solid band.\n\n```json\n{\"shift\": -3, \"why\": \"Moving down 3 se",
+   "cost": 1.48172475,
+   "elapsed": 236.5
+  },
+  {
+   "case": "attya/clarkson",
+   "cond": "name",
+   "draw": 1,
+   "shift": 3,
+   "gold": 2,
+   "answer": "{\"shift\": 3, \"why\": \"Moving up three semitones puts the melody at D4–F5 with its center around F#4 and the top tenth around D5, so the bulk sits in Kelly Clarkson's warm, full mid-voice while the climax lands on the D5–F5 belt notes that are her signature, avoiding the breathy, less characteristic B3 bottom of the written key.\"}",
+   "cost": 0.38435,
+   "elapsed": 26.4
+  },
+  {
+   "case": "attya/clarkson",
+   "cond": "name",
+   "draw": 2,
+   "shift": 2,
+   "gold": 2,
+   "answer": "{\"shift\": 2, \"why\": \"Moving up two semitones puts the melody's center around F4 and its climaxes at C#5–E5, right in Kelly Clarkson's powerful, warm chest-belt sweet spot, while the lowest note (C#4) stays well above where her tone thins out.\"}",
+   "cost": 0.09535225,
+   "elapsed": 28.8
+  },
+  {
+   "case": "attya/clarkson",
+   "cond": "name",
+   "draw": 3,
+   "shift": 2,
+   "gold": 2,
+   "answer": "{\"shift\": 2, \"why\": \"Moving up a whole step puts the melody at C#4–E5 with the time-weighted center around F4, keeping the low notes clear of Kelly Clarkson's weaker bottom while landing the climactic B4–D5 phrases at C#5–E5, exactly where her signature mixed belt sounds richest without straining.\"}",
+   "cost": 0.04965225,
+   "elapsed": 18.6
+  },
+  {
+   "case": "attya/clarkson",
+   "cond": "numbers",
+   "draw": 1,
+   "shift": 1,
+   "gold": 2,
+   "answer": "{\"shift\": 1, \"why\": \"Up a semitone the melody's 10th–90th band (C4–C5) sits exactly on Kelly's measured C4–C5 comfort band, nudging the low-sitting D#4 median toward her G4 center without pushing the single D#5 peak much past where she already sings.\"}",
+   "cost": 0.25549325,
+   "elapsed": 25.1
+  },
+  {
+   "case": "attya/clarkson",
+   "cond": "numbers",
+   "draw": 2,
+   "shift": 2,
+   "gold": 2,
+   "answer": "{\"shift\": 2, \"why\": \"Up a whole step puts the melody's floor (C#4) and its time-weighted center (F4) squarely in her C#4–G4 comfort zone while the 90th-percentile top lands on C#5, right at the edge of where she actually sings, so the clone stays warm without straining on the climb.\"}",
+   "cost": 0.06901700000000001,
+   "elapsed": 20.0
+  },
+  {
+   "case": "attya/clarkson",
+   "cond": "numbers",
+   "draw": 3,
+   "shift": 1,
+   "gold": 2,
+   "answer": "```json\n{\"shift\": 1, \"why\": \"Raising a semitone puts the melody's 10th–90th span (C4–C5) just inside Kelly's measured B3–C5 core and lifts its low-sitting median (D#4→E4) toward her G4 center, while keeping the brief D#5 peak only slightly above her usual ceiling instead of pushing the top further than the clone can carry.\"}\n```",
+   "cost": 0.11206700000000001,
+   "elapsed": 34.3
+  },
+  {
+   "case": "attya/clarkson",
+   "cond": "anon",
+   "draw": 1,
+   "shift": 1,
+   "gold": 2,
+   "answer": "{\"shift\": 1, \"why\": \"Up a semitone puts the melody's 90th percentile (B4→C5) exactly on the singer's own 90th percentile, lifts the low-lying bulk (median D#4→E4, floor B3→C4) off the singer's bottom edge into their C#4–B4 sweet spot, while anything higher would push the brief D5 climax and the top of the tune past where the clone has real data.\"",
+   "cost": 0.25014325,
+   "elapsed": 23.6
+  },
+  {
+   "case": "attya/clarkson",
+   "cond": "anon",
+   "draw": 2,
+   "shift": 1,
+   "gold": 2,
+   "answer": "{\"shift\": 1, \"why\": \"Up one semitone puts the melody's 90th percentile (B4→C5) right on the singer's own 90th percentile while keeping the low end (B3→C4) and median (D#4→E4) comfortably inside her C#4–B4 core, so the climactic D#5 is the only brief reach above her usual ceiling.\"}",
+   "cost": 0.055465749999999994,
+   "elapsed": 17.8
+  },
+  {
+   "case": "attya/clarkson",
+   "cond": "anon",
+   "draw": 3,
+   "shift": 1,
+   "gold": 2,
+   "answer": "{\"shift\": 1, \"why\": \"Up one semitone lifts the low-sitting tune (median D#4→E4, 10th pct B3→C4) into the singer's warmer lower-middle while capping the 90th-percentile note at C5—exactly the singer's own 90th—so only the brief D#5 climax touches the top edge rather than straining beyond it, whereas matching medians (+4) would push the climax to F#5, well past where the clone sounds like the singer.\"}",
+   "cost": 0.06081575,
+   "elapsed": 18.6
+  },
+  {
+   "case": "attya/clarkson",
+   "cond": "image",
+   "draw": 1,
+   "shift": 0,
+   "gold": 2,
+   "answer": "```json\n{\"shift\": 0, \"why\": \"The melody's B3–D5 span sits exactly inside the range this singer actually uses (solid from B3 up to a D5 ceiling, with C4 and C5 among their most-sung notes), so shifting up pushes the climax above D5 into notes they almost never sing, and shifting down drops the long low B3 phrases (≈14% of the song) onto A#3/A3 where they have almost no data.\"}\n```",
+   "cost": 1.6917460000000002,
+   "elapsed": 325.9
+  },
+  {
+   "case": "attya/clarkson",
+   "cond": "image",
+   "draw": 2,
+   "shift": 1,
+   "gold": 2,
+   "answer": "{\"shift\": 1, \"why\": \"Up a semitone puts the melody's heavy B3 and B4/G#4 notes on Voice A's strongest sung pitches (C4, C5, A4), matches the singer's 10th/90th percentiles (B3–C5) almost exactly, and keeps the top note (D5→D#5) inside what they actually sing, whereas larger upward shifts push the frequent B4–D5 notes above the singer's ceiling and downward shifts land on their sparse bottom octave.\"}",
+   "cost": 0.6144989999999999,
+   "elapsed": 111.5
+  },
+  {
+   "case": "attya/clarkson",
+   "cond": "image",
+   "draw": 3,
+   "shift": 1,
+   "gold": 2,
+   "answer": "{\"shift\": 1, \"why\": \"Voice A's time is centred on G4 with a dense C4–C5 octave and only trace singing above D#5, so raising the low-lying melody (median D#4) by one semitone puts it at C4–D#5—about 95% of it inside that rich octave, every note still within the singer's actually-sung range—whereas +2 pushes the climactic D5 to an E5 the singer never sings and 12% of the song onto a thin C#5.\"}",
+   "cost": 0.803979,
+   "elapsed": 165.9
+  },
+  {
+   "case": "attya/bolton",
+   "cond": "name",
+   "draw": 1,
+   "shift": 1,
+   "gold": -4,
+   "answer": "{\"shift\": 1, \"why\": \"Up a semitone puts the melody at C4–Eb5 with the bulk sitting E4–C5, right in Bolton's ringing tenor belt zone (his signature C5–D5 climaxes) without pushing the top note past where his voice stays clean.\"}",
+   "cost": 0.21747325,
+   "elapsed": 17.6
+  },
+  {
+   "case": "attya/bolton",
+   "cond": "name",
+   "draw": 2,
+   "shift": 0,
+   "gold": -4,
+   "answer": "{\"shift\": 0, \"why\": \"As written the tune already sits where Bolton lives: verses around D4 with the bulk of the climactic phrases on A4–B4 (his signature belt zone) and a single D5 peak at the very top of his full-voice range, so moving it up would strain the top and moving it down would drop the chorus out of his best-sounding tessitura.\"}",
+   "cost": 0.09815175000000001,
+   "elapsed": 33.8
+  },
+  {
+   "case": "attya/bolton",
+   "cond": "name",
+   "draw": 3,
+   "shift": -1,
+   "gold": -4,
+   "answer": "{\"shift\": -1, \"why\": \"Bolton's power-tenor belt lives roughly G3–C5 with its sweet spot around D4–Bb4, so dropping a half step puts the melody's median at D4, its busy upper tenth at Bb4, and the single peak at C#5—right at his signature climax note instead of the D5 that would push him past his best full-voice top, while the low Bb3 stays comfortably in his chest range.\"}",
+   "cost": 0.09110175,
+   "elapsed": 29.2
+  },
+  {
+   "case": "attya/bolton",
+   "cond": "numbers",
+   "draw": 1,
+   "shift": 0,
+   "gold": -4,
+   "answer": "{\"shift\": 0, \"why\": \"Unshifted, the melody's B3–B4 core sits almost exactly on Bolton's measured C4–A#4 working range (median D#4 vs his E4), and any move up strains the B4–D5 climax while any move down drags the verse below where his voice actually sings.\"}",
+   "cost": 0.21315325000000002,
+   "elapsed": 13.5
+  },
+  {
+   "case": "attya/bolton",
+   "cond": "numbers",
+   "draw": 2,
+   "shift": 0,
+   "gold": -4,
+   "answer": "{\"shift\": 0, \"why\": \"Unshifted, the melody's working band (B3–B4, median D#4) sits within one semitone of Bolton's measured C4–A#4 band and E4 median at both ends, whereas +1 fixes the low end and median but pushes the 90th-percentile to C5 and the climax to D#5, well past his A#4 ceiling where the clone would strain, and -1 drops the frequently-sung bottom notes two semitones below his floor.\"",
+   "cost": 0.0847165,
+   "elapsed": 24.4
+  },
+  {
+   "case": "attya/bolton",
+   "cond": "numbers",
+   "draw": 3,
+   "shift": 0,
+   "gold": -4,
+   "answer": "{\"shift\": 0, \"why\": \"At the written key the melody's median D#4 sits right between Bolton's 25th–50th percentile (D4–E4) and its 90th percentile B4 is only a half step above his A#4 ceiling, whereas +1 would match the median but push the top end to C5/D#5 where the clone strains, and -1 would drop the bulk of the tune onto his 25th percentile and below.\"",
+   "cost": 0.07526650000000001,
+   "elapsed": 21.0
+  },
+  {
+   "case": "attya/bolton",
+   "cond": "anon",
+   "draw": 1,
+   "shift": 0,
+   "gold": -4,
+   "answer": "{\"shift\": 0, \"why\": \"At the written key the melody's 10th/median/90th (B3/D#4/B4) all sit within a semitone of the singer's measured C4/E4/A#4 and the two 10–90 bands share the same F4 center, so moving it either way only pushes one end further out of the voice's sweet spot.\"}",
+   "cost": 0.22594324999999998,
+   "elapsed": 16.0
+  },
+  {
+   "case": "attya/bolton",
+   "cond": "anon",
+   "draw": 2,
+   "shift": 0,
+   "gold": -4,
+   "answer": "{\"shift\": 0, \"why\": \"At 0 the melody's 10th/median/90th (B3/D#4/B4) sit within one semitone of the singer's measured C4/E4/A#4 and its B3–B4 core is centered exactly on her C4–A#4 band, so shifting up would push the frequent B4–D5 peaks further past her A#4 ceiling while shifting down would drop the opening phrases below her C4 floor.\"",
+   "cost": 0.06836575,
+   "elapsed": 19.1
+  },
+  {
+   "case": "attya/bolton",
+   "cond": "anon",
+   "draw": 3,
+   "shift": 0,
+   "gold": -4,
+   "answer": "{\"shift\": 0, \"why\": \"The written melody already sits almost exactly on this voice (median D#4 vs. the singer's E4, 10th-percentile B3 vs. C4, 90th-percentile B4 vs. A#4), so leaving it put keeps both the low tessitura and the climactic B4–D5 peaks within a semitone of where the singer actually sings, whereas moving up would push the top 10% of notes to C5–D#5 and moving down would drop the bulk of the tune below the clone's comfortable floor.\"}",
+   "cost": 0.07451575,
+   "elapsed": 20.9
+  },
+  {
+   "case": "attya/bolton",
+   "cond": "image",
+   "draw": 1,
+   "shift": 0,
+   "gold": -4,
+   "answer": "{\"shift\": 0, \"why\": \"The written melody's weighted center (~E4) already sits on this singer's center of mass (E4–F4) and its B3–B4 bulk lies inside their solid C4–A#4 band; moving up a semitone would park the climactic B4s on C5 where they barely sing, and moving down would push a quarter of the song onto the thin A#3/B3 bottom, so the song stays as written.\"}",
+   "cost": 0.91954275,
+   "elapsed": 135.5
+  },
+  {
+   "case": "attya/bolton",
+   "cond": "image",
+   "draw": 2,
+   "shift": 0,
+   "gold": -4,
+   "answer": "{\"shift\": 0, \"why\": \"The written melody already sits exactly where Voice A lives: its time-weighted mean (≈E4/F4) matches the singer's (≈F4), its B3–B4 core lands on the singer's C4–A#4 band, and only 1% of the melody falls on notes the singer rarely sings, while every shift of ±1 or more pushes the low B3s or the high B4–D5 peaks into thin, strained territory and lowers the overlap.\"}",
+   "cost": 0.9753729999999998,
+   "elapsed": 135.2
+  },
+  {
+   "case": "attya/bolton",
+   "cond": "image",
+   "draw": 3,
+   "shift": 0,
+   "gold": -4,
+   "answer": "```json\n{\"shift\": 0, \"why\": \"The written melody (B3–D5, median D#4, mean ≈F4) already sits almost exactly on Voice A's recorded distribution (5th–95th pct A#3–B4, median E4, mean ≈F4), so leaving it put keeps both the low B3/C4 stretches and the sustained B4s inside the notes the singer actually sings, whereas −1 starves the bottom (A#3) and +1 pushes 16% of the tune onto C5 and above where the singer has almost no data.\"}\n```",
+   "cost": 1.06829,
+   "elapsed": 171.5
+  },
+  {
+   "case": "attya/ariana",
+   "cond": "name",
+   "draw": 1,
+   "shift": 3,
+   "gold": 2,
+   "answer": "{\"shift\": 3, \"why\": \"Moving up a minor third puts the melody at D4–F5 with its median around F#4 and the 90th percentile at D5, squarely in Ariana's warm mid-voice and signature mix-belt zone while the one F5 peak stays within her comfortable belt ceiling.\"}",
+   "cost": 0.27712325,
+   "elapsed": 36.9
+  },
+  {
+   "case": "attya/ariana",
+   "cond": "name",
+   "draw": 2,
+   "shift": 3,
+   "gold": 2,
+   "answer": "{\"shift\": 3, \"why\": \"Moving up a minor third puts the tune's median at F#4 and its climax at F5 — right in Ariana's bright mixed/belt sweet spot — while keeping the lowest note at D4, well above the thin bottom of her chest voice.\"}",
+   "cost": 0.11205175,
+   "elapsed": 35.3
+  },
+  {
+   "case": "attya/ariana",
+   "cond": "name",
+   "draw": 3,
+   "shift": 3,
+   "gold": 2,
+   "answer": "{\"shift\": 3, \"why\": \"Raising it a minor third puts the tune in D major-ish territory (D4–F5, median F#4), so the bulk of the melody sits in Ariana's warm, breathy mid-mix around F#4–A4, the frequent peaks land on D5 where her belt is most characteristic, and the single climactic note reaches F5 — squarely inside her proven belt range rather than beyond it — while the low end never dips below D4, where her light lyric soprano would thin out.\"}",
+   "cost": 0.22840175,
+   "elapsed": 71.1
+  },
+  {
+   "case": "attya/ariana",
+   "cond": "numbers",
+   "draw": 1,
+   "shift": 2,
+   "gold": 2,
+   "answer": "{\"shift\": 2, \"why\": \"Up 2 semitones puts the melody's 10th-percentile B3 exactly on her C#4 floor, its median D#4 at F4 inside her comfortable E4–A#4 core, and its 90th-percentile B4 at C#5 only a semitone above her measured C5, keeping the whole tune in her recorded sweet spot with just the brief E5 peak pushed slightly high.\"}",
+   "cost": 0.23127325,
+   "elapsed": 18.3
+  },
+  {
+   "case": "attya/ariana",
+   "cond": "numbers",
+   "draw": 2,
+   "shift": 2,
+   "gold": 2,
+   "answer": "{\"shift\": 2, \"why\": \"Shifting up two semitones aligns the melody's floor (B3→C#4) with her 10th percentile and its 90th percentile (B4→C#5) with her upper comfort zone, keeping the bulk of the tune in her E4–A#4 sweet spot while the brief D5 peak becomes an E5 she sings easily.\"}",
+   "cost": 0.04386675,
+   "elapsed": 11.8
+  },
+  {
+   "case": "attya/ariana",
+   "cond": "numbers",
+   "draw": 3,
+   "shift": 2,
+   "gold": 2,
+   "answer": "{\"shift\": 2, \"why\": \"Up two semitones lifts the melody's floor (B3) onto her 10th-percentile C#4 and its median to F4 in her lower-middle, while the 90th-percentile B4 lands at C#5, only a half-step above her measured C5 ceiling, so the rare D5→E5 peaks stay brief rather than making the whole upper tessitura strain.\"}",
+   "cost": 0.05491675,
+   "elapsed": 15.4
+  },
+  {
+   "case": "attya/ariana",
+   "cond": "anon",
+   "draw": 1,
+   "shift": 2,
+   "gold": 2,
+   "answer": "{\"shift\": 2, \"why\": \"Up two semitones puts the melody's low tenth percentile exactly on the singer's C#4 floor, its busy middle (F4) just under their G4 median, and its B4 ceiling at C#5, only a hair above their C5 top, so the long low-lying stretches sit in the clone's real voice and only the brief D5 peak (now E5) touches the edge.\"}",
+   "cost": 0.23891325000000002,
+   "elapsed": 18.8
+  },
+  {
+   "case": "attya/ariana",
+   "cond": "anon",
+   "draw": 2,
+   "shift": 2,
+   "gold": 2,
+   "answer": "{\"shift\": 2, \"why\": \"Up two semitones puts the melody's 10th–90th band (C#4–C#5) almost exactly on the singer's measured C#4–C5 band, keeping the bulk of the tune in the singer's E4–A#4 core while the D5 climax lands only a step above their 90th percentile.\"}",
+   "cost": 0.063566,
+   "elapsed": 18.3
+  },
+  {
+   "case": "attya/ariana",
+   "cond": "anon",
+   "draw": 3,
+   "shift": 2,
+   "gold": 2,
+   "answer": "{\"shift\": 2, \"why\": \"Up two semitones puts the melody's floor (B3→C#4) exactly at the singer's 10th-percentile floor and its 90th percentile (B4→C#5) within a semitone of the singer's C5, so the bulk of the tune sits in the E4–A#4 heart of the voice with only the single peak note (E5) briefly above the measured 90th percentile.\"}",
+   "cost": 0.10306600000000002,
+   "elapsed": 27.2
+  },
+  {
+   "case": "attya/ariana",
+   "cond": "image",
+   "draw": 1,
+   "shift": 2,
+   "gold": 2,
+   "answer": "{\"shift\": 2, \"why\": \"Voice A's 10th/25th/75th-percentile pitches (C#4/E4/A#4) sit two semitones above the melody's (B3/D4/G#4), so +2 lands the low B3–D#4 cluster on the singer's D4 chest peak and the G4–B4 cluster on the A4–A#4 sweet spot while the top note (E5) stays inside the range they actually sing.\"}",
+   "cost": 0.9155815,
+   "elapsed": 114.2
+  },
+  {
+   "case": "attya/ariana",
+   "cond": "image",
+   "draw": 2,
+   "shift": 2,
+   "gold": 2,
+   "answer": "{\"shift\": 2, \"why\": \"Moving up two semitones lifts the melody's heavy low cluster (B3–D#4, ~60% of the tune) from the singer's thin bottom edge into their well-covered C#4–F4 zone and aligns the 10th percentiles (B3→C#4), while the top notes (B4→C#5, D5→E5) stay within pitches the singer actually recorded rather than pushing beyond their ceiling.\"}",
+   "cost": 0.68902325,
+   "elapsed": 110.4
+  },
+  {
+   "case": "attya/ariana",
+   "cond": "image",
+   "draw": 3,
+   "shift": 2,
+   "gold": 2,
+   "answer": "{\"shift\": 2, \"why\": \"Voice A lives roughly D4–C5 (median ~G4) while the melody sits lower and wider (10th–90th B3–B4, median D#4), so raising it 2 semitones centres the melody's 10th–90th span (→C#4–C#5) symmetrically inside the singer's own 10th–90th range, lifting the heavily-used low B3/C4 notes onto the singer's D4 strength without pushing the sustained B4 climax past the C#5/D5 notes the singer actually sings.\"}",
+   "cost": 0.7263285000000002,
+   "elapsed": 150.8
+  },
+  {
+   "case": "attya/wonder",
+   "cond": "name",
+   "draw": 1,
+   "shift": -2,
+   "gold": 2,
+   "answer": "{\"shift\": -2, \"why\": \"Dropping two semitones puts the melody at A3–C5 with its median around C#4 and the frequent high notes on A4, right in Stevie's bright chest-voice tessitura while keeping the climactic C5 inside his natural belt rather than pushing him into strain at D5.\"}",
+   "cost": 0.21499325,
+   "elapsed": 16.2
+  },
+  {
+   "case": "attya/wonder",
+   "cond": "name",
+   "draw": 2,
+   "shift": -2,
+   "gold": 2,
+   "answer": "{\"shift\": -2, \"why\": \"Dropping a whole step puts the melody at A3–C5 with its center near C#4 and the sustained high end around A4, right in Stevie Wonder's rich tenor sweet spot while keeping the climactic C5 a confident full-voice note rather than a strain.\"}",
+   "cost": 0.10075200000000001,
+   "elapsed": 33.9
+  },
+  {
+   "case": "attya/wonder",
+   "cond": "name",
+   "draw": 3,
+   "shift": -2,
+   "gold": 2,
+   "answer": "{\"shift\": -2, \"why\": \"Dropping a whole step puts the melody at A3–C5 with a C#4 median and A4 at the 90th percentile, keeping the bulk of the line in Stevie's warm tenor mid-range while the climactic B4/C5 peaks land squarely in his signature full-voice belt instead of straining past it.\"}",
+   "cost": 0.10365200000000001,
+   "elapsed": 33.3
+  },
+  {
+   "case": "attya/wonder",
+   "cond": "numbers",
+   "draw": 1,
+   "shift": 0,
+   "gold": 2,
+   "answer": "{\"shift\": 0, \"why\": \"Unshifted, the melody's B3–B4 core sits almost exactly on Stevie's measured C4–A4 band (only one semitone under at the bottom, two over at the top), with the busy D#4 center safely in his sweet zone; any shift up pushes the sustained B4/D5 peaks into strain territory, and any shift down drops the melody's low-lying median out of the range where the clone actually sounds like him.\"}",
+   "cost": 0.24632325,
+   "elapsed": 23.3
+  },
+  {
+   "case": "attya/wonder",
+   "cond": "numbers",
+   "draw": 2,
+   "shift": 0,
+   "gold": 2,
+   "answer": "{\"shift\": 0, \"why\": \"The melody's 10th–90th span (B3–B4) is wider than Stevie's measured sweet spot (C4–A4), and at 0 it's already centered on it — median D#4 sits at his 25th percentile while the top B4 pokes only 2 semitones above his 90th, so moving down muddies his low end and moving up strains the climbs.\"}",
+   "cost": 0.08871675,
+   "elapsed": 22.3
+  },
+  {
+   "case": "attya/wonder",
+   "cond": "numbers",
+   "draw": 3,
+   "shift": 0,
+   "gold": 2,
+   "answer": "{\"shift\": 0, \"why\": \"The melody's B3–B4 core already sits almost exactly over Stevie's measured C4–A4 working range (its D#4 median lands at his comfortable 25th percentile), so moving up would push the B4/D5 climaxes well past his A4 90th percentile while moving down would drop the long low-lying phrases beneath where his voice is actually captured.\"}",
+   "cost": 0.15636675,
+   "elapsed": 46.6
+  },
+  {
+   "case": "attya/wonder",
+   "cond": "anon",
+   "draw": 1,
+   "shift": -1,
+   "gold": 2,
+   "answer": "{\"shift\": -1, \"why\": \"Dropping a half-step puts the melody's bulk (A#3–A#4) almost exactly over the singer's measured C4–A4 core with the sustained middle sitting at D4 in their lower-mid sweet spot, and it tames the climactic top (D5→C#5) where a clone strains most, while the few low notes dip only a half-step under their floor where the voice just softens rather than breaks.\"}",
+   "cost": 0.28234325,
+   "elapsed": 34.2
+  },
+  {
+   "case": "attya/wonder",
+   "cond": "anon",
+   "draw": 2,
+   "shift": 0,
+   "gold": 2,
+   "answer": "{\"shift\": 0, \"why\": \"The melody's 10th–90th band (B3–B4) is centered exactly on F4, the singer's median, so leaving it unshifted keeps the time-weighted body of the tune inside the C4–A4 core with only the brief B4–D5 peaks poking above, while any downward shift would drag the D#4 median toward the singer's thin C4 floor and any upward shift would push far more of the long upper tail into strain.\"",
+   "cost": 0.15936575,
+   "elapsed": 44.1
+  },
+  {
+   "case": "attya/wonder",
+   "cond": "anon",
+   "draw": 3,
+   "shift": 0,
+   "gold": 2,
+   "answer": "{\"shift\": 0, \"why\": \"Left as written, the melody's core (B3–D#4 median) sits in the singer's measured C4–F4 comfort zone while the B4 top end only grazes two semitones past the singer's A4 90th percentile; shifting up would push the bridge and D5 peak into unrecorded strain territory, and shifting down would drop most of the tune below the singer's D#4 lower quartile where the clone thins out.\"}",
+   "cost": 0.10411574999999999,
+   "elapsed": 30.3
+  },
+  {
+   "case": "attya/wonder",
+   "cond": "image",
+   "draw": 1,
+   "shift": -2,
+   "gold": 2,
+   "answer": "{\"shift\": -2, \"why\": \"Voice A lives between D#4 and A4 with a hard ceiling at B4 and a thin but real tail below, so dropping the melody a whole step puts its long sustained B4 passages on A4 (the top of the singer's comfortable zone), keeps all but one brief climax note under the B4 ceiling, and only pushes the low B3–C4 phrases to A3–A#3 where the voice goes soft rather than strained; -1/0 would park 15% of the song at A#4–D5 where the clone would audibly strain, and -3 would bury a quarter of it at G#3–A3 where the singer barely sings.\"}",
+   "cost": 1.1853559999999999,
+   "elapsed": 161.2
+  },
+  {
+   "case": "attya/wonder",
+   "cond": "image",
+   "draw": 2,
+   "shift": -1,
+   "gold": 2,
+   "answer": "```json\n{\"shift\": -1, \"why\": \"Voice A's recorded core is C4–A4 (median F#4) with a hard ceiling at B4, and the melody's 15-semitone span can't fit inside that, so dropping a semitone keeps the climactic B4–D5 top cluster off the never-sung C5/D5 (only 1.3% lands one step above the ceiling) while the low B3 cluster moves to A#3, a note the singer demonstrably reaches rather than strains for.\"}\n```",
+   "cost": 1.1243862500000001,
+   "elapsed": 193.1
+  },
+  {
+   "case": "attya/wonder",
+   "cond": "image",
+   "draw": 3,
+   "shift": -2,
+   "gold": 2,
+   "answer": "{\"shift\": -2, \"why\": \"The melody is wider than this voice (sweet spot E4–A4, hard ceiling B4, sparse tail down to D3), so dropping it a whole step puts the 36% of the song that sits G4–B4 (plus the C5/D5 peaks) into the singer's densest F4–A4 band with the climax on A4/A#4 instead of a barely-sung B4 and unsung C5/D5, while the low A-section notes (A3–C#4) still land inside the singer's recorded low tail rather than below it.\"}",
+   "cost": 1.10515,
+   "elapsed": 237.8
+  },
+  {
+   "case": "someday/clarkson",
+   "cond": "name",
+   "draw": 1,
+   "shift": -2,
+   "gold": 1,
+   "answer": "{\"shift\": -2, \"why\": \"Dropping a whole step puts the melody at Bb3–F5 with its bulk sitting around G4 and the top 10% at D5, right in Kelly Clarkson's chesty mix/belt sweet spot, while the single F5 peak lands on a note she belts routinely instead of a G5 that would push the clone into strain.\"}",
+   "cost": 0.26349325,
+   "elapsed": 32.9
+  },
+  {
+   "case": "someday/clarkson",
+   "cond": "name",
+   "draw": 2,
+   "shift": -3,
+   "gold": 1,
+   "answer": "{\"shift\": -3, \"why\": \"Dropping a minor third puts the tune's median on F#4 and its peak on E5, the heart of Kelly Clarkson's warm mid-range and reliable belt, while the low A3 stays solidly within her comfortable chest voice.\"}",
+   "cost": 0.040503250000000005,
+   "elapsed": 13.1
+  },
+  {
+   "case": "someday/clarkson",
+   "cond": "name",
+   "draw": 3,
+   "shift": -2,
+   "gold": 1,
+   "answer": "{\"shift\": -2, \"why\": \"Dropping a whole step puts the tune's median around G4 in Kelly's warm chest tessitura, keeps the lowest note at Bb3 well within her range, and lands the climactic G5 on F5 — her signature belt peak — while the 90th-percentile notes sit at D5 where her mixed belt is strongest.\"}",
+   "cost": 0.06300325,
+   "elapsed": 20.5
+  },
+  {
+   "case": "someday/clarkson",
+   "cond": "numbers",
+   "draw": 1,
+   "shift": -3,
+   "gold": 1,
+   "answer": "{\"shift\": -3, \"why\": \"Dropping a minor third centers the melody's median (A4→F#4) and 90th percentile (E5→C#5) right around Clarkson's measured G4/C5 core while keeping the G5 peak at E5 and the floor at A3, balancing both ends of her range.\"}",
+   "cost": 0.22277324999999998,
+   "elapsed": 15.2
+  },
+  {
+   "case": "someday/clarkson",
+   "cond": "numbers",
+   "draw": 2,
+   "shift": -3,
+   "gold": 1,
+   "answer": "{\"shift\": -3, \"why\": \"Dropping a minor third centers the tune's wide C#4–E5 core almost symmetrically on Kelly's B3–C5 band (10th Bb3, median F#4, 90th C#5), with only the brief G5 peaks landing at E5 just above her usual top.\"}",
+   "cost": 0.04711799999999999,
+   "elapsed": 13.0
+  },
+  {
+   "case": "someday/clarkson",
+   "cond": "numbers",
+   "draw": 3,
+   "shift": -3,
+   "gold": 1,
+   "answer": "{\"shift\": -3, \"why\": \"Down a minor third centers the melody's C#4–E5 working band (midpoint ~G#4) onto her B3–C5 band (midpoint ~F4/F#4), landing the time-weighted median at F#4 next to her G4 median and keeping the G5 peak at a singable E5 while the low C4 sits at a comfortable A3.\"}",
+   "cost": 0.043317999999999995,
+   "elapsed": 12.5
+  },
+  {
+   "case": "someday/clarkson",
+   "cond": "anon",
+   "draw": 1,
+   "shift": -3,
+   "gold": 1,
+   "answer": "{\"shift\": -3, \"why\": \"Down a minor third centers the tune on the voice—median A4→F#4 sits against the singer's G4, the 90th-percentile E5→C#5 lands a semitone above the singer's C5 ceiling, and the low end (C#4→Bb3) stays right at the singer's B3 floor, so the brief G5 climax becomes a manageable E5 instead of straining.\"",
+   "cost": 0.22402325,
+   "elapsed": 14.9
+  },
+  {
+   "case": "someday/clarkson",
+   "cond": "anon",
+   "draw": 2,
+   "shift": -3,
+   "gold": 1,
+   "answer": "{\"shift\": -3, \"why\": \"Dropping 3 semitones centers the melody's C#4–E5 working band onto the singer's B3–C5 band (median lands at F#4 next to the singer's G4 median, peak G5 becomes E5), balancing the high-end strain against pushing the low notes below their floor.\"}",
+   "cost": 0.04666675,
+   "elapsed": 13.8
+  },
+  {
+   "case": "someday/clarkson",
+   "cond": "anon",
+   "draw": 3,
+   "shift": -3,
+   "gold": 1,
+   "answer": "{\"shift\": -3, \"why\": \"Dropping a minor third puts the melody's median (A4→F#4) within a semitone of the singer's G4 center and splits the overshoot evenly, with the 90th percentile landing at C#5 (just above the singer's C5) and the 10th at Bb3 (just below their B3), so the climactic G5 becomes a manageable E5 rather than a strained top note.\"}",
+   "cost": 0.05416675,
+   "elapsed": 14.8
+  },
+  {
+   "case": "someday/clarkson",
+   "cond": "image",
+   "draw": 1,
+   "shift": -4,
+   "gold": 1,
+   "answer": "{\"shift\": -4, \"why\": \"Voice A's recording lives in B3–C5 with a hard ceiling at D5, so dropping the melody a major third puts its long-held E5 on the singer's most-sung C5, its dominant C5 at G#4 in the densest zone, and its G5 peak at D#5 (still inside what was actually sung), while the low C#4/C4 passages fall to A3/G#3 — sparse but sung and unstrained — whereas any smaller shift pushes the climax above the singer's recorded top.\"}",
+   "cost": 1.43978125,
+   "elapsed": 273.9
+  },
+  {
+   "case": "someday/clarkson",
+   "cond": "image",
+   "draw": 2,
+   "shift": -4,
+   "gold": 1,
+   "answer": "Analysis done — the histograms are extracted and scored; here is the answer.\n\n{\"shift\": -4, \"why\": \"Voice A's sung range is really G3–D5 with its strongest high note at C5, so dropping the melody a major third puts the long E5 phrases on C5, keeps the G5 climax at D#5 (just inside the top the singer actually uses) and the low C4s at G#3 (just inside the floor), whereas -2/-3 would push the climax to F5/E5 where the singer never sings.\"}",
+   "cost": 1.3242075,
+   "elapsed": 221.7
+  },
+  {
+   "case": "someday/clarkson",
+   "cond": "image",
+   "draw": 3,
+   "shift": -2,
+   "gold": 1,
+   "answer": "{\"shift\": -2, \"why\": \"Voice A's time is centred on G4 (10th–90th ≈ B3–C5, top ~D5) versus the song's A4 centre, so dropping two semitones lines up the medians and keeps almost all of the melody (≈B3–D5) in the dense sung band, with only the brief G5 climax (→F5) landing just above the singer's recorded top.\"}",
+   "cost": 1.255731,
+   "elapsed": 283.2
+  },
+  {
+   "case": "someday/ariana",
+   "cond": "name",
+   "draw": 1,
+   "shift": 0,
+   "gold": -2,
+   "answer": "{\"shift\": 0, \"why\": \"The written melody already sits squarely in Ariana's sweet spot — a C4 floor stays above where her voice turns breathy, the A4 median and E5 90th-percentile land in her signature mix/belt zone, and the single G5 peak is a note she floats effortlessly in head voice, so moving it would only trade that fit for weaker low notes or strained highs.\"}",
+   "cost": 0.28830325,
+   "elapsed": 40.0
+  },
+  {
+   "case": "someday/ariana",
+   "cond": "name",
+   "draw": 2,
+   "shift": 0,
+   "gold": -2,
+   "answer": "{\"shift\": 0, \"why\": \"The written C4–G5 span with an A4 median already sits squarely in Ariana's sweet spot — low notes stay above her breathy sub-C4 zone, the E5 climaxes land in her signature mix-belt, and the G5 peak is comfortable head voice, so moving it either way would push her low or thin out the top.\"}",
+   "cost": 0.05025275,
+   "elapsed": 18.3
+  },
+  {
+   "case": "someday/ariana",
+   "cond": "name",
+   "draw": 3,
+   "shift": -2,
+   "gold": -2,
+   "answer": "{\"shift\": -2, \"why\": \"Dropping a whole step puts the melody at Bb3–F5 with the median around G4 and the sustained climaxes at D5–F5, right in Ariana's warm low-mid and signature belt-mix range, instead of pushing the frequent E5–G5 peaks to the top of her chest-belt where a clone would thin out or strain.\"}",
+   "cost": 0.07505275,
+   "elapsed": 24.8
+  },
+  {
+   "case": "someday/ariana",
+   "cond": "numbers",
+   "draw": 1,
+   "shift": -2,
+   "gold": -2,
+   "answer": "{\"shift\": -2, \"why\": \"Dropping a whole step puts the melody's time-weighted median A4 exactly on her measured median G4 and splits the unavoidable overshoot evenly (90th percentile lands at D5, two semitones over her C5; 10th at B3, two under her C#4), keeping the bulk of the tune where the clone sounds most like her.\"}",
+   "cost": 0.25720325,
+   "elapsed": 25.3
+  },
+  {
+   "case": "someday/ariana",
+   "cond": "numbers",
+   "draw": 2,
+   "shift": -2,
+   "gold": -2,
+   "answer": "{\"shift\": -2, \"why\": \"Moving down 2 semitones aligns the melody's time-weighted median (A4) with Ariana's median (G4) and centers the written C#4–E5 core on her C#4–C5 sweet spot, keeping the peaks near D5–F5 where she still sounds like herself while not burying the low notes below her comfortable floor.\"}",
+   "cost": 0.041417749999999996,
+   "elapsed": 12.8
+  },
+  {
+   "case": "someday/ariana",
+   "cond": "numbers",
+   "draw": 3,
+   "shift": -2,
+   "gold": -2,
+   "answer": "{\"shift\": -2, \"why\": \"Dropping a whole step puts the song's time-weighted median A4 on her median G4 and splits the overshoot evenly (B3 at the bottom, D5 at the top are each two semitones outside her 10th–90th band), keeping the bulk of the melody squarely in E4–A#4 where the clone sounds most like her.\"}",
+   "cost": 0.04681774999999999,
+   "elapsed": 14.1
+  },
+  {
+   "case": "someday/ariana",
+   "cond": "anon",
+   "draw": 1,
+   "shift": -2,
+   "gold": -2,
+   "answer": "{\"shift\": -2, \"why\": \"Shifting down two semitones puts the melody's time-weighted median A4 right on the singer's median G4 and centers the song's 10th–90th span (C#4–E5 → B3–D5) around the singer's C#4–C5 core, so the sustained material sits where the clone sounds most like the singer while the brief G5 peak lands at F5 rather than straining higher.\"",
+   "cost": 0.22529325000000003,
+   "elapsed": 15.8
+  },
+  {
+   "case": "someday/ariana",
+   "cond": "anon",
+   "draw": 2,
+   "shift": -3,
+   "gold": -2,
+   "answer": "{\"shift\": -3, \"why\": \"Dropping a minor third puts the melody's median at F#4 inside the singer's E4–A#4 core and brings the frequent E5 top down to C#5 (just above their C5 90th percentile) and the G5 peak to E5, while the lower tail only dips slightly below their C#4 floor—favoring the top where a clone strains most.\"}",
+   "cost": 0.08881700000000001,
+   "elapsed": 24.9
+  },
+  {
+   "case": "someday/ariana",
+   "cond": "anon",
+   "draw": 3,
+   "shift": -3,
+   "gold": -2,
+   "answer": "{\"shift\": -3, \"why\": \"Down 3 puts the melody's median at F#4 and its 90th percentile at C#5, hugging the singer's G4 median and C5 upper comfort zone while keeping the G5 peaks from pushing too far past where the voice was actually recorded, at the cost of only a few low notes dipping slightly below C#4.\"}",
+   "cost": 0.044767,
+   "elapsed": 13.4
+  },
+  {
+   "case": "someday/ariana",
+   "cond": "image",
+   "draw": 1,
+   "shift": -2,
+   "gold": -2,
+   "answer": "```json\n{\"shift\": -2, \"why\": \"Voice A lives between D4 and C5 (median G4, nothing above D#5), so dropping the melody two semitones puts its A4 median on the singer's G4, lands the long C5s on their strongest B♭4, and brings the E5 climaxes down to D5 where they still actually sing, costing only a brief dip to B♭3 and the one G5 peak.\"}\n```",
+   "cost": 1.3906342499999997,
+   "elapsed": 221.1
+  },
+  {
+   "case": "someday/ariana",
+   "cond": "image",
+   "draw": 2,
+   "shift": -2,
+   "gold": -2,
+   "answer": "The bar heights are extracted (the blip at x≈702 was the legend box, not a bar), and I've scored each candidate shift. Everything I need is in hand — no further lookups required.\n\n**Analysis:** The melody spans 19 semitones (C4–G5) but Voice A's sung zone is ~B3–D5 (~15 semitones), so no shift fits everything; the choice is which end to sacrifice. The singer's center is G4 (median) / ~G4 mean, one step below the melody's A4, and their power zone is G4–A#4 (~33% of their singing). Untransposed, 14% of the song (the sustained E5 climax plus F5/G5) sits where the singer has 0.4% — guaranteed stra",
+   "cost": 1.10351775,
+   "elapsed": 183.3
+  },
+  {
+   "case": "someday/ariana",
+   "cond": "image",
+   "draw": 3,
+   "shift": -2,
+   "gold": -2,
+   "answer": "```json\n{\"shift\": -2, \"why\": \"Voice A lives on roughly B3–D5 with its weight centred on G4–A#4 (median G4), while the written melody sits C4–G5 with median A4, so dropping 2 semitones lands the melody's median on the singer's median, puts its most-sustained note (C5→A#4) squarely in the voice's strongest spot, and brings the E5/F5 climaxes down to D5/D#5 where the singer still actually sings, without pushing the many low D4/C4 notes below the floor the voice really has.\"}\n```",
+   "cost": 1.25331375,
+   "elapsed": 236.0
+  }
+ ]
+}

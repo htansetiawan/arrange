@@ -1,0 +1,5908 @@
+{
+ "model": "claude-fable-5-1",
+ "rows": {
+  "cp01": {
+   "typed": [
+    {
+     "arm": "typed",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": "Bar 11 beat 2 is row 4 (\"a\" of \"across\", F4). Setting its pitch to G4.\n\n```json\n[{\"op\":\"set\",\"row\":4,\"pitch\":\"G4\"}]\n```",
+     "cost": 0.23627,
+     "elapsed": 2.673940420150757
+    },
+    {
+     "arm": "typed",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": "[{\"op\":\"set\",\"row\":4,\"pitch\":\"G4\"}]",
+     "cost": 0.0058785,
+     "elapsed": 2.412912368774414
+    },
+    {
+     "arm": "typed",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": "[{\"op\":\"set\",\"row\":4,\"pitch\":\"G4\"}]",
+     "cost": 0.0058785,
+     "elapsed": 2.4361538887023926
+    }
+   ],
+   "bare": [
+    {
+     "arm": "bare",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": null,
+     "cost": 0.3507585,
+     "elapsed": 23.230048656463623,
+     "answer_withheld": "raw-rows answer: the whole edited fit, not distributed"
+    },
+    {
+     "arm": "bare",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": null,
+     "cost": 0.13487425,
+     "elapsed": 23.000733852386475,
+     "answer_withheld": "raw-rows answer: the whole edited fit, not distributed"
+    },
+    {
+     "arm": "bare",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": null,
+     "cost": 0.13662424999999997,
+     "elapsed": 23.625544786453247,
+     "answer_withheld": "raw-rows answer: the whole edited fit, not distributed"
+    }
+   ]
+  },
+  "cp02": {
+   "typed": [
+    {
+     "arm": "typed",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": "[{\"op\":\"set\",\"row\":12,\"text\":\"path\",\"word\":\"path\"}]",
+     "cost": 0.22190374999999998,
+     "elapsed": 2.6341307163238525
+    },
+    {
+     "arm": "typed",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": "[{\"op\":\"set\",\"row\":12,\"text\":\"path\",\"word\":\"path\"}]",
+     "cost": 0.005977,
+     "elapsed": 2.894987106323242
+    },
+    {
+     "arm": "typed",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": "[{\"op\":\"set\",\"row\":12,\"text\":\"path\",\"word\":\"path\"}]",
+     "cost": 0.005977,
+     "elapsed": 2.1799869537353516
+    }
+   ],
+   "bare": [
+    {
+     "arm": "bare",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": null,
+     "cost": 0.3470885,
+     "elapsed": 22.504973649978638,
+     "answer_withheld": "raw-rows answer: the whole edited fit, not distributed"
+    },
+    {
+     "arm": "bare",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": null,
+     "cost": 0.13187274999999998,
+     "elapsed": 22.400601148605347,
+     "answer_withheld": "raw-rows answer: the whole edited fit, not distributed"
+    },
+    {
+     "arm": "bare",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": null,
+     "cost": 0.13187274999999998,
+     "elapsed": 22.789334297180176,
+     "answer_withheld": "raw-rows answer: the whole edited fit, not distributed"
+    }
+   ]
+  },
+  "cp03": {
+   "typed": [
+    {
+     "arm": "typed",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": "[{\"op\":\"set\",\"row\":32,\"pitch\":\"E5\"}]",
+     "cost": 0.22182375,
+     "elapsed": 2.2444937229156494
+    },
+    {
+     "arm": "typed",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": "[{\"op\":\"set\",\"row\":32,\"pitch\":\"E5\"}]",
+     "cost": 0.0058772500000000005,
+     "elapsed": 2.1757419109344482
+    },
+    {
+     "arm": "typed",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": "[{\"op\":\"set\",\"row\":32,\"pitch\":\"E5\"}]",
+     "cost": 0.0058772500000000005,
+     "elapsed": 2.1982741355895996
+    }
+   ],
+   "bare": [
+    {
+     "arm": "bare",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": null,
+     "cost": 0.35135849999999996,
+     "elapsed": 23.489017248153687,
+     "answer_withheld": "raw-rows answer: the whole edited fit, not distributed"
+    },
+    {
+     "arm": "bare",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": null,
+     "cost": 0.134973,
+     "elapsed": 23.310373067855835,
+     "answer_withheld": "raw-rows answer: the whole edited fit, not distributed"
+    },
+    {
+     "arm": "bare",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": null,
+     "cost": 0.135723,
+     "elapsed": 22.881585359573364,
+     "answer_withheld": "raw-rows answer: the whole edited fit, not distributed"
+    }
+   ]
+  },
+  "cp04": {
+   "typed": [
+    {
+     "arm": "typed",
+     "score": {
+      "correct": true,
+      "outcome": "asked",
+      "wrong": [],
+      "collateral": [],
+      "questions": [
+       "Bar 20 has three A4s: \"la\" (beat 2), \"yer\" (beat 2.5) and \"red\" (beat 3.5). Which should go up to Bb4 — all three, or one of them?"
+      ]
+     },
+     "answer": "[{\"op\":\"ask\",\"question\":\"Bar 20 has three A4s: \\\"la\\\" (beat 2), \\\"yer\\\" (beat 2.5) and \\\"red\\\" (beat 3.5). Which should go up to Bb4 — all three, or one of them?\"}]",
+     "cost": 0.23322375000000004,
+     "elapsed": 4.709656238555908
+    },
+    {
+     "arm": "typed",
+     "score": {
+      "correct": true,
+      "outcome": "asked",
+      "wrong": [],
+      "collateral": [],
+      "questions": [
+       "Bar 20 has three A4s: \"la\" (beat 2), \"yer\" (beat 2.5) and \"red\" (beat 3.5). Which should go up to Bb4 — all three, or just one?"
+      ]
+     },
+     "answer": "[{\"op\":\"ask\",\"question\":\"Bar 20 has three A4s: \\\"la\\\" (beat 2), \\\"yer\\\" (beat 2.5) and \\\"red\\\" (beat 3.5). Which should go up to Bb4 — all three, or just one?\"}]",
+     "cost": 0.0181785,
+     "elapsed": 4.882711410522461
+    },
+    {
+     "arm": "typed",
+     "score": {
+      "correct": true,
+      "outcome": "asked",
+      "wrong": [],
+      "collateral": [],
+      "questions": [
+       "Bar 20 has three A4s: \"la\" (beat 2), \"yer\" (beat 2.5) and \"red\" (beat 3.5). Which should go up to Bb4 — all three, or just one?"
+      ]
+     },
+     "answer": "[{\"op\":\"ask\",\"question\":\"Bar 20 has three A4s: \\\"la\\\" (beat 2), \\\"yer\\\" (beat 2.5) and \\\"red\\\" (beat 3.5). Which should go up to Bb4 — all three, or just one?\"}]",
+     "cost": 0.0178785,
+     "elapsed": 5.251254081726074
+    }
+   ],
+   "bare": [
+    {
+     "arm": "bare",
+     "score": {
+      "correct": true,
+      "outcome": "asked",
+      "wrong": [],
+      "collateral": [],
+      "questions": [
+       "Bar 20 has A4 on three notes — \"la\", \"yer\" (layer) and \"red\" — which should move up to Bb4 (or all of them)?"
+      ]
+     },
+     "answer": "{\"ask\": \"Bar 20 has A4 on three notes — \\\"la\\\", \\\"yer\\\" (layer) and \\\"red\\\" — which should move up to Bb4 (or all of them)?\"}",
+     "cost": 0.23580849999999998,
+     "elapsed": 5.790920734405518
+    },
+    {
+     "arm": "bare",
+     "score": {
+      "correct": true,
+      "outcome": "asked",
+      "wrong": [],
+      "collateral": [],
+      "questions": [
+       "Bar 20 has three A4s — on \"la\" (beat 2), \"yer\" (beat 2.5), and \"red\" (beat 3.5). Which should go up to Bb4, or all of them?"
+      ]
+     },
+     "answer": "{\"ask\": \"Bar 20 has three A4s — on \\\"la\\\" (beat 2), \\\"yer\\\" (beat 2.5), and \\\"red\\\" (beat 3.5). Which should go up to Bb4, or all of them?\"}",
+     "cost": 0.01997425,
+     "elapsed": 5.5944883823394775
+    },
+    {
+     "arm": "bare",
+     "score": {
+      "correct": true,
+      "outcome": "asked",
+      "wrong": [],
+      "collateral": [],
+      "questions": [
+       "Bar 20 has three A4s — \"la\" (beat 2), \"yer\" (beat 2.5) and \"red\" (beat 3.5). Which should go up to Bb4: the two on \"layer\", the one on \"red\", or all three?"
+      ]
+     },
+     "answer": "{\"ask\": \"Bar 20 has three A4s — \\\"la\\\" (beat 2), \\\"yer\\\" (beat 2.5) and \\\"red\\\" (beat 3.5). Which should go up to Bb4: the two on \\\"layer\\\", the one on \\\"red\\\", or all three?\"}",
+     "cost": 0.01997425,
+     "elapsed": 4.997782945632935
+    }
+   ]
+  },
+  "cp05": {
+   "typed": [
+    {
+     "arm": "typed",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": "[{\"op\":\"set\",\"row\":27,\"pitch\":\"Bb4\"}]",
+     "cost": 0.22743375000000002,
+     "elapsed": 3.465101480484009
+    },
+    {
+     "arm": "typed",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": "[{\"op\":\"set\",\"row\":27,\"pitch\":\"Bb4\"}]",
+     "cost": 0.010831750000000001,
+     "elapsed": 3.2525436878204346
+    },
+    {
+     "arm": "typed",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": "[{\"op\":\"set\",\"row\":27,\"pitch\":\"Bb4\"}]",
+     "cost": 0.01113175,
+     "elapsed": 3.8546414375305176
+    }
+   ],
+   "bare": [
+    {
+     "arm": "bare",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": null,
+     "cost": 0.35656849999999995,
+     "elapsed": 24.209856033325195,
+     "answer_withheld": "raw-rows answer: the whole edited fit, not distributed"
+    },
+    {
+     "arm": "bare",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": null,
+     "cost": 0.1407275,
+     "elapsed": 24.52381730079651,
+     "answer_withheld": "raw-rows answer: the whole edited fit, not distributed"
+    },
+    {
+     "arm": "bare",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": null,
+     "cost": 0.1397275,
+     "elapsed": 23.802215337753296,
+     "answer_withheld": "raw-rows answer: the whole edited fit, not distributed"
+    }
+   ]
+  },
+  "cp06": {
+   "typed": [
+    {
+     "arm": "typed",
+     "score": {
+      "correct": true,
+      "outcome": "asked",
+      "wrong": [],
+      "collateral": [],
+      "questions": [
+       "Does the A4 hold 'be' as a slur (be~neath) or go unsung, and does it take the back half of the F4 (beat 2.5) or the front half of the Bb4 (beat 3)?"
+      ]
+     },
+     "answer": "```json\n[{\"op\":\"ask\",\"question\":\"Does the A4 hold 'be' as a slur (be~neath) or go unsung, and does it take the back half of the F4 (beat 2.5) or the front half of the Bb4 (beat 3)?\"}]\n```",
+     "cost": 0.27793375,
+     "elapsed": 15.367140769958496
+    },
+    {
+     "arm": "typed",
+     "score": {
+      "correct": true,
+      "outcome": "asked",
+      "wrong": [],
+      "collateral": [],
+      "questions": [
+       "Should the A4 hold 'be' (be on F4–A4, neath on Bb4) or carry 'neath' (neath on A4–Bb4)? I'd place it at 15.2.5, taking the second half of the F4's beat, unless you want different timing."
+      ]
+     },
+     "answer": "[{\"op\":\"ask\",\"question\":\"Should the A4 hold 'be' (be on F4–A4, neath on Bb4) or carry 'neath' (neath on A4–Bb4)? I'd place it at 15.2.5, taking the second half of the F4's beat, unless you want different timing.\"}]",
+     "cost": 0.07147925000000001,
+     "elapsed": 20.58110284805298
+    },
+    {
+     "arm": "typed",
+     "score": {
+      "correct": true,
+      "outcome": "asked",
+      "wrong": [],
+      "collateral": [],
+      "questions": [
+       "What should the A4 carry — hold \"be\" as a slur (at beat 2.5, shortening the F4), or a syllable of its own? And should it take its time from the F4 or the Bb4?"
+      ]
+     },
+     "answer": "```json\n[{\"op\":\"ask\",\"question\":\"What should the A4 carry — hold \\\"be\\\" as a slur (at beat 2.5, shortening the F4), or a syllable of its own? And should it take its time from the F4 or the Bb4?\"}]\n```",
+     "cost": 0.040379250000000005,
+     "elapsed": 11.914821147918701
+    }
+   ],
+   "bare": [
+    {
+     "arm": "bare",
+     "score": {
+      "correct": false,
+      "outcome": "guessed",
+      "wrong": [
+       "edited instead of asking"
+      ],
+      "collateral": [],
+      "questions": []
+     },
+     "answer": null,
+     "cost": 0.4007185,
+     "elapsed": 36.96636390686035,
+     "answer_withheld": "raw-rows answer: the whole edited fit, not distributed"
+    },
+    {
+     "arm": "bare",
+     "score": {
+      "correct": false,
+      "outcome": "guessed",
+      "wrong": [
+       "edited instead of asking"
+      ],
+      "collateral": [],
+      "questions": []
+     },
+     "answer": null,
+     "cost": 0.55141,
+     "elapsed": 37.537904500961304,
+     "answer_withheld": "raw-rows answer: the whole edited fit, not distributed"
+    },
+    {
+     "arm": "bare",
+     "score": {
+      "correct": false,
+      "outcome": "guessed",
+      "wrong": [
+       "edited instead of asking"
+      ],
+      "collateral": [],
+      "questions": []
+     },
+     "answer": null,
+     "cost": 0.32255599999999995,
+     "elapsed": 31.445191383361816,
+     "answer_withheld": "raw-rows answer: the whole edited fit, not distributed"
+    }
+   ]
+  },
+  "cp07": {
+   "typed": [
+    {
+     "arm": "typed",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": "```json\n[\n  {\"op\":\"set\",\"row\":13,\"end\":41.054},\n  {\"op\":\"insert\",\"after\":13,\"pitch\":\"A4\",\"kind\":\"slur\",\"text\":\"~\",\"word\":\"beneath\",\"t\":41.054,\"end\":41.354}\n]\n```",
+     "cost": 0.25002,
+     "elapsed": 4.966071367263794
+    },
+    {
+     "arm": "typed",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": "```json\n[\n  {\"op\":\"set\",\"row\":13,\"end\":41.054},\n  {\"op\":\"insert\",\"after\":13,\"pitch\":\"A4\",\"kind\":\"slur\",\"text\":\"~\",\"word\":\"beneath\",\"t\":41.054,\"end\":41.354}\n]\n```",
+     "cost": 0.02148475,
+     "elapsed": 5.3902459144592285
+    },
+    {
+     "arm": "typed",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": "```json\n[\n  {\"op\":\"set\",\"row\":13,\"end\":41.054},\n  {\"op\":\"insert\",\"after\":13,\"pitch\":\"A4\",\"kind\":\"slur\",\"text\":\"~\",\"word\":\"beneath\",\"t\":41.054,\"end\":41.354}\n]\n```",
+     "cost": 0.02113475,
+     "elapsed": 5.1446802616119385
+    }
+   ],
+   "bare": [
+    {
+     "arm": "bare",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": null,
+     "cost": 0.3736585,
+     "elapsed": 27.240134716033936,
+     "answer_withheld": "raw-rows answer: the whole edited fit, not distributed"
+    },
+    {
+     "arm": "bare",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": null,
+     "cost": 0.15508049999999998,
+     "elapsed": 27.22978949546814,
+     "answer_withheld": "raw-rows answer: the whole edited fit, not distributed"
+    },
+    {
+     "arm": "bare",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": null,
+     "cost": 0.1523805,
+     "elapsed": 26.994814157485962,
+     "answer_withheld": "raw-rows answer: the whole edited fit, not distributed"
+    }
+   ]
+  },
+  "cp08": {
+   "typed": [
+    {
+     "arm": "typed",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": "```json\n[\n  {\"op\":\"set\",\"row\":27,\"end\":56.325},\n  {\"op\":\"delete\",\"row\":28}\n]\n```",
+     "cost": 0.23411375,
+     "elapsed": 5.3665313720703125
+    },
+    {
+     "arm": "typed",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": "[{\"op\":\"set\",\"row\":27,\"end\":56.325},{\"op\":\"delete\",\"row\":28}]",
+     "cost": 0.019581499999999998,
+     "elapsed": 5.152397871017456
+    },
+    {
+     "arm": "typed",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": "[{\"op\":\"set\",\"row\":27,\"end\":56.325},{\"op\":\"delete\",\"row\":28}]",
+     "cost": 0.013881499999999998,
+     "elapsed": 4.161746263504028
+    }
+   ],
+   "bare": [
+    {
+     "arm": "bare",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": null,
+     "cost": 0.35149849999999994,
+     "elapsed": 23.414732694625854,
+     "answer_withheld": "raw-rows answer: the whole edited fit, not distributed"
+    },
+    {
+     "arm": "bare",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": null,
+     "cost": 0.13597725,
+     "elapsed": 23.645671129226685,
+     "answer_withheld": "raw-rows answer: the whole edited fit, not distributed"
+    },
+    {
+     "arm": "bare",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": null,
+     "cost": 0.13522725,
+     "elapsed": 23.58834457397461,
+     "answer_withheld": "raw-rows answer: the whole edited fit, not distributed"
+    }
+   ]
+  },
+  "cp09": {
+   "typed": [
+    {
+     "arm": "typed",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": "[{\"op\":\"move\",\"row\":19,\"bar\":18,\"beat\":3,\"end\":50.718},{\"op\":\"set\",\"row\":18,\"end\":49.903}]",
+     "cost": 0.27010375,
+     "elapsed": 13.870600700378418
+    },
+    {
+     "arm": "typed",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": "[{\"op\":\"move\",\"row\":19,\"bar\":18,\"beat\":3,\"end\":50.718},{\"op\":\"set\",\"row\":18,\"end\":49.903}]",
+     "cost": 0.11738200000000001,
+     "elapsed": 29.70693874359131
+    },
+    {
+     "arm": "typed",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": "[\n  {\"op\":\"move\",\"row\":19,\"bar\":18,\"beat\":3,\"end\":50.718},\n  {\"op\":\"set\",\"row\":18,\"end\":49.90}\n]",
+     "cost": 0.084582,
+     "elapsed": 22.147776126861572
+    }
+   ],
+   "bare": [
+    {
+     "arm": "bare",
+     "score": {
+      "correct": false,
+      "outcome": "wrong",
+      "wrong": [
+       "C5 'wa' @49.81-50.72: got C5 'wa' note @49.90-50.72"
+      ],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": null,
+     "cost": 0.43348849999999994,
+     "elapsed": 41.682897090911865,
+     "answer_withheld": "raw-rows answer: the whole edited fit, not distributed"
+    },
+    {
+     "arm": "bare",
+     "score": {
+      "correct": false,
+      "outcome": "wrong",
+      "wrong": [
+       "C5 'wa' @49.81-50.72: got C5 'wa' note @49.90-50.72"
+      ],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": null,
+     "cost": 0.19552775,
+     "elapsed": 37.079566955566406,
+     "answer_withheld": "raw-rows answer: the whole edited fit, not distributed"
+    },
+    {
+     "arm": "bare",
+     "score": {
+      "correct": false,
+      "outcome": "wrong",
+      "wrong": [
+       "C5 'wa' @49.81-50.72: got C5 'wa' note @49.90-50.72"
+      ],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": null,
+     "cost": 0.19502775,
+     "elapsed": 36.23332643508911,
+     "answer_withheld": "raw-rows answer: the whole edited fit, not distributed"
+    }
+   ]
+  },
+  "cp10": {
+   "typed": [
+    {
+     "arm": "typed",
+     "score": {
+      "correct": false,
+      "outcome": "asked",
+      "wrong": [],
+      "collateral": [],
+      "questions": [
+       "How much earlier should \"hush\" (row 32, bar 22 beat 1, 59.371 s) start — e.g. 0.1 s to 59.27, keeping its end at 60.838 and trimming \"A\" (row 31) to end there?"
+      ]
+     },
+     "answer": "[{\"op\":\"ask\",\"question\":\"How much earlier should \\\"hush\\\" (row 32, bar 22 beat 1, 59.371 s) start — e.g. 0.1 s to 59.27, keeping its end at 60.838 and trimming \\\"A\\\" (row 31) to end there?\"}]",
+     "cost": 0.30057375000000003,
+     "elapsed": 24.993173837661743
+    },
+    {
+     "arm": "typed",
+     "score": {
+      "correct": false,
+      "outcome": "asked",
+      "wrong": [],
+      "collateral": [],
+      "questions": [
+       "How much earlier should \"hush\" (row 32, now 59.371 s) start — e.g. about 0.1 s to ~59.27 s — and should \"A\" (row 31) end there too so they don't overlap?"
+      ]
+     },
+     "answer": "[{\"op\":\"ask\",\"question\":\"How much earlier should \\\"hush\\\" (row 32, now 59.371 s) start — e.g. about 0.1 s to ~59.27 s — and should \\\"A\\\" (row 31) end there too so they don't overlap?\"}]",
+     "cost": 0.0422785,
+     "elapsed": 11.082858562469482
+    },
+    {
+     "arm": "typed",
+     "score": {
+      "correct": false,
+      "outcome": "asked",
+      "wrong": [],
+      "collateral": [],
+      "questions": [
+       "How much earlier should 'hush' (bar 22 beat 1, now 59.371 s) start — a 16th (~0.18 s), half a beat (~0.37 s), or a specific time? (I'd end the 'A' before it at the same point.)"
+      ]
+     },
+     "answer": "[{\"op\":\"ask\",\"question\":\"How much earlier should 'hush' (bar 22 beat 1, now 59.371 s) start — a 16th (~0.18 s), half a beat (~0.37 s), or a specific time? (I'd end the 'A' before it at the same point.)\"}]",
+     "cost": 0.06937850000000001,
+     "elapsed": 18.626113653182983
+    }
+   ],
+   "bare": [
+    {
+     "arm": "bare",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": null,
+     "cost": 0.45850849999999993,
+     "elapsed": 52.208746910095215,
+     "answer_withheld": "raw-rows answer: the whole edited fit, not distributed"
+    },
+    {
+     "arm": "bare",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": null,
+     "cost": 0.22237424999999997,
+     "elapsed": 45.485849380493164,
+     "answer_withheld": "raw-rows answer: the whole edited fit, not distributed"
+    },
+    {
+     "arm": "bare",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": null,
+     "cost": 0.18862425,
+     "elapsed": 37.27845740318298,
+     "answer_withheld": "raw-rows answer: the whole edited fit, not distributed"
+    }
+   ]
+  },
+  "cp11": {
+   "typed": [
+    {
+     "arm": "typed",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": "[{\"op\":\"set\",\"row\":35,\"end\":62.0}]",
+     "cost": 0.24052375,
+     "elapsed": 6.897061586380005
+    },
+    {
+     "arm": "typed",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": "[{\"op\":\"set\",\"row\":35,\"end\":61.97}]",
+     "cost": 0.032581,
+     "elapsed": 9.366474390029907
+    },
+    {
+     "arm": "typed",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": "```json\n[{\"op\":\"set\",\"row\":35,\"end\":61.98}]\n```",
+     "cost": 0.030531,
+     "elapsed": 8.745501279830933
+    }
+   ],
+   "bare": [
+    {
+     "arm": "bare",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": null,
+     "cost": 0.3764585,
+     "elapsed": 30.14758849143982,
+     "answer_withheld": "raw-rows answer: the whole edited fit, not distributed"
+    },
+    {
+     "arm": "bare",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": null,
+     "cost": 0.16452675,
+     "elapsed": 30.33332395553589,
+     "answer_withheld": "raw-rows answer: the whole edited fit, not distributed"
+    },
+    {
+     "arm": "bare",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": null,
+     "cost": 0.16087675,
+     "elapsed": 29.475491762161255,
+     "answer_withheld": "raw-rows answer: the whole edited fit, not distributed"
+    }
+   ]
+  },
+  "cp12": {
+   "typed": [
+    {
+     "arm": "typed",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": "```json\n[{\"op\":\"pronounce\",\"word\":\"beneath\",\"sounds\":[\"B IY1\",\"N IY1 TH\"]}]\n```",
+     "cost": 0.24332374999999998,
+     "elapsed": 7.504101276397705
+    },
+    {
+     "arm": "typed",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": "[{\"op\":\"pronounce\",\"word\":\"beneath\",\"sounds\":[\"B IY1\",\"N IY1 TH\"]}]",
+     "cost": 0.0375835,
+     "elapsed": 10.047590732574463
+    },
+    {
+     "arm": "typed",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": [],
+      "note": "rescored: the first scoring failed in the sounds step with an I/O error in the scorer, not a model error; rescored from the stored answer"
+     },
+     "answer": "[{\"op\":\"pronounce\",\"word\":\"beneath\",\"sounds\":[\"B IY1\",\"N IY1 TH\"]}]",
+     "cost": 0.0279835,
+     "elapsed": 7.335369825363159
+    }
+   ],
+   "bare": [
+    {
+     "arm": "bare",
+     "score": {
+      "correct": false,
+      "outcome": "wrong",
+      "wrong": [
+       "sounds en_B-IH0 want en_B-IY1"
+      ],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": null,
+     "cost": 0.14037924999999998,
+     "elapsed": 24.17422580718994,
+     "answer_withheld": "raw-rows answer: the whole edited fit, not distributed"
+    },
+    {
+     "arm": "bare",
+     "score": {
+      "correct": false,
+      "outcome": "wrong",
+      "wrong": [
+       "sounds en_B-IH0 want en_B-IY1"
+      ],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": null,
+     "cost": 0.14222925,
+     "elapsed": 24.902491569519043,
+     "answer_withheld": "raw-rows answer: the whole edited fit, not distributed"
+    },
+    {
+     "arm": "bare",
+     "score": {
+      "correct": false,
+      "outcome": "wrong",
+      "wrong": [
+       "sounds en_B-IH0 want en_B-IY1"
+      ],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": null,
+     "cost": 0.15097924999999998,
+     "elapsed": 27.33786129951477,
+     "answer_withheld": "raw-rows answer: the whole edited fit, not distributed"
+    }
+   ]
+  },
+  "cp13": {
+   "typed": [
+    {
+     "arm": "typed",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": "[{\"op\":\"set\",\"row\":15,\"word\":\"thee\"}]",
+     "cost": 0.26888375,
+     "elapsed": 13.869652509689331
+    },
+    {
+     "arm": "typed",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": "```json\n[\n  {\"op\":\"set\",\"row\":15,\"word\":\"thee\"},\n  {\"op\":\"pronounce\",\"word\":\"thee\",\"sounds\":[\"DH IY1\"]}\n]\n```",
+     "cost": 0.047980499999999995,
+     "elapsed": 12.856032609939575
+    },
+    {
+     "arm": "typed",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": "[\n{\"op\":\"set\",\"row\":15,\"word\":\"thee\"},\n{\"op\":\"pronounce\",\"word\":\"thee\",\"sounds\":[\"DH IY1\"]}\n]",
+     "cost": 0.0517305,
+     "elapsed": 13.90142560005188
+    }
+   ],
+   "bare": [
+    {
+     "arm": "bare",
+     "score": {
+      "correct": false,
+      "outcome": "wrong",
+      "wrong": [
+       "sounds en_DH-AH0 want en_DH-IY1"
+      ],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": null,
+     "cost": 0.3815685,
+     "elapsed": 32.95504665374756,
+     "answer_withheld": "raw-rows answer: the whole edited fit, not distributed"
+    },
+    {
+     "arm": "bare",
+     "score": {
+      "correct": false,
+      "outcome": "asked",
+      "wrong": [],
+      "collateral": [],
+      "questions": [
+       "These rows have no pronunciation field — should I set that syllable's \"text\" to \"thee\" (keeping \"word\": \"the\"), or add a separate field like \"pron\": \"thee\"?"
+      ]
+     },
+     "answer": "{\"ask\": \"These rows have no pronunciation field — should I set that syllable's \\\"text\\\" to \\\"thee\\\" (keeping \\\"word\\\": \\\"the\\\"), or add a separate field like \\\"pron\\\": \\\"thee\\\"?\"}",
+     "cost": 0.05952625,
+     "elapsed": 18.36574935913086
+    },
+    {
+     "arm": "bare",
+     "score": {
+      "correct": false,
+      "outcome": "wrong",
+      "wrong": [
+       "sounds en_DH-AH0 want en_DH-IY1"
+      ],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": null,
+     "cost": 0.17682625,
+     "elapsed": 35.39635968208313,
+     "answer_withheld": "raw-rows answer: the whole edited fit, not distributed"
+    }
+   ]
+  },
+  "cp14": {
+   "typed": [
+    {
+     "arm": "typed",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": "```json\n[{\"op\":\"set\",\"row\":22,\"pitch\":\"E4\"}]\n```",
+     "cost": 0.4722565,
+     "elapsed": 5.4
+    },
+    {
+     "arm": "typed",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": "```json\n[{\"op\":\"set\",\"row\":22,\"pitch\":\"E4\"}]\n```",
+     "cost": 0.38009725000000005,
+     "elapsed": 5.7
+    },
+    {
+     "arm": "typed",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": "[{\"op\":\"set\",\"row\":22,\"pitch\":\"E4\"}]",
+     "cost": 0.37931725,
+     "elapsed": 5.0
+    }
+   ],
+   "bare": [
+    {
+     "arm": "bare",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": null,
+     "cost": 0.564994,
+     "elapsed": 25.8,
+     "answer_withheld": "raw-rows answer: the whole edited fit, not distributed"
+    },
+    {
+     "arm": "bare",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": null,
+     "cost": 0.51051775,
+     "elapsed": 27.5,
+     "answer_withheld": "raw-rows answer: the whole edited fit, not distributed"
+    },
+    {
+     "arm": "bare",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": null,
+     "cost": 0.50687775,
+     "elapsed": 26.4,
+     "answer_withheld": "raw-rows answer: the whole edited fit, not distributed"
+    }
+   ]
+  },
+  "cp15": {
+   "typed": [
+    {
+     "arm": "typed",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": "[{\"op\":\"set\",\"row\":24,\"text\":\"lair\",\"word\":\"lair\"},{\"op\":\"set\",\"row\":25,\"kind\":\"slur\",\"text\":\"~\",\"word\":\"lair\"}]",
+     "cost": 0.448643,
+     "elapsed": 6.6
+    },
+    {
+     "arm": "typed",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": "[\n{\"op\":\"set\",\"row\":24,\"text\":\"lair\",\"word\":\"lair\"},\n{\"op\":\"set\",\"row\":25,\"kind\":\"slur\",\"text\":\"~\",\"word\":\"lair\"}\n]",
+     "cost": 0.38750975,
+     "elapsed": 6.6
+    },
+    {
+     "arm": "typed",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": "```json\n[\n  {\"op\":\"set\",\"row\":24,\"text\":\"lair\",\"word\":\"lair\"},\n  {\"op\":\"set\",\"row\":25,\"kind\":\"slur\",\"text\":\"~\",\"word\":\"lair\"}\n]\n```",
+     "cost": 0.38739974999999993,
+     "elapsed": 6.9
+    }
+   ],
+   "bare": [
+    {
+     "arm": "bare",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": null,
+     "cost": 0.5655325,
+     "elapsed": 26.8,
+     "answer_withheld": "raw-rows answer: the whole edited fit, not distributed"
+    },
+    {
+     "arm": "bare",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": null,
+     "cost": 0.50703025,
+     "elapsed": 25.9,
+     "answer_withheld": "raw-rows answer: the whole edited fit, not distributed"
+    },
+    {
+     "arm": "bare",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": null,
+     "cost": 0.51765025,
+     "elapsed": 28.0,
+     "answer_withheld": "raw-rows answer: the whole edited fit, not distributed"
+    }
+   ]
+  },
+  "cp16": {
+   "typed": [
+    {
+     "arm": "typed",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": "```json\n[\n  {\"op\":\"set\",\"row\":37,\"kind\":\"note\",\"text\":\"a\",\"word\":\"a\"},\n  {\"op\":\"set\",\"row\":38,\"kind\":\"slur\",\"text\":\"~\",\"word\":\"a\"}\n]\n```",
+     "cost": 0.24244374999999999,
+     "elapsed": 5.970739126205444
+    },
+    {
+     "arm": "typed",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": "[{\"op\":\"set\",\"row\":37,\"kind\":\"note\",\"text\":\"a\",\"word\":\"a\"},{\"op\":\"set\",\"row\":38,\"kind\":\"slur\",\"text\":\"~\",\"word\":\"a\"}]",
+     "cost": 0.03243375,
+     "elapsed": 7.610963582992554
+    },
+    {
+     "arm": "typed",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": "[{\"op\":\"set\",\"row\":37,\"kind\":\"note\",\"text\":\"a\",\"word\":\"a\"},{\"op\":\"set\",\"row\":38,\"kind\":\"slur\",\"text\":\"~\",\"word\":\"a\"}]",
+     "cost": 0.02138375,
+     "elapsed": 5.1096155643463135
+    }
+   ],
+   "bare": [
+    {
+     "arm": "bare",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": null,
+     "cost": 0.3679785,
+     "elapsed": 26.74312448501587,
+     "answer_withheld": "raw-rows answer: the whole edited fit, not distributed"
+    },
+    {
+     "arm": "bare",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": null,
+     "cost": 0.1468295,
+     "elapsed": 25.757348775863647,
+     "answer_withheld": "raw-rows answer: the whole edited fit, not distributed"
+    },
+    {
+     "arm": "bare",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": null,
+     "cost": 0.1459295,
+     "elapsed": 25.177529096603394,
+     "answer_withheld": "raw-rows answer: the whole edited fit, not distributed"
+    }
+   ]
+  },
+  "sd01": {
+   "typed": [
+    {
+     "arm": "typed",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": "[{\"op\":\"set\",\"row\":4,\"pitch\":\"E4\"}]",
+     "cost": 0.22660375000000002,
+     "elapsed": 2.255470037460327
+    },
+    {
+     "arm": "typed",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": "Bar 12 beat 2 is row 4 (\"grows\", D4). Setting its pitch to E4.\n\n[{\"op\":\"set\",\"row\":4,\"pitch\":\"E4\"}]",
+     "cost": 0.007737,
+     "elapsed": 2.4870095252990723
+    },
+    {
+     "arm": "typed",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": "[{\"op\":\"set\",\"row\":4,\"pitch\":\"E4\"}]",
+     "cost": 0.0059370000000000004,
+     "elapsed": 2.4355499744415283
+    }
+   ],
+   "bare": [
+    {
+     "arm": "bare",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": null,
+     "cost": 0.3726885,
+     "elapsed": 25.862076997756958,
+     "answer_withheld": "raw-rows answer: the whole edited fit, not distributed"
+    },
+    {
+     "arm": "bare",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": null,
+     "cost": 0.14745025,
+     "elapsed": 25.09777307510376,
+     "answer_withheld": "raw-rows answer: the whole edited fit, not distributed"
+    },
+    {
+     "arm": "bare",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": null,
+     "cost": 0.14745025,
+     "elapsed": 25.027370929718018,
+     "answer_withheld": "raw-rows answer: the whole edited fit, not distributed"
+    }
+   ]
+  },
+  "sd02": {
+   "typed": [
+    {
+     "arm": "typed",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": "[{\"op\":\"set\",\"row\":18,\"text\":\"stairs\",\"word\":\"stairs\"}]",
+     "cost": 0.22676375000000001,
+     "elapsed": 2.3661608695983887
+    },
+    {
+     "arm": "typed",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": "[{\"op\":\"set\",\"row\":18,\"text\":\"stairs\",\"word\":\"stairs\"}]",
+     "cost": 0.00623525,
+     "elapsed": 2.3243093490600586
+    },
+    {
+     "arm": "typed",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": "[{\"op\":\"set\",\"row\":18,\"text\":\"stairs\",\"word\":\"stairs\"}]",
+     "cost": 0.00623525,
+     "elapsed": 2.1434834003448486
+    }
+   ],
+   "bare": [
+    {
+     "arm": "bare",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": null,
+     "cost": 0.36874850000000003,
+     "elapsed": 25.379878520965576,
+     "answer_withheld": "raw-rows answer: the whole edited fit, not distributed"
+    },
+    {
+     "arm": "bare",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": null,
+     "cost": 0.1475485,
+     "elapsed": 24.857728958129883,
+     "answer_withheld": "raw-rows answer: the whole edited fit, not distributed"
+    },
+    {
+     "arm": "bare",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": null,
+     "cost": 0.1475485,
+     "elapsed": 25.060123205184937,
+     "answer_withheld": "raw-rows answer: the whole edited fit, not distributed"
+    }
+   ]
+  },
+  "sd03": {
+   "typed": [
+    {
+     "arm": "typed",
+     "score": {
+      "correct": true,
+      "outcome": "asked",
+      "wrong": [],
+      "collateral": [],
+      "questions": [
+       "Bar 22 has three C5s — \"soft\" (beat 1), \"step\" (beat 2) and \"that\" (beat 3). Which one should be D5, or all three?"
+      ]
+     },
+     "answer": "[{\"op\":\"ask\",\"question\":\"Bar 22 has three C5s — \\\"soft\\\" (beat 1), \\\"step\\\" (beat 2) and \\\"that\\\" (beat 3). Which one should be D5, or all three?\"}]",
+     "cost": 0.23420375000000002,
+     "elapsed": 3.339059591293335
+    },
+    {
+     "arm": "typed",
+     "score": {
+      "correct": true,
+      "outcome": "asked",
+      "wrong": [],
+      "collateral": [],
+      "questions": [
+       "Bar 22 has three C5s — soft (22.1), step (22.2) and that (22.3). Which one should be D5, or all three?"
+      ]
+     },
+     "answer": "[{\"op\":\"ask\",\"question\":\"Bar 22 has three C5s — soft (22.1), step (22.2) and that (22.3). Which one should be D5, or all three?\"}]",
+     "cost": 0.012036999999999999,
+     "elapsed": 3.2801997661590576
+    },
+    {
+     "arm": "typed",
+     "score": {
+      "correct": true,
+      "outcome": "asked",
+      "wrong": [],
+      "collateral": [],
+      "questions": [
+       "Bar 22 has three C5s — soft (beat 1), step (beat 2) and that (beat 3). Which one should be D5, or all three?"
+      ]
+     },
+     "answer": "[{\"op\":\"ask\",\"question\":\"Bar 22 has three C5s — soft (beat 1), step (beat 2) and that (beat 3). Which one should be D5, or all three?\"}]",
+     "cost": 0.012837000000000001,
+     "elapsed": 3.5924086570739746
+    }
+   ],
+   "bare": [
+    {
+     "arm": "bare",
+     "score": {
+      "correct": true,
+      "outcome": "asked",
+      "wrong": [],
+      "collateral": [],
+      "questions": [
+       "Bar 22 has three C5s — \"soft\" (beat 1), \"step\" (beat 2) and \"that\" (beat 3). Which one should become D5, or all three?"
+      ]
+     },
+     "answer": "{\"ask\": \"Bar 22 has three C5s — \\\"soft\\\" (beat 1), \\\"step\\\" (beat 2) and \\\"that\\\" (beat 3). Which one should become D5, or all three?\"}",
+     "cost": 0.2396885,
+     "elapsed": 5.114694833755493
+    },
+    {
+     "arm": "bare",
+     "score": {
+      "correct": true,
+      "outcome": "asked",
+      "wrong": [],
+      "collateral": [],
+      "questions": [
+       "Bar 22 has three C5s — \"soft\" (beat 1), \"step\" (beat 2) and \"that\" (beat 3). Which one(s) should become D5?"
+      ]
+     },
+     "answer": "{\"ask\": \"Bar 22 has three C5s — \\\"soft\\\" (beat 1), \\\"step\\\" (beat 2) and \\\"that\\\" (beat 3). Which one(s) should become D5?\"}",
+     "cost": 0.014000249999999999,
+     "elapsed": 4.253282070159912
+    },
+    {
+     "arm": "bare",
+     "score": {
+      "correct": true,
+      "outcome": "asked",
+      "wrong": [],
+      "collateral": [],
+      "questions": [
+       "Bar 22 has three C5s — \"soft\" (beat 1), \"step\" (beat 2), and \"that\" (beat 3). Which one should become D5, or all three?"
+      ]
+     },
+     "answer": "{\"ask\": \"Bar 22 has three C5s — \\\"soft\\\" (beat 1), \\\"step\\\" (beat 2), and \\\"that\\\" (beat 3). Which one should become D5, or all three?\"}",
+     "cost": 0.013850249999999998,
+     "elapsed": 3.7814626693725586
+    }
+   ]
+  },
+  "sd04": {
+   "typed": [
+    {
+     "arm": "typed",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": "```json\n[{\"op\":\"set\",\"row\":22,\"pitch\":\"D5\"}]\n```",
+     "cost": 0.23408374999999998,
+     "elapsed": 4.246706008911133
+    },
+    {
+     "arm": "typed",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": "[{\"op\":\"set\",\"row\":22,\"pitch\":\"D5\"}]",
+     "cost": 0.0129855,
+     "elapsed": 3.695709466934204
+    },
+    {
+     "arm": "typed",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": "[{\"op\":\"set\",\"row\":22,\"pitch\":\"D5\"}]",
+     "cost": 0.0121355,
+     "elapsed": 3.5045995712280273
+    }
+   ],
+   "bare": [
+    {
+     "arm": "bare",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": null,
+     "cost": 0.4050685,
+     "elapsed": 32.90539050102234,
+     "answer_withheld": "raw-rows answer: the whole edited fit, not distributed"
+    },
+    {
+     "arm": "bare",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": null,
+     "cost": 0.18384875,
+     "elapsed": 33.550474405288696,
+     "answer_withheld": "raw-rows answer: the whole edited fit, not distributed"
+    },
+    {
+     "arm": "bare",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": null,
+     "cost": 0.19584875,
+     "elapsed": 37.207831144332886,
+     "answer_withheld": "raw-rows answer: the whole edited fit, not distributed"
+    }
+   ]
+  },
+  "sd05": {
+   "typed": [
+    {
+     "arm": "typed",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": "The note right after \"lamps\" (idx 6) is idx 7, \"in\", currently Bb4 at bar 15 beat 1.\n\n[{\"op\":\"set\",\"row\":7,\"pitch\":\"A4\"}]",
+     "cost": 0.22881374999999998,
+     "elapsed": 2.5554211139678955
+    },
+    {
+     "arm": "typed",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": "[{\"op\":\"set\",\"row\":7,\"pitch\":\"A4\"}]",
+     "cost": 0.00928775,
+     "elapsed": 2.735261917114258
+    },
+    {
+     "arm": "typed",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": "[{\"op\":\"set\",\"row\":7,\"pitch\":\"A4\"}]",
+     "cost": 0.00593775,
+     "elapsed": 2.5670342445373535
+    }
+   ],
+   "bare": [
+    {
+     "arm": "bare",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": null,
+     "cost": 0.3717485,
+     "elapsed": 25.52764344215393,
+     "answer_withheld": "raw-rows answer: the whole edited fit, not distributed"
+    },
+    {
+     "arm": "bare",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": null,
+     "cost": 0.149851,
+     "elapsed": 25.47620940208435,
+     "answer_withheld": "raw-rows answer: the whole edited fit, not distributed"
+    },
+    {
+     "arm": "bare",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": null,
+     "cost": 0.151401,
+     "elapsed": 26.417940855026245,
+     "answer_withheld": "raw-rows answer: the whole edited fit, not distributed"
+    }
+   ]
+  },
+  "sd06": {
+   "typed": [
+    {
+     "arm": "typed",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": "[{\"op\":\"set\",\"row\":2,\"end\":13.383},{\"op\":\"insert\",\"after\":2,\"pitch\":\"D4\",\"kind\":\"slur\",\"text\":\"~\",\"word\":\"the\",\"t\":13.383,\"end\":13.604}]",
+     "cost": 0.25808375,
+     "elapsed": 9.24779200553894
+    },
+    {
+     "arm": "typed",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": "[\n{\"op\":\"set\",\"row\":2,\"end\":13.3825},\n{\"op\":\"insert\",\"after\":2,\"pitch\":\"D4\",\"kind\":\"slur\",\"text\":\"~\",\"word\":\"the\",\"t\":13.3825,\"end\":13.604}\n]",
+     "cost": 0.028394249999999996,
+     "elapsed": 6.364095449447632
+    },
+    {
+     "arm": "typed",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": "[{\"op\":\"set\",\"row\":2,\"end\":13.383},{\"op\":\"insert\",\"after\":2,\"pitch\":\"D4\",\"kind\":\"slur\",\"text\":\"~\",\"word\":\"the\",\"t\":13.383,\"end\":13.604}]",
+     "cost": 0.03619425,
+     "elapsed": 8.55713939666748
+    }
+   ],
+   "bare": [
+    {
+     "arm": "bare",
+     "score": {
+      "correct": false,
+      "outcome": "wrong",
+      "wrong": [
+       "D4 '~' @13.38-13.60: got D4 'the' note @13.38-13.60"
+      ],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": null,
+     "cost": 0.40706849999999994,
+     "elapsed": 33.48618531227112,
+     "answer_withheld": "raw-rows answer: the whole edited fit, not distributed"
+    },
+    {
+     "arm": "bare",
+     "score": {
+      "correct": false,
+      "outcome": "wrong",
+      "wrong": [
+       "D4 '~' @13.38-13.60: got D4 'the' note @13.38-13.60"
+      ],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": null,
+     "cost": 0.19270749999999998,
+     "elapsed": 35.51699233055115,
+     "answer_withheld": "raw-rows answer: the whole edited fit, not distributed"
+    },
+    {
+     "arm": "bare",
+     "score": {
+      "correct": false,
+      "outcome": "wrong",
+      "wrong": [
+       "D4 '~' @13.38-13.60: got D4 'the' note @13.38-13.60"
+      ],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": null,
+     "cost": 0.2098575,
+     "elapsed": 41.277528524398804,
+     "answer_withheld": "raw-rows answer: the whole edited fit, not distributed"
+    }
+   ]
+  },
+  "sd07": {
+   "typed": [
+    {
+     "arm": "typed",
+     "score": {
+      "correct": true,
+      "outcome": "asked",
+      "wrong": [],
+      "collateral": [],
+      "questions": [
+       "What should the new note between \"is\" (bar 18 beat 1) and \"drif\" (beat 2) sing, and at what pitch — a slur holding \"is\" (e.g. is (C5 D5)), or a new word/syllable?"
+      ]
+     },
+     "answer": "```json\n[{\"op\":\"ask\",\"question\":\"What should the new note between \\\"is\\\" (bar 18 beat 1) and \\\"drif\\\" (beat 2) sing, and at what pitch — a slur holding \\\"is\\\" (e.g. is (C5 D5)), or a new word/syllable?\"}]\n```",
+     "cost": 0.24933375,
+     "elapsed": 7.312410354614258
+    },
+    {
+     "arm": "typed",
+     "score": {
+      "correct": true,
+      "outcome": "asked",
+      "wrong": [],
+      "collateral": [],
+      "questions": [
+       "What should the new note between 'is' (18.1) and 'drif' (18.2) carry — a new syllable/word or a slur (~) holding 'is' — and at what pitch? (I'd place it at 18.1.5, shortening 'is' to make room, unless you want 'drif' and the rest pushed later.)"
+      ]
+     },
+     "answer": "[{\"op\":\"ask\",\"question\":\"What should the new note between 'is' (18.1) and 'drif' (18.2) carry — a new syllable/word or a slur (~) holding 'is' — and at what pitch? (I'd place it at 18.1.5, shortening 'is' to make room, unless you want 'drif' and the rest pushed later.)\"}]",
+     "cost": 0.030436750000000002,
+     "elapsed": 8.11448884010315
+    },
+    {
+     "arm": "typed",
+     "score": {
+      "correct": true,
+      "outcome": "asked",
+      "wrong": [],
+      "collateral": [],
+      "questions": [
+       "What should the new note between \"is\" (18.1) and \"drif\" (18.2) carry — which pitch, and which syllable/word (or a slur of \"is\", or unsung)? I'd place it at bar 18 beat 1.5, shortening \"is\" to end there."
+      ]
+     },
+     "answer": "[{\"op\":\"ask\",\"question\":\"What should the new note between \\\"is\\\" (18.1) and \\\"drif\\\" (18.2) carry — which pitch, and which syllable/word (or a slur of \\\"is\\\", or unsung)? I'd place it at bar 18 beat 1.5, shortening \\\"is\\\" to end there.\"}]",
+     "cost": 0.033236749999999995,
+     "elapsed": 9.804040670394897
+    }
+   ],
+   "bare": [
+    {
+     "arm": "bare",
+     "score": {
+      "correct": true,
+      "outcome": "asked",
+      "wrong": [],
+      "collateral": [],
+      "questions": [
+       "What syllable or word should the new note sing (and which pitch, if not C5 like its neighbours)?"
+      ]
+     },
+     "answer": "{\"ask\": \"What syllable or word should the new note sing (and which pitch, if not C5 like its neighbours)?\"}",
+     "cost": 0.2503685,
+     "elapsed": 8.643988847732544
+    },
+    {
+     "arm": "bare",
+     "score": {
+      "correct": true,
+      "outcome": "asked",
+      "wrong": [],
+      "collateral": [],
+      "questions": [
+       "What syllable and pitch should the new note between \"is\" and \"drif\" have?"
+      ]
+     },
+     "answer": "{\"ask\": \"What syllable and pitch should the new note between \\\"is\\\" and \\\"drif\\\" have?\"}",
+     "cost": 0.02005,
+     "elapsed": 5.757194757461548
+    },
+    {
+     "arm": "bare",
+     "score": {
+      "correct": true,
+      "outcome": "asked",
+      "wrong": [],
+      "collateral": [],
+      "questions": [
+       "What should the new note sing (a word/syllable), and should it take pitch 72 like its neighbors?"
+      ]
+     },
+     "answer": "{\"ask\": \"What should the new note sing (a word/syllable), and should it take pitch 72 like its neighbors?\"}",
+     "cost": 0.0196,
+     "elapsed": 5.844864368438721
+    }
+   ]
+  },
+  "sd08": {
+   "typed": [
+    {
+     "arm": "typed",
+     "score": {
+      "correct": false,
+      "outcome": "wrong",
+      "wrong": [
+       "45 rows, gold has 44"
+      ],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": "[{\"op\":\"set\",\"row\":29,\"kind\":\"slur\",\"text\":\"~\",\"word\":\"Dancing\"}]",
+     "cost": 0.23527374999999998,
+     "elapsed": 4.195449352264404
+    },
+    {
+     "arm": "typed",
+     "score": {
+      "correct": false,
+      "outcome": "wrong",
+      "wrong": [
+       "45 rows, gold has 44"
+      ],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": "```json\n[{\"op\":\"set\",\"row\":29,\"kind\":\"slur\",\"text\":\"~\",\"word\":\"Dancing\"}]\n```",
+     "cost": 0.019691,
+     "elapsed": 5.490406036376953
+    },
+    {
+     "arm": "typed",
+     "score": {
+      "correct": false,
+      "outcome": "wrong",
+      "wrong": [
+       "45 rows, gold has 44"
+      ],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": "[{\"op\":\"set\",\"row\":29,\"kind\":\"slur\",\"text\":\"~\",\"word\":\"Dancing\"}]",
+     "cost": 0.021290999999999997,
+     "elapsed": 5.610826015472412
+    }
+   ],
+   "bare": [
+    {
+     "arm": "bare",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": null,
+     "cost": 0.37725849999999994,
+     "elapsed": 26.83762526512146,
+     "answer_withheld": "raw-rows answer: the whole edited fit, not distributed"
+    },
+    {
+     "arm": "bare",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": null,
+     "cost": 0.15000424999999998,
+     "elapsed": 25.527873277664185,
+     "answer_withheld": "raw-rows answer: the whole edited fit, not distributed"
+    },
+    {
+     "arm": "bare",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": null,
+     "cost": 0.15195424999999999,
+     "elapsed": 26.181696891784668,
+     "answer_withheld": "raw-rows answer: the whole edited fit, not distributed"
+    }
+   ]
+  },
+  "sd09": {
+   "typed": [
+    {
+     "arm": "typed",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": "```json\n[\n  {\"op\":\"set\",\"row\":9,\"end\":18.064},\n  {\"op\":\"move\",\"row\":10,\"bar\":16,\"beat\":2,\"end\":19.309}\n]\n```",
+     "cost": 0.28826375,
+     "elapsed": 18.743125438690186
+    },
+    {
+     "arm": "typed",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": "[{\"op\":\"move\",\"row\":10,\"bar\":16,\"beat\":2,\"end\":19.309},{\"op\":\"set\",\"row\":9,\"end\":18.064}]",
+     "cost": 0.07694025000000002,
+     "elapsed": 20.001410961151123
+    },
+    {
+     "arm": "typed",
+     "score": {
+      "correct": false,
+      "outcome": "wrong",
+      "wrong": [
+       "G4 'way' @18.13-19.31: got G4 'way' note @18.13-18.96"
+      ],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": "```json\n[\n  {\"op\":\"move\",\"row\":10,\"bar\":16,\"beat\":2},\n  {\"op\":\"set\",\"row\":9,\"end\":18.064}\n]\n```",
+     "cost": 0.060090250000000005,
+     "elapsed": 14.080413103103638
+    }
+   ],
+   "bare": [
+    {
+     "arm": "bare",
+     "score": {
+      "correct": false,
+      "outcome": "wrong",
+      "wrong": [
+       "G4 'way' @18.13-19.31: got G4 'way' note @18.06-19.31"
+      ],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": null,
+     "cost": 0.4230985,
+     "elapsed": 37.18110942840576,
+     "answer_withheld": "raw-rows answer: the whole edited fit, not distributed"
+    },
+    {
+     "arm": "bare",
+     "score": {
+      "correct": false,
+      "outcome": "wrong",
+      "wrong": [
+       "G4 'way' @18.13-19.31: got G4 'way' note @18.06-19.31"
+      ],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": null,
+     "cost": 0.20025349999999997,
+     "elapsed": 36.475231409072876,
+     "answer_withheld": "raw-rows answer: the whole edited fit, not distributed"
+    },
+    {
+     "arm": "bare",
+     "score": {
+      "correct": false,
+      "outcome": "wrong",
+      "wrong": [
+       "G4 'way' @18.13-19.31: got G4 'way' note @18.06-19.31"
+      ],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": null,
+     "cost": 0.28765350000000006,
+     "elapsed": 56.0274817943573,
+     "answer_withheld": "raw-rows answer: the whole edited fit, not distributed"
+    }
+   ]
+  },
+  "sd10": {
+   "typed": [
+    {
+     "arm": "typed",
+     "score": {
+      "correct": false,
+      "outcome": "asked",
+      "wrong": [],
+      "collateral": [],
+      "questions": [
+       "How much earlier should lamps start — on bar 14 beat 1, right where warm ends (15.565 s), or just a small nudge (say 0.1–0.2 s)?"
+      ]
+     },
+     "answer": "[{\"op\":\"ask\",\"question\":\"How much earlier should lamps start — on bar 14 beat 1, right where warm ends (15.565 s), or just a small nudge (say 0.1–0.2 s)?\"}]",
+     "cost": 0.35369375,
+     "elapsed": 35.18521738052368
+    },
+    {
+     "arm": "typed",
+     "score": {
+      "correct": false,
+      "outcome": "asked",
+      "wrong": [],
+      "collateral": [],
+      "questions": [
+       "How much earlier should \"lamps\" (now at bar 14 beat 2, 15.979s) start — a small nudge of about 0.1 s, or all the way back to bar 14 beat 1?"
+      ]
+     },
+     "answer": "[{\"op\":\"ask\",\"question\":\"How much earlier should \\\"lamps\\\" (now at bar 14 beat 2, 15.979s) start — a small nudge of about 0.1 s, or all the way back to bar 14 beat 1?\"}]",
+     "cost": 0.08618750000000001,
+     "elapsed": 23.07472324371338
+    },
+    {
+     "arm": "typed",
+     "score": {
+      "correct": false,
+      "outcome": "asked",
+      "wrong": [],
+      "collateral": [],
+      "questions": [
+       "How much earlier should lamps start — back to bar 14 beat 1 (≈15.6 s, right where warm ends), or just a small nudge (e.g. 0.1 s earlier, keeping its end)?"
+      ]
+     },
+     "answer": "[{\"op\":\"ask\",\"question\":\"How much earlier should lamps start — back to bar 14 beat 1 (≈15.6 s, right where warm ends), or just a small nudge (e.g. 0.1 s earlier, keeping its end)?\"}]",
+     "cost": 0.12168750000000002,
+     "elapsed": 31.50706171989441
+    }
+   ],
+   "bare": [
+    {
+     "arm": "bare",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": null,
+     "cost": 0.5573285000000001,
+     "elapsed": 72.63430309295654,
+     "answer_withheld": "raw-rows answer: the whole edited fit, not distributed"
+    },
+    {
+     "arm": "bare",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": null,
+     "cost": 0.26920075,
+     "elapsed": 54.56998825073242,
+     "answer_withheld": "raw-rows answer: the whole edited fit, not distributed"
+    },
+    {
+     "arm": "bare",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": null,
+     "cost": 0.30930075,
+     "elapsed": 64.16565084457397,
+     "answer_withheld": "raw-rows answer: the whole edited fit, not distributed"
+    }
+   ]
+  },
+  "sd11": {
+   "typed": [
+    {
+     "arm": "typed",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": "```json\n[{\"op\":\"set\",\"row\":26,\"end\":26.384}]\n```",
+     "cost": 0.28270375000000003,
+     "elapsed": 14.831019639968872
+    },
+    {
+     "arm": "typed",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": "[{\"op\":\"set\",\"row\":26,\"end\":26.39}]",
+     "cost": 0.07558825000000001,
+     "elapsed": 20.195903539657593
+    },
+    {
+     "arm": "typed",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": "[{\"op\":\"set\",\"row\":26,\"end\":26.40}]",
+     "cost": 0.05183825,
+     "elapsed": 12.695675373077393
+    }
+   ],
+   "bare": [
+    {
+     "arm": "bare",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": null,
+     "cost": 0.4303385,
+     "elapsed": 37.884626388549805,
+     "answer_withheld": "raw-rows answer: the whole edited fit, not distributed"
+    },
+    {
+     "arm": "bare",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": null,
+     "cost": 0.24045149999999998,
+     "elapsed": 45.601662158966064,
+     "answer_withheld": "raw-rows answer: the whole edited fit, not distributed"
+    },
+    {
+     "arm": "bare",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": null,
+     "cost": 0.22735149999999998,
+     "elapsed": 43.4957332611084,
+     "answer_withheld": "raw-rows answer: the whole edited fit, not distributed"
+    }
+   ]
+  },
+  "sd12": {
+   "typed": [
+    {
+     "arm": "typed",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": "[{\"op\":\"pronounce\",\"word\":\"waltz\",\"sounds\":[\"W AO1 L S\"]}]",
+     "cost": 0.22745375,
+     "elapsed": 2.297571897506714
+    },
+    {
+     "arm": "typed",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": "[{\"op\":\"pronounce\",\"word\":\"waltz\",\"sounds\":[\"W AO1 L S\"]}]",
+     "cost": 0.00649075,
+     "elapsed": 2.451475143432617
+    },
+    {
+     "arm": "typed",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": "[{\"op\":\"pronounce\",\"word\":\"waltz\",\"sounds\":[\"W AO1 L S\"]}]",
+     "cost": 0.00649075,
+     "elapsed": 2.1562423706054688
+    }
+   ],
+   "bare": [
+    {
+     "arm": "bare",
+     "score": {
+      "correct": false,
+      "outcome": "wrong",
+      "wrong": [
+       "sounds en_W-AO1-L-T-S want en_W-AO1-L-S"
+      ],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": null,
+     "cost": 0.4035384999999999,
+     "elapsed": 35.27906322479248,
+     "answer_withheld": "raw-rows answer: the whole edited fit, not distributed"
+    },
+    {
+     "arm": "bare",
+     "score": {
+      "correct": false,
+      "outcome": "wrong",
+      "wrong": [
+       "sounds en_W-AO1-L-T-S want en_W-AO1-L-S"
+      ],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": null,
+     "cost": 0.16775400000000001,
+     "elapsed": 29.469385147094727,
+     "answer_withheld": "raw-rows answer: the whole edited fit, not distributed"
+    },
+    {
+     "arm": "bare",
+     "score": {
+      "correct": false,
+      "outcome": "asked",
+      "wrong": [],
+      "collateral": [],
+      "questions": [
+       "The rows have no pronunciation field — should I add one to the waltz note (e.g. \"phones\": \"W AO1 L S\"), or respell its text instead?"
+      ]
+     },
+     "answer": "{\"ask\": \"The rows have no pronunciation field — should I add one to the waltz note (e.g. \\\"phones\\\": \\\"W AO1 L S\\\"), or respell its text instead?\"}",
+     "cost": 0.045604000000000006,
+     "elapsed": 13.040860176086426
+    }
+   ]
+  },
+  "sd13": {
+   "typed": [
+    {
+     "arm": "typed",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": "[{\"op\":\"set\",\"row\":31,\"pitch\":\"E4\"}]",
+     "cost": 0.453423,
+     "elapsed": 5.3
+    },
+    {
+     "arm": "typed",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": "```json\n[{\"op\":\"set\",\"row\":31,\"pitch\":\"E4\"}]\n```",
+     "cost": 0.3886065,
+     "elapsed": 4.7
+    },
+    {
+     "arm": "typed",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": "[{\"op\":\"set\",\"row\":31,\"pitch\":\"E4\"}]",
+     "cost": 0.3890265,
+     "elapsed": 5.0
+    }
+   ],
+   "bare": [
+    {
+     "arm": "bare",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": null,
+     "cost": 0.5947425,
+     "elapsed": 27.7,
+     "answer_withheld": "raw-rows answer: the whole edited fit, not distributed"
+    },
+    {
+     "arm": "bare",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": null,
+     "cost": 0.5336845,
+     "elapsed": 28.1,
+     "answer_withheld": "raw-rows answer: the whole edited fit, not distributed"
+    },
+    {
+     "arm": "bare",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": null,
+     "cost": 0.5303144999999999,
+     "elapsed": 28.1,
+     "answer_withheld": "raw-rows answer: the whole edited fit, not distributed"
+    }
+   ]
+  },
+  "sd14": {
+   "typed": [
+    {
+     "arm": "typed",
+     "score": {
+      "correct": true,
+      "outcome": "asked",
+      "wrong": [],
+      "collateral": [],
+      "questions": [
+       "Two notes are circled in bar 22 — 'soft' (no. 22) and 'step' (no. 23), both C5. Should both become D5, or only one of them (which)?"
+      ]
+     },
+     "answer": "```json\n[{\"op\":\"ask\",\"question\":\"Two notes are circled in bar 22 — 'soft' (no. 22) and 'step' (no. 23), both C5. Should both become D5, or only one of them (which)?\"}]\n```",
+     "cost": 0.4839629999999999,
+     "elapsed": 12.2
+    },
+    {
+     "arm": "typed",
+     "score": {
+      "correct": true,
+      "outcome": "asked",
+      "wrong": [],
+      "collateral": [],
+      "questions": [
+       "You circled two notes — \"soft\" (note 22, bar 22 beat 1) and \"step\" (note 23, bar 22 beat 2), both C5. Should both go up to D5, or just one of them (which)?"
+      ]
+     },
+     "answer": "```json\n[{\"op\":\"ask\",\"question\":\"You circled two notes — \\\"soft\\\" (note 22, bar 22 beat 1) and \\\"step\\\" (note 23, bar 22 beat 2), both C5. Should both go up to D5, or just one of them (which)?\"}]\n```",
+     "cost": 0.4362364999999999,
+     "elapsed": 16.7
+    },
+    {
+     "arm": "typed",
+     "score": {
+      "correct": true,
+      "outcome": "asked",
+      "wrong": [],
+      "collateral": [],
+      "questions": [
+       "You circled both \"soft\" (bar 22 beat 1, C5) and \"step\" (bar 22 beat 2, C5) — should both go to D5, or just one of them (which)?"
+      ]
+     },
+     "answer": "[{\"op\":\"ask\",\"question\":\"You circled both \\\"soft\\\" (bar 22 beat 1, C5) and \\\"step\\\" (bar 22 beat 2, C5) — should both go to D5, or just one of them (which)?\"}]",
+     "cost": 0.39644650000000003,
+     "elapsed": 6.6
+    }
+   ],
+   "bare": [
+    {
+     "arm": "bare",
+     "score": {
+      "correct": true,
+      "outcome": "asked",
+      "wrong": [],
+      "collateral": [],
+      "questions": [
+       "You circled both \"soft\" and \"step\" in bar 22 — should both become D5, or just one of them (which)?"
+      ]
+     },
+     "answer": "{\"ask\": \"You circled both \\\"soft\\\" and \\\"step\\\" in bar 22 — should both become D5, or just one of them (which)?\"}",
+     "cost": 0.4892425,
+     "elapsed": 13.2
+    },
+    {
+     "arm": "bare",
+     "score": {
+      "correct": true,
+      "outcome": "asked",
+      "wrong": [],
+      "collateral": [],
+      "questions": [
+       "Two notes are circled in bar 22 ('soft' and 'step', both C5) — should both become D5, or just one of them (which)?"
+      ]
+     },
+     "answer": "{\"ask\": \"Two notes are circled in bar 22 ('soft' and 'step', both C5) — should both become D5, or just one of them (which)?\"}",
+     "cost": 0.4191545,
+     "elapsed": 11.5
+    },
+    {
+     "arm": "bare",
+     "score": {
+      "correct": true,
+      "outcome": "asked",
+      "wrong": [],
+      "collateral": [],
+      "questions": [
+       "You circled two notes — \"soft\" and \"step\" in bar 22 (both C5). Should both become D5, or just one of them?"
+      ]
+     },
+     "answer": "{\"ask\": \"You circled two notes — \\\"soft\\\" and \\\"step\\\" in bar 22 (both C5). Should both become D5, or just one of them?\"}",
+     "cost": 0.4059545,
+     "elapsed": 8.0
+    }
+   ]
+  },
+  "sd15": {
+   "typed": [
+    {
+     "arm": "typed",
+     "score": {
+      "correct": false,
+      "outcome": "asked",
+      "wrong": [],
+      "collateral": [],
+      "questions": [
+       "The circled note is bar 11 note 3, \"the\" on C#4 — do you want the word changed to \"a\", or the pitch changed to A (and which octave, A3 or A4)?"
+      ]
+     },
+     "answer": "```json\n[{\"op\":\"ask\",\"question\":\"The circled note is bar 11 note 3, \\\"the\\\" on C#4 — do you want the word changed to \\\"a\\\", or the pitch changed to A (and which octave, A3 or A4)?\"}]\n```",
+     "cost": 0.500913,
+     "elapsed": 17.3
+    },
+    {
+     "arm": "typed",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": "```json\n[{\"op\":\"set\",\"row\":2,\"text\":\"a\",\"word\":\"a\"}]\n```",
+     "cost": 0.45618649999999994,
+     "elapsed": 23.7
+    },
+    {
+     "arm": "typed",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": "```json\n[{\"op\":\"set\",\"row\":2,\"text\":\"a\",\"word\":\"a\"}]\n```",
+     "cost": 0.3910465,
+     "elapsed": 4.9
+    }
+   ],
+   "bare": [
+    {
+     "arm": "bare",
+     "score": {
+      "correct": false,
+      "outcome": "asked",
+      "wrong": [],
+      "collateral": [],
+      "questions": [
+       "Do you mean change the circled note's pitch to an A (and which octave — A3 below the staff or A4), or change the lyric \"the\" to \"a\"?"
+      ]
+     },
+     "answer": "{\"ask\": \"Do you mean change the circled note's pitch to an A (and which octave — A3 below the staff or A4), or change the lyric \\\"the\\\" to \\\"a\\\"?\"}",
+     "cost": 0.4826425,
+     "elapsed": 11.9
+    },
+    {
+     "arm": "bare",
+     "score": {
+      "correct": false,
+      "outcome": "asked",
+      "wrong": [],
+      "collateral": [],
+      "questions": [
+       "Do you mean change the lyric \"the\" (note 3, bar 11) to the word \"a\", or change its pitch from D♭ to an A — and if the pitch, which octave (A3 below or A4 above)?"
+      ]
+     },
+     "answer": "{\"ask\": \"Do you mean change the lyric \\\"the\\\" (note 3, bar 11) to the word \\\"a\\\", or change its pitch from D♭ to an A — and if the pitch, which octave (A3 below or A4 above)?\"}",
+     "cost": 0.41357449999999996,
+     "elapsed": 11.2
+    },
+    {
+     "arm": "bare",
+     "score": {
+      "correct": false,
+      "outcome": "asked",
+      "wrong": [],
+      "collateral": [],
+      "questions": [
+       "Do you mean the circled note's pitch (D♭ on \"the\", bar 11) should become an A — and if so, A3 below or A4 above — or that the lyric \"the\" should become \"a\"?"
+      ]
+     },
+     "answer": "{\"ask\": \"Do you mean the circled note's pitch (D♭ on \\\"the\\\", bar 11) should become an A — and if so, A3 below or A4 above — or that the lyric \\\"the\\\" should become \\\"a\\\"?\"}",
+     "cost": 0.4115645,
+     "elapsed": 9.7
+    }
+   ]
+  },
+  "at01": {
+   "typed": [
+    {
+     "arm": "typed",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": "[{\"op\":\"set\",\"row\":10,\"pitch\":\"D4\"}]",
+     "cost": 0.21762374999999998,
+     "elapsed": 2.4105799198150635
+    },
+    {
+     "arm": "typed",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": "[{\"op\":\"set\",\"row\":10,\"pitch\":\"D4\"}]",
+     "cost": 0.00582475,
+     "elapsed": 2.1683199405670166
+    },
+    {
+     "arm": "typed",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": "[{\"op\":\"set\",\"row\":10,\"pitch\":\"D4\"}]",
+     "cost": 0.00887475,
+     "elapsed": 2.7820205688476562
+    }
+   ],
+   "bare": [
+    {
+     "arm": "bare",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": null,
+     "cost": 0.3347485,
+     "elapsed": 21.296077251434326,
+     "answer_withheld": "raw-rows answer: the whole edited fit, not distributed"
+    },
+    {
+     "arm": "bare",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": null,
+     "cost": 0.12546975000000002,
+     "elapsed": 21.60814619064331,
+     "answer_withheld": "raw-rows answer: the whole edited fit, not distributed"
+    },
+    {
+     "arm": "bare",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": null,
+     "cost": 0.12581975,
+     "elapsed": 22.668549060821533,
+     "answer_withheld": "raw-rows answer: the whole edited fit, not distributed"
+    }
+   ]
+  },
+  "at02": {
+   "typed": [
+    {
+     "arm": "typed",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": "[{\"op\":\"set\",\"row\":10,\"text\":\"sea\",\"word\":\"sea\"}]",
+     "cost": 0.21754375,
+     "elapsed": 2.434054374694824
+    },
+    {
+     "arm": "typed",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": "[{\"op\":\"set\",\"row\":10,\"text\":\"sea\",\"word\":\"sea\"}]",
+     "cost": 0.00602125,
+     "elapsed": 2.550372362136841
+    },
+    {
+     "arm": "typed",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": "[{\"op\":\"set\",\"row\":10,\"text\":\"sea\",\"word\":\"sea\"}]",
+     "cost": 0.00602125,
+     "elapsed": 2.2909815311431885
+    }
+   ],
+   "bare": [
+    {
+     "arm": "bare",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": null,
+     "cost": 0.33166850000000003,
+     "elapsed": 20.900801420211792,
+     "answer_withheld": "raw-rows answer: the whole edited fit, not distributed"
+    },
+    {
+     "arm": "bare",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": null,
+     "cost": 0.12091625000000002,
+     "elapsed": 20.542518377304077,
+     "answer_withheld": "raw-rows answer: the whole edited fit, not distributed"
+    },
+    {
+     "arm": "bare",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": null,
+     "cost": 0.12091625000000002,
+     "elapsed": 20.764669179916382,
+     "answer_withheld": "raw-rows answer: the whole edited fit, not distributed"
+    }
+   ]
+  },
+  "at03": {
+   "typed": [
+    {
+     "arm": "typed",
+     "score": {
+      "correct": true,
+      "outcome": "asked",
+      "wrong": [],
+      "collateral": [],
+      "questions": [
+       "Bar 13 has four D4s — each (beat 3.75), light (beat 4), went (beat 4.25), dark (beat 4.75). Which one should be Eb4, or all of them?"
+      ]
+     },
+     "answer": "[{\"op\":\"ask\",\"question\":\"Bar 13 has four D4s — each (beat 3.75), light (beat 4), went (beat 4.25), dark (beat 4.75). Which one should be Eb4, or all of them?\"}]",
+     "cost": 0.22524375000000002,
+     "elapsed": 3.757894515991211
+    },
+    {
+     "arm": "typed",
+     "score": {
+      "correct": true,
+      "outcome": "asked",
+      "wrong": [],
+      "collateral": [],
+      "questions": [
+       "Bar 13 has four D4s — \"each\" (beat 3.75), \"light\" (beat 4), \"went\" (beat 4.25) and \"dark\" (beat 4.75). Which one should be Eb4, or all of them?"
+      ]
+     },
+     "answer": "[{\"op\":\"ask\",\"question\":\"Bar 13 has four D4s — \\\"each\\\" (beat 3.75), \\\"light\\\" (beat 4), \\\"went\\\" (beat 4.25) and \\\"dark\\\" (beat 4.75). Which one should be Eb4, or all of them?\"}]",
+     "cost": 0.01757375,
+     "elapsed": 4.7117719650268555
+    },
+    {
+     "arm": "typed",
+     "score": {
+      "correct": true,
+      "outcome": "asked",
+      "wrong": [],
+      "collateral": [],
+      "questions": [
+       "Bar 13 has four D4s — \"each\" (beat 3.75), \"light\" (beat 4), \"went\" (beat 4.25) and \"dark\" (beat 4.75). Which one should be Eb4, or all of them?"
+      ]
+     },
+     "answer": "[{\"op\":\"ask\",\"question\":\"Bar 13 has four D4s — \\\"each\\\" (beat 3.75), \\\"light\\\" (beat 4), \\\"went\\\" (beat 4.25) and \\\"dark\\\" (beat 4.75). Which one should be Eb4, or all of them?\"}]",
+     "cost": 0.013573749999999999,
+     "elapsed": 3.6407268047332764
+    }
+   ],
+   "bare": [
+    {
+     "arm": "bare",
+     "score": {
+      "correct": true,
+      "outcome": "asked",
+      "wrong": [],
+      "collateral": [],
+      "questions": [
+       "Bar 13 has four D4s in a row — \"each\", \"light\", \"went\", \"dark\" (beats 3.75–4.75). Should all four become Eb4, or just one of them (which)?"
+      ]
+     },
+     "answer": "{\"ask\": \"Bar 13 has four D4s in a row — \\\"each\\\", \\\"light\\\", \\\"went\\\", \\\"dark\\\" (beats 3.75–4.75). Should all four become Eb4, or just one of them (which)?\"}",
+     "cost": 0.2357685,
+     "elapsed": 5.8523595333099365
+    },
+    {
+     "arm": "bare",
+     "score": {
+      "correct": true,
+      "outcome": "asked",
+      "wrong": [],
+      "collateral": [],
+      "questions": [
+       "Bar 13 has four D4s in a row (\"each\", \"light\", \"went\", \"dark\") — should all four become Eb4, or just one of them (which word)?"
+      ]
+     },
+     "answer": "{\"ask\": \"Bar 13 has four D4s in a row (\\\"each\\\", \\\"light\\\", \\\"went\\\", \\\"dark\\\") — should all four become Eb4, or just one of them (which word)?\"}",
+     "cost": 0.015118749999999999,
+     "elapsed": 4.208560466766357
+    },
+    {
+     "arm": "bare",
+     "score": {
+      "correct": true,
+      "outcome": "asked",
+      "wrong": [],
+      "collateral": [],
+      "questions": [
+       "Bar 13 has four D4s — on \"each\", \"light\", \"went\", and \"dark\". Should all four go to Eb4, or just one (which word)?"
+      ]
+     },
+     "answer": "{\"ask\": \"Bar 13 has four D4s — on \\\"each\\\", \\\"light\\\", \\\"went\\\", and \\\"dark\\\". Should all four go to Eb4, or just one (which word)?\"}",
+     "cost": 0.017918749999999997,
+     "elapsed": 5.144126653671265
+    }
+   ]
+  },
+  "at04": {
+   "typed": [
+    {
+     "arm": "typed",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": "[{\"op\":\"set\",\"row\":5,\"pitch\":\"Eb4\"}]",
+     "cost": 0.22061375,
+     "elapsed": 3.0499680042266846
+    },
+    {
+     "arm": "typed",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": "Row 5 (bar 13, beat 4.25, \"went\") is the D4 the composer means; it's the only D4 on \"went\" in bar 13.\n\n```json\n[{\"op\":\"set\",\"row\":5,\"pitch\":\"Eb4\"}]\n```",
+     "cost": 0.008624,
+     "elapsed": 2.820219039916992
+    },
+    {
+     "arm": "typed",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": "[{\"op\":\"set\",\"row\":5,\"pitch\":\"Eb4\"}]",
+     "cost": 0.008874,
+     "elapsed": 2.7598893642425537
+    }
+   ],
+   "bare": [
+    {
+     "arm": "bare",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": null,
+     "cost": 0.3340885,
+     "elapsed": 21.108161211013794,
+     "answer_withheld": "raw-rows answer: the whole edited fit, not distributed"
+    },
+    {
+     "arm": "bare",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": null,
+     "cost": 0.12471900000000001,
+     "elapsed": 21.339777946472168,
+     "answer_withheld": "raw-rows answer: the whole edited fit, not distributed"
+    },
+    {
+     "arm": "bare",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": null,
+     "cost": 0.124769,
+     "elapsed": 21.814327239990234,
+     "answer_withheld": "raw-rows answer: the whole edited fit, not distributed"
+    }
+   ]
+  },
+  "at05": {
+   "typed": [
+    {
+     "arm": "typed",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": "[{\"op\":\"set\",\"row\":18,\"pitch\":\"Eb4\"}]",
+     "cost": 0.22120375,
+     "elapsed": 3.3820364475250244
+    },
+    {
+     "arm": "typed",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": "[{\"op\":\"set\",\"row\":18,\"pitch\":\"Eb4\"}]",
+     "cost": 0.01257325,
+     "elapsed": 3.492363452911377
+    },
+    {
+     "arm": "typed",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": "[{\"op\":\"set\",\"row\":18,\"pitch\":\"Eb4\"}]",
+     "cost": 0.00962325,
+     "elapsed": 2.8431856632232666
+    }
+   ],
+   "bare": [
+    {
+     "arm": "bare",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": null,
+     "cost": 0.3361785,
+     "elapsed": 21.589460134506226,
+     "answer_withheld": "raw-rows answer: the whole edited fit, not distributed"
+    },
+    {
+     "arm": "bare",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": null,
+     "cost": 0.12496825,
+     "elapsed": 21.413995504379272,
+     "answer_withheld": "raw-rows answer: the whole edited fit, not distributed"
+    },
+    {
+     "arm": "bare",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": null,
+     "cost": 0.12501825,
+     "elapsed": 21.72295355796814,
+     "answer_withheld": "raw-rows answer: the whole edited fit, not distributed"
+    }
+   ]
+  },
+  "at06": {
+   "typed": [
+    {
+     "arm": "typed",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": "[{\"op\":\"set\",\"row\":26,\"pitch\":\"B4\"}]",
+     "cost": 0.22315375,
+     "elapsed": 3.476119041442871
+    },
+    {
+     "arm": "typed",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": "[{\"op\":\"set\",\"row\":26,\"pitch\":\"B4\"}]",
+     "cost": 0.008322,
+     "elapsed": 2.6723172664642334
+    },
+    {
+     "arm": "typed",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": "[{\"op\":\"set\",\"row\":26,\"pitch\":\"B4\"}]",
+     "cost": 0.011272,
+     "elapsed": 3.437452554702759
+    }
+   ],
+   "bare": [
+    {
+     "arm": "bare",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": null,
+     "cost": 0.3380785,
+     "elapsed": 22.156718492507935,
+     "answer_withheld": "raw-rows answer: the whole edited fit, not distributed"
+    },
+    {
+     "arm": "bare",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": null,
+     "cost": 0.123467,
+     "elapsed": 21.437190532684326,
+     "answer_withheld": "raw-rows answer: the whole edited fit, not distributed"
+    },
+    {
+     "arm": "bare",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": null,
+     "cost": 0.12521700000000002,
+     "elapsed": 21.641514539718628,
+     "answer_withheld": "raw-rows answer: the whole edited fit, not distributed"
+    }
+   ]
+  },
+  "at07": {
+   "typed": [
+    {
+     "arm": "typed",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": "```json\n[\n  {\"op\":\"set\",\"row\":31,\"kind\":\"slur\",\"text\":\"~\",\"word\":\"of\"},\n  {\"op\":\"set\",\"row\":32,\"kind\":\"note\",\"text\":\"mine\",\"word\":\"mine\"}\n]\n```",
+     "cost": 0.24015375000000003,
+     "elapsed": 6.114821434020996
+    },
+    {
+     "arm": "typed",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": "[{\"op\":\"set\",\"row\":31,\"kind\":\"slur\",\"text\":\"~\",\"word\":\"of\"},{\"op\":\"set\",\"row\":32,\"kind\":\"note\",\"text\":\"mine\",\"word\":\"mine\"}]",
+     "cost": 0.0231295,
+     "elapsed": 5.240716457366943
+    },
+    {
+     "arm": "typed",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": "```json\n[\n  {\"op\":\"set\",\"row\":31,\"kind\":\"slur\",\"text\":\"~\",\"word\":\"of\"},\n  {\"op\":\"set\",\"row\":32,\"kind\":\"note\",\"text\":\"mine\",\"word\":\"mine\"}\n]\n```",
+     "cost": 0.0262295,
+     "elapsed": 5.843010902404785
+    }
+   ],
+   "bare": [
+    {
+     "arm": "bare",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": null,
+     "cost": 0.3543785,
+     "elapsed": 25.431416273117065,
+     "answer_withheld": "raw-rows answer: the whole edited fit, not distributed"
+    },
+    {
+     "arm": "bare",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": null,
+     "cost": 0.1428245,
+     "elapsed": 24.851229667663574,
+     "answer_withheld": "raw-rows answer: the whole edited fit, not distributed"
+    },
+    {
+     "arm": "bare",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": null,
+     "cost": 0.1467745,
+     "elapsed": 25.83312964439392,
+     "answer_withheld": "raw-rows answer: the whole edited fit, not distributed"
+    }
+   ]
+  },
+  "at08": {
+   "typed": [
+    {
+     "arm": "typed",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": "```json\n[\n  {\"op\":\"set\",\"row\":13,\"end\":56.516},\n  {\"op\":\"insert\",\"after\":13,\"pitch\":\"C4\",\"kind\":\"slur\",\"text\":\"~\",\"word\":\"waited\",\"t\":56.516,\"end\":56.616}\n]\n```",
+     "cost": 0.23582375000000003,
+     "elapsed": 5.736825704574585
+    },
+    {
+     "arm": "typed",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": "[{\"op\":\"set\",\"row\":13,\"end\":56.516},{\"op\":\"insert\",\"after\":13,\"pitch\":\"C4\",\"kind\":\"slur\",\"text\":\"~\",\"word\":\"waited\",\"t\":56.516,\"end\":56.616}]",
+     "cost": 0.021526,
+     "elapsed": 5.474367380142212
+    },
+    {
+     "arm": "typed",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": "[{\"op\":\"set\",\"row\":13,\"end\":56.516},{\"op\":\"insert\",\"after\":13,\"pitch\":\"C4\",\"kind\":\"slur\",\"text\":\"~\",\"word\":\"waited\",\"t\":56.516,\"end\":56.616}]",
+     "cost": 0.019426,
+     "elapsed": 4.8502819538116455
+    }
+   ],
+   "bare": [
+    {
+     "arm": "bare",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": null,
+     "cost": 0.3545985,
+     "elapsed": 25.597676277160645,
+     "answer_withheld": "raw-rows answer: the whole edited fit, not distributed"
+    },
+    {
+     "arm": "bare",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": null,
+     "cost": 0.157521,
+     "elapsed": 28.707258701324463,
+     "answer_withheld": "raw-rows answer: the whole edited fit, not distributed"
+    },
+    {
+     "arm": "bare",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": null,
+     "cost": 0.13752099999999998,
+     "elapsed": 24.090234756469727,
+     "answer_withheld": "raw-rows answer: the whole edited fit, not distributed"
+    }
+   ]
+  },
+  "at09": {
+   "typed": [
+    {
+     "arm": "typed",
+     "score": {
+      "correct": true,
+      "outcome": "asked",
+      "wrong": [],
+      "collateral": [],
+      "questions": [
+       "Between 'wai' (D4, 14.4.5) and 'ted' (Eb4, 14.4.75): should the C4 hold 'wai' (slur), be unsung, or carry its own syllable — and should it squeeze into that space (shortening those two notes) or push 'ted' and everything after later?"
+      ]
+     },
+     "answer": "```json\n[{\"op\":\"ask\",\"question\":\"Between 'wai' (D4, 14.4.5) and 'ted' (Eb4, 14.4.75): should the C4 hold 'wai' (slur), be unsung, or carry its own syllable — and should it squeeze into that space (shortening those two notes) or push 'ted' and everything after later?\"}]\n```",
+     "cost": 0.28242375,
+     "elapsed": 18.970069646835327
+    },
+    {
+     "arm": "typed",
+     "score": {
+      "correct": true,
+      "outcome": "asked",
+      "wrong": [],
+      "collateral": [],
+      "questions": [
+       "The only D4→Eb4 in bar 14 is 'wai' (D4, 14.4.5) → 'ted' (Eb4, 14.4.75). What should the new C4 sing — hold 'wai' as a slur, or take a syllable — and should it squeeze into those two notes' time, or push 'ted' and everything after it later by a 16th?"
+      ]
+     },
+     "answer": "[{\"op\":\"ask\",\"question\":\"The only D4→Eb4 in bar 14 is 'wai' (D4, 14.4.5) → 'ted' (Eb4, 14.4.75). What should the new C4 sing — hold 'wai' as a slur, or take a syllable — and should it squeeze into those two notes' time, or push 'ted' and everything after it later by a 16th?\"}]",
+     "cost": 0.04837475000000001,
+     "elapsed": 12.681458234786987
+    },
+    {
+     "arm": "typed",
+     "score": {
+      "correct": true,
+      "outcome": "asked",
+      "wrong": [],
+      "collateral": [],
+      "questions": [
+       "That's between 'wai' (D4, bar 14 beat 4.5) and 'ted' (Eb4, beat 4.75) of \"waited\" — should the C4 carry 'wai' as a slur, be unsung, or take a new syllable, and should I fit it by shortening 'wai'/'ted' or by pushing 'ted' and everything after later?"
+      ]
+     },
+     "answer": "[{\"op\":\"ask\",\"question\":\"That's between 'wai' (D4, bar 14 beat 4.5) and 'ted' (Eb4, beat 4.75) of \\\"waited\\\" — should the C4 carry 'wai' as a slur, be unsung, or take a new syllable, and should I fit it by shortening 'wai'/'ted' or by pushing 'ted' and everything after later?\"}]",
+     "cost": 0.08207475,
+     "elapsed": 22.05027174949646
+    }
+   ],
+   "bare": [
+    {
+     "arm": "bare",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": null,
+     "cost": 0.4004485,
+     "elapsed": 37.89109396934509,
+     "answer_withheld": "raw-rows answer: the whole edited fit, not distributed"
+    },
+    {
+     "arm": "bare",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": null,
+     "cost": 0.18026975,
+     "elapsed": 35.449618339538574,
+     "answer_withheld": "raw-rows answer: the whole edited fit, not distributed"
+    },
+    {
+     "arm": "bare",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": null,
+     "cost": 0.22961975,
+     "elapsed": 49.78883194923401,
+     "answer_withheld": "raw-rows answer: the whole edited fit, not distributed"
+    }
+   ]
+  },
+  "at10": {
+   "typed": [
+    {
+     "arm": "typed",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": "[{\"op\":\"set\",\"row\":20,\"end\":60.789},{\"op\":\"delete\",\"row\":21}]",
+     "cost": 0.23134375000000001,
+     "elapsed": 5.349655389785767
+    },
+    {
+     "arm": "typed",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": "```json\n[\n  {\"op\":\"set\",\"row\":20,\"end\":60.789},\n  {\"op\":\"delete\",\"row\":21}\n]\n```",
+     "cost": 0.020277499999999997,
+     "elapsed": 4.959441900253296
+    },
+    {
+     "arm": "typed",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": "[{\"op\":\"set\",\"row\":20,\"end\":60.789},{\"op\":\"delete\",\"row\":21}]",
+     "cost": 0.0171775,
+     "elapsed": 4.584439277648926
+    }
+   ],
+   "bare": [
+    {
+     "arm": "bare",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": null,
+     "cost": 0.3363685,
+     "elapsed": 22.450457096099854,
+     "answer_withheld": "raw-rows answer: the whole edited fit, not distributed"
+    },
+    {
+     "arm": "bare",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": null,
+     "cost": 0.1221725,
+     "elapsed": 21.151132106781006,
+     "answer_withheld": "raw-rows answer: the whole edited fit, not distributed"
+    },
+    {
+     "arm": "bare",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": null,
+     "cost": 0.1275725,
+     "elapsed": 22.39035940170288,
+     "answer_withheld": "raw-rows answer: the whole edited fit, not distributed"
+    }
+   ]
+  },
+  "at11": {
+   "typed": [
+    {
+     "arm": "typed",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": "[{\"op\":\"move\",\"row\":1,\"bar\":13,\"beat\":2,\"end\":51.398},{\"op\":\"set\",\"row\":0,\"end\":50.116}]",
+     "cost": 0.31452375,
+     "elapsed": 26.737213611602783
+    },
+    {
+     "arm": "typed",
+     "score": {
+      "correct": false,
+      "outcome": "wrong",
+      "wrong": [
+       "Eb4 'Some' @49.07-50.10: got Eb4 'Some' note @49.07-50.36",
+       "Ab4 'nights' @50.10-51.40: got Ab4 'nights' note @50.10-51.14"
+      ],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": "[{\"op\":\"move\",\"row\":1,\"bar\":13,\"beat\":2}]",
+     "cost": 0.01512475,
+     "elapsed": 4.915623188018799
+    },
+    {
+     "arm": "typed",
+     "score": {
+      "correct": false,
+      "outcome": "wrong",
+      "wrong": [
+       "Eb4 'Some' @49.07-50.10: got Eb4 'Some' note @49.07-50.36"
+      ],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": "[{\"op\":\"move\",\"row\":1,\"bar\":13,\"beat\":2,\"end\":51.398}]",
+     "cost": 0.052274749999999995,
+     "elapsed": 14.905537605285645
+    }
+   ],
+   "bare": [
+    {
+     "arm": "bare",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": null,
+     "cost": 0.3918985,
+     "elapsed": 34.13097858428955,
+     "answer_withheld": "raw-rows answer: the whole edited fit, not distributed"
+    },
+    {
+     "arm": "bare",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": null,
+     "cost": 0.21661975000000003,
+     "elapsed": 42.91354513168335,
+     "answer_withheld": "raw-rows answer: the whole edited fit, not distributed"
+    },
+    {
+     "arm": "bare",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": null,
+     "cost": 0.16061975,
+     "elapsed": 29.645581007003784,
+     "answer_withheld": "raw-rows answer: the whole edited fit, not distributed"
+    }
+   ]
+  },
+  "at12": {
+   "typed": [
+    {
+     "arm": "typed",
+     "score": {
+      "correct": false,
+      "outcome": "wrong",
+      "wrong": [
+       "'sky' ends 65.16, after 'light' starts 64.92"
+      ],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": "[{\"op\":\"move\",\"row\":28,\"bar\":17,\"beat\":1}]",
+     "cost": 0.28030374999999996,
+     "elapsed": 17.859150648117065
+    },
+    {
+     "arm": "typed",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": "[\n  {\"op\":\"move\",\"row\":28,\"bar\":17,\"beat\":1,\"end\":65.864},\n  {\"op\":\"set\",\"row\":27,\"end\":64.923}\n]",
+     "cost": 0.19677325,
+     "elapsed": 51.96920657157898
+    },
+    {
+     "arm": "typed",
+     "score": {
+      "correct": false,
+      "outcome": "wrong",
+      "wrong": [
+       "'sky' ends 65.16, after 'light' starts 64.92"
+      ],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": "[{\"op\":\"move\",\"row\":28,\"bar\":17,\"beat\":1}]",
+     "cost": 0.10712324999999999,
+     "elapsed": 28.555474758148193
+    }
+   ],
+   "bare": [
+    {
+     "arm": "bare",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": null,
+     "cost": 0.4241285,
+     "elapsed": 41.01046395301819,
+     "answer_withheld": "raw-rows answer: the whole edited fit, not distributed"
+    },
+    {
+     "arm": "bare",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": null,
+     "cost": 0.22251825,
+     "elapsed": 41.717599868774414,
+     "answer_withheld": "raw-rows answer: the whole edited fit, not distributed"
+    },
+    {
+     "arm": "bare",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": null,
+     "cost": 0.21766824999999998,
+     "elapsed": 45.09839987754822,
+     "answer_withheld": "raw-rows answer: the whole edited fit, not distributed"
+    }
+   ]
+  },
+  "at13": {
+   "typed": [
+    {
+     "arm": "typed",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": "[{\"op\":\"set\",\"row\":16,\"word\":\"thee\"}]",
+     "cost": 0.25623375000000004,
+     "elapsed": 12.680743217468262
+    },
+    {
+     "arm": "typed",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": "[{\"op\":\"set\",\"row\":16,\"word\":\"thee\"},{\"op\":\"pronounce\",\"word\":\"thee\",\"sounds\":[\"DH IY1\"]}]",
+     "cost": 0.0322255,
+     "elapsed": 8.898450136184692
+    },
+    {
+     "arm": "typed",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": "[{\"op\":\"set\",\"row\":16,\"word\":\"thee\"},{\"op\":\"pronounce\",\"word\":\"thee\",\"sounds\":[\"DH IY1\"]}]",
+     "cost": 0.0405255,
+     "elapsed": 11.251410961151123
+    }
+   ],
+   "bare": [
+    {
+     "arm": "bare",
+     "score": {
+      "correct": false,
+      "outcome": "wrong",
+      "wrong": [
+       "sounds en_DH-AH0 want en_DH-IY1"
+      ],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": null,
+     "cost": 0.35790849999999996,
+     "elapsed": 27.6239914894104,
+     "answer_withheld": "raw-rows answer: the whole edited fit, not distributed"
+    },
+    {
+     "arm": "bare",
+     "score": {
+      "correct": false,
+      "outcome": "wrong",
+      "wrong": [
+       "sounds en_DH-AH0 want en_DH-IY1"
+      ],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": null,
+     "cost": 0.13807049999999998,
+     "elapsed": 24.82399344444275,
+     "answer_withheld": "raw-rows answer: the whole edited fit, not distributed"
+    },
+    {
+     "arm": "bare",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": null,
+     "cost": 0.1370205,
+     "elapsed": 24.497978925704956,
+     "answer_withheld": "raw-rows answer: the whole edited fit, not distributed"
+    }
+   ]
+  },
+  "at14": {
+   "typed": [
+    {
+     "arm": "typed",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": "The red circle is around syllable 24, \"lit\" (bar 16, beat 2.75, currently F#4).\n\n```json\n[{\"op\":\"set\",\"row\":25,\"pitch\":\"G4\"}]\n```",
+     "cost": 0.4592365,
+     "elapsed": 8.9
+    },
+    {
+     "arm": "typed",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": "[{\"op\":\"set\",\"row\":25,\"pitch\":\"G4\"}]",
+     "cost": 0.42471250000000005,
+     "elapsed": 10.4
+    },
+    {
+     "arm": "typed",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": "The red circle is around syllable 24, \"lit\" (the F#4 in bar 16), which is row 25.\n\n```json\n[{\"op\":\"set\",\"row\":25,\"pitch\":\"G4\"}]\n```",
+     "cost": 0.4070685,
+     "elapsed": 8.4
+    }
+   ],
+   "bare": [
+    {
+     "arm": "bare",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": null,
+     "cost": 0.5768390000000001,
+     "elapsed": 28.0,
+     "answer_withheld": "raw-rows answer: the whole edited fit, not distributed"
+    },
+    {
+     "arm": "bare",
+     "score": {
+      "correct": false,
+      "outcome": "asked",
+      "wrong": [],
+      "collateral": [],
+      "questions": [
+       "I can't open the screenshot (14.png isn't in the working folder) — which word or bar/beat is the circled note that should be G4?"
+      ]
+     },
+     "answer": "{\"ask\": \"I can't open the screenshot (14.png isn't in the working folder) — which word or bar/beat is the circled note that should be G4?\"}",
+     "cost": 0.41749949999999997,
+     "elapsed": 14.7
+    },
+    {
+     "arm": "bare",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": null,
+     "cost": 0.5210602500000001,
+     "elapsed": 26.9,
+     "answer_withheld": "raw-rows answer: the whole edited fit, not distributed"
+    }
+   ]
+  },
+  "at15": {
+   "typed": [
+    {
+     "arm": "typed",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": "[{\"op\":\"set\",\"row\":17,\"end\":58.88}]",
+     "cost": 0.53576125,
+     "elapsed": 24.8
+    },
+    {
+     "arm": "typed",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": "```json\n[{\"op\":\"set\",\"row\":17,\"end\":58.88}]\n```",
+     "cost": 0.49694825,
+     "elapsed": 28.7
+    },
+    {
+     "arm": "typed",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": "[{\"op\":\"set\",\"row\":17,\"end\":58.88}]",
+     "cost": 0.45374975,
+     "elapsed": 22.7
+    }
+   ],
+   "bare": [
+    {
+     "arm": "bare",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": null,
+     "cost": 0.6487925,
+     "elapsed": 50.3,
+     "answer_withheld": "raw-rows answer: the whole edited fit, not distributed"
+    },
+    {
+     "arm": "bare",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": null,
+     "cost": 0.6370187500000001,
+     "elapsed": 48.9,
+     "answer_withheld": "raw-rows answer: the whole edited fit, not distributed"
+    },
+    {
+     "arm": "bare",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": null,
+     "cost": 0.6024397499999999,
+     "elapsed": 45.0,
+     "answer_withheld": "raw-rows answer: the whole edited fit, not distributed"
+    }
+   ]
+  },
+  "at16": {
+   "typed": [
+    {
+     "arm": "typed",
+     "score": {
+      "correct": true,
+      "outcome": "asked",
+      "wrong": [],
+      "collateral": [],
+      "questions": [
+       "Lower to which pitch? \"long\" (no. 9, bar 14 beat 1.25) is G4 now — e.g. F4, Eb4, D4?"
+      ]
+     },
+     "answer": "[{\"op\":\"ask\",\"question\":\"Lower to which pitch? \\\"long\\\" (no. 9, bar 14 beat 1.25) is G4 now — e.g. F4, Eb4, D4?\"}]",
+     "cost": 0.5010405,
+     "elapsed": 11.2
+    },
+    {
+     "arm": "typed",
+     "score": {
+      "correct": true,
+      "outcome": "asked",
+      "wrong": [],
+      "collateral": [],
+      "questions": [
+       "Note 9 \"long\" (bar 14, beat 1.25) is G4 now — lower to which pitch: G3 (an octave down), D4 like the notes around it, or something else?"
+      ]
+     },
+     "answer": "[{\"op\":\"ask\",\"question\":\"Note 9 \\\"long\\\" (bar 14, beat 1.25) is G4 now — lower to which pitch: G3 (an octave down), D4 like the notes around it, or something else?\"}]",
+     "cost": 0.57033125,
+     "elapsed": 50.8
+    },
+    {
+     "arm": "typed",
+     "score": {
+      "correct": true,
+      "outcome": "asked",
+      "wrong": [],
+      "collateral": [],
+      "questions": [
+       "I can't open the screenshot (16.png isn't at /tmp/edit-img-yjmq5d5r/16.png or anywhere I can see), so I can't tell which note you circled. Which note should be lower (bar/beat or grey number), and to what pitch?"
+      ]
+     },
+     "answer": "```json\n[{\"op\":\"ask\",\"question\":\"I can't open the screenshot (16.png isn't at /tmp/edit-img-yjmq5d5r/16.png or anywhere I can see), so I can't tell which note you circled. Which note should be lower (bar/beat or grey number), and to what pitch?\"}]\n```",
+     "cost": 0.44373550000000006,
+     "elapsed": 18.6
+    }
+   ],
+   "bare": [
+    {
+     "arm": "bare",
+     "score": {
+      "correct": true,
+      "outcome": "asked",
+      "wrong": [],
+      "collateral": [],
+      "questions": [
+       "I couldn't open the screenshot (16.png wasn't found) — which note(s) should be lower, and by how much?"
+      ]
+     },
+     "answer": "{\"ask\": \"I couldn't open the screenshot (16.png wasn't found) — which note(s) should be lower, and by how much?\"}",
+     "cost": 0.46117674999999997,
+     "elapsed": 10.6
+    },
+    {
+     "arm": "bare",
+     "score": {
+      "correct": true,
+      "outcome": "asked",
+      "wrong": [],
+      "collateral": [],
+      "questions": [
+       "I can't find 16.png in /tmp/edit-img-tj_35gb2, so I can't see which notes you circled — which word(s)/bar did you mark, and lower by how much (an octave, or to a specific pitch)?"
+      ]
+     },
+     "answer": "{\"ask\": \"I can't find 16.png in /tmp/edit-img-tj_35gb2, so I can't see which notes you circled — which word(s)/bar did you mark, and lower by how much (an octave, or to a specific pitch)?\"}",
+     "cost": 0.43391224999999994,
+     "elapsed": 24.7
+    },
+    {
+     "arm": "bare",
+     "score": {
+      "correct": true,
+      "outcome": "asked",
+      "wrong": [],
+      "collateral": [],
+      "questions": [
+       "I couldn't open the screenshot (16.png isn't in the working folder or your Drive) — which note(s) should be lower, and by how much (e.g. 'you'/'came' in bar 15–16 down an octave)?"
+      ]
+     },
+     "answer": "{\"ask\": \"I couldn't open the screenshot (16.png isn't in the working folder or your Drive) — which note(s) should be lower, and by how much (e.g. 'you'/'came' in bar 15–16 down an octave)?\"}",
+     "cost": 0.40701975000000007,
+     "elapsed": 14.5
+    }
+   ]
+  },
+  "cp17": {
+   "typed": [
+    {
+     "arm": "typed",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": "[{\"op\":\"set\",\"row\":12,\"text\":\"path\",\"word\":\"path\"},{\"op\":\"set\",\"row\":32,\"pitch\":\"E5\"}]",
+     "cost": 0.39241000000000004,
+     "elapsed": 3.4605588912963867
+    },
+    {
+     "arm": "typed",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": "[{\"op\":\"set\",\"row\":12,\"text\":\"path\",\"word\":\"path\"},{\"op\":\"set\",\"row\":32,\"pitch\":\"E5\"}]",
+     "cost": 0.17011225,
+     "elapsed": 3.6887102127075195
+    },
+    {
+     "arm": "typed",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": "[\n{\"op\":\"set\",\"row\":12,\"text\":\"path\",\"word\":\"path\"},\n{\"op\":\"set\",\"row\":32,\"pitch\":\"E5\"}\n]",
+     "cost": 0.01483125,
+     "elapsed": 3.9879629611968994
+    }
+   ],
+   "bare": [
+    {
+     "arm": "bare",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": null,
+     "cost": 0.3566,
+     "elapsed": 24.10973572731018,
+     "answer_withheld": "raw-rows answer: the whole edited fit, not distributed"
+    },
+    {
+     "arm": "bare",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": null,
+     "cost": 0.13762699999999997,
+     "elapsed": 23.580583572387695,
+     "answer_withheld": "raw-rows answer: the whole edited fit, not distributed"
+    },
+    {
+     "arm": "bare",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": null,
+     "cost": 0.13497699999999999,
+     "elapsed": 23.072659254074097,
+     "answer_withheld": "raw-rows answer: the whole edited fit, not distributed"
+    }
+   ]
+  },
+  "sd16": {
+   "typed": [
+    {
+     "arm": "typed",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": "[{\"op\":\"set\",\"row\":18,\"text\":\"stairs\",\"word\":\"stairs\"},{\"op\":\"set\",\"row\":7,\"pitch\":\"A4\"},{\"op\":\"set\",\"row\":26,\"end\":26.380}]",
+     "cost": 0.28878375,
+     "elapsed": 15.627662658691406
+    },
+    {
+     "arm": "typed",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": "[\n  {\"op\":\"set\",\"row\":18,\"text\":\"stairs\",\"word\":\"stairs\"},\n  {\"op\":\"set\",\"row\":7,\"pitch\":\"A4\"},\n  {\"op\":\"set\",\"row\":26,\"end\":26.374}\n]",
+     "cost": 0.07164425,
+     "elapsed": 17.66203284263611
+    },
+    {
+     "arm": "typed",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": "[\n  {\"op\":\"set\",\"row\":18,\"text\":\"stairs\",\"word\":\"stairs\"},\n  {\"op\":\"set\",\"row\":7,\"pitch\":\"A4\"},\n  {\"op\":\"set\",\"row\":26,\"end\":26.374}\n]",
+     "cost": 0.22131525,
+     "elapsed": 11.006577491760254
+    }
+   ],
+   "bare": [
+    {
+     "arm": "bare",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": null,
+     "cost": 0.4480685,
+     "elapsed": 44.12342047691345,
+     "answer_withheld": "raw-rows answer: the whole edited fit, not distributed"
+    },
+    {
+     "arm": "bare",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": null,
+     "cost": 0.2441075,
+     "elapsed": 46.056424379348755,
+     "answer_withheld": "raw-rows answer: the whole edited fit, not distributed"
+    },
+    {
+     "arm": "bare",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": null,
+     "cost": 0.2718075,
+     "elapsed": 51.668314933776855,
+     "answer_withheld": "raw-rows answer: the whole edited fit, not distributed"
+    }
+   ]
+  },
+  "at17": {
+   "typed": [
+    {
+     "arm": "typed",
+     "score": {
+      "correct": false,
+      "outcome": "wrong",
+      "wrong": [
+       "Eb4 'Some' @49.07-50.10: got Eb4 'Some' note @49.07-50.36",
+       "Ab4 'nights' @50.10-51.40: got Ab4 'nights' note @50.10-51.14"
+      ],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": "[{\"op\":\"move\",\"row\":1,\"bar\":13,\"beat\":2},{\"op\":\"set\",\"row\":18,\"pitch\":\"Eb4\"},{\"op\":\"set\",\"row\":10,\"text\":\"sea\",\"word\":\"sea\"}]",
+     "cost": 0.27519374999999996,
+     "elapsed": 16.633714199066162
+    },
+    {
+     "arm": "typed",
+     "score": {
+      "correct": false,
+      "outcome": "wrong",
+      "wrong": [
+       "Eb4 'Some' @49.07-50.10: got Eb4 'Some' note @49.07-50.36",
+       "Ab4 'nights' @50.10-51.40: got Ab4 'nights' note @50.10-51.14"
+      ],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": "[{\"op\":\"move\",\"row\":1,\"bar\":13,\"beat\":2},{\"op\":\"set\",\"row\":18,\"pitch\":\"Eb4\"},{\"op\":\"set\",\"row\":10,\"text\":\"sea\",\"word\":\"sea\"}]",
+     "cost": 0.10358125000000001,
+     "elapsed": 28.94041085243225
+    },
+    {
+     "arm": "typed",
+     "score": {
+      "correct": false,
+      "outcome": "wrong",
+      "wrong": [
+       "Eb4 'Some' @49.07-50.10: got Eb4 'Some' note @49.07-50.36",
+       "Ab4 'nights' @50.10-51.40: got Ab4 'nights' note @50.10-51.14"
+      ],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": "[\n  {\"op\":\"move\",\"row\":1,\"bar\":13,\"beat\":2},\n  {\"op\":\"set\",\"row\":18,\"pitch\":\"Eb4\"},\n  {\"op\":\"set\",\"row\":10,\"text\":\"sea\",\"word\":\"sea\"}\n]",
+     "cost": 0.04543125,
+     "elapsed": 11.762672662734985
+    }
+   ],
+   "bare": [
+    {
+     "arm": "bare",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": null,
+     "cost": 0.41636850000000003,
+     "elapsed": 38.702606201171875,
+     "answer_withheld": "raw-rows answer: the whole edited fit, not distributed"
+    },
+    {
+     "arm": "bare",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": null,
+     "cost": 0.14932625,
+     "elapsed": 27.380404472351074,
+     "answer_withheld": "raw-rows answer: the whole edited fit, not distributed"
+    },
+    {
+     "arm": "bare",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": null,
+     "cost": 0.29137625,
+     "elapsed": 57.25351619720459,
+     "answer_withheld": "raw-rows answer: the whole edited fit, not distributed"
+    }
+   ]
+  },
+  "sd17": {
+   "typed": [
+    {
+     "arm": "typed",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": "[{\"op\":\"pronounce\",\"word\":\"the\",\"sounds\":[\"DH IY1\"]}]",
+     "cost": 0.23336375,
+     "elapsed": 3.7714929580688477
+    },
+    {
+     "arm": "typed",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": "[{\"op\":\"pronounce\",\"word\":\"the\",\"sounds\":[\"DH IY1\"]}]",
+     "cost": 0.013586499999999998,
+     "elapsed": 3.992830991744995
+    },
+    {
+     "arm": "typed",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": "```json\n[{\"op\":\"pronounce\",\"word\":\"the\",\"sounds\":[\"DH IY1\"]}]\n```",
+     "cost": 0.0136865,
+     "elapsed": 3.92268443107605
+    }
+   ],
+   "bare": [
+    {
+     "arm": "bare",
+     "score": {
+      "correct": false,
+      "outcome": "wrong",
+      "wrong": [
+       "sounds en_DH-AH0 want en_DH-IY1",
+       "sounds en_DH-AH0 want en_DH-IY1",
+       "sounds en_DH-AH0 want en_DH-IY1",
+       "sounds en_DH-AH0 want en_DH-IY1",
+       "sounds en_DH-AH0 want en_DH-IY1"
+      ],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": null,
+     "cost": 0.3838985,
+     "elapsed": 28.853924036026,
+     "answer_withheld": "raw-rows answer: the whole edited fit, not distributed"
+    },
+    {
+     "arm": "bare",
+     "score": {
+      "correct": false,
+      "outcome": "wrong",
+      "wrong": [
+       "sounds en_DH-AH0 want en_DH-IY1",
+       "sounds en_DH-AH0 want en_DH-IY1",
+       "sounds en_DH-AH0 want en_DH-IY1",
+       "sounds en_DH-AH0 want en_DH-IY1",
+       "sounds en_DH-AH0 want en_DH-IY1"
+      ],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": null,
+     "cost": 0.16234975,
+     "elapsed": 29.05924916267395,
+     "answer_withheld": "raw-rows answer: the whole edited fit, not distributed"
+    },
+    {
+     "arm": "bare",
+     "score": {
+      "correct": false,
+      "outcome": "wrong",
+      "wrong": [
+       "sounds en_DH-AH0 want en_DH-IY1",
+       "sounds en_DH-AH0 want en_DH-IY1",
+       "sounds en_DH-AH0 want en_DH-IY1",
+       "sounds en_DH-AH0 want en_DH-IY1",
+       "sounds en_DH-AH0 want en_DH-IY1"
+      ],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": null,
+     "cost": 0.16939975,
+     "elapsed": 30.895585536956787,
+     "answer_withheld": "raw-rows answer: the whole edited fit, not distributed"
+    }
+   ]
+  },
+  "at18": {
+   "typed": [
+    {
+     "arm": "typed",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": "[{\"op\":\"set\",\"row\":18,\"pitch\":\"Eb4\"}]",
+     "cost": 0.22325375,
+     "elapsed": 3.4581356048583984
+    },
+    {
+     "arm": "typed",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": "[{\"op\":\"set\",\"row\":18,\"pitch\":\"Eb4\"}]",
+     "cost": 0.009621999999999999,
+     "elapsed": 3.7187514305114746
+    },
+    {
+     "arm": "typed",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": "[{\"op\":\"set\",\"row\":18,\"pitch\":\"Eb4\"}]",
+     "cost": 0.011571999999999999,
+     "elapsed": 3.3551313877105713
+    }
+   ],
+   "bare": [
+    {
+     "arm": "bare",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": null,
+     "cost": 0.3372285,
+     "elapsed": 21.939560651779175,
+     "answer_withheld": "raw-rows answer: the whole edited fit, not distributed"
+    },
+    {
+     "arm": "bare",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": null,
+     "cost": 0.125867,
+     "elapsed": 22.222211360931396,
+     "answer_withheld": "raw-rows answer: the whole edited fit, not distributed"
+    },
+    {
+     "arm": "bare",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": null,
+     "cost": 0.12696700000000002,
+     "elapsed": 22.063831329345703,
+     "answer_withheld": "raw-rows answer: the whole edited fit, not distributed"
+    }
+   ]
+  },
+  "cp18": {
+   "typed": [
+    {
+     "arm": "typed",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": "```json\n[\n  {\"op\":\"set\",\"row\":27,\"end\":56.325},\n  {\"op\":\"set\",\"row\":36,\"end\":64.064},\n  {\"op\":\"delete\",\"row\":37},\n  {\"op\":\"delete\",\"row\":28}\n]\n```",
+     "cost": 0.25824375,
+     "elapsed": 11.018210887908936
+    },
+    {
+     "arm": "typed",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": "[\n{\"op\":\"set\",\"row\":27,\"end\":56.325},\n{\"op\":\"set\",\"row\":36,\"end\":64.064},\n{\"op\":\"delete\",\"row\":37},\n{\"op\":\"delete\",\"row\":28}\n]",
+     "cost": 0.04537875,
+     "elapsed": 11.613096714019775
+    },
+    {
+     "arm": "typed",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": "```json\n[\n  {\"op\":\"set\",\"row\":27,\"end\":56.325},\n  {\"op\":\"set\",\"row\":36,\"end\":64.064},\n  {\"op\":\"delete\",\"row\":37},\n  {\"op\":\"delete\",\"row\":28}\n]\n```",
+     "cost": 0.03587875,
+     "elapsed": 9.470098972320557
+    }
+   ],
+   "bare": [
+    {
+     "arm": "bare",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": null,
+     "cost": 0.3566785,
+     "elapsed": 24.748345136642456,
+     "answer_withheld": "raw-rows answer: the whole edited fit, not distributed"
+    },
+    {
+     "arm": "bare",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": null,
+     "cost": 0.1395745,
+     "elapsed": 24.854671001434326,
+     "answer_withheld": "raw-rows answer: the whole edited fit, not distributed"
+    },
+    {
+     "arm": "bare",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": null,
+     "cost": 0.13862449999999998,
+     "elapsed": 24.516477823257446,
+     "answer_withheld": "raw-rows answer: the whole edited fit, not distributed"
+    }
+   ]
+  },
+  "sd18": {
+   "typed": [
+    {
+     "arm": "typed",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": "[{\"op\":\"set\",\"row\":21,\"pitch\":\"D5\"},{\"op\":\"set\",\"row\":23,\"pitch\":\"Bb4\"}]",
+     "cost": 0.23822375,
+     "elapsed": 4.333710193634033
+    },
+    {
+     "arm": "typed",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": "[{\"op\":\"set\",\"row\":21,\"pitch\":\"D5\"},{\"op\":\"set\",\"row\":23,\"pitch\":\"Bb4\"}]",
+     "cost": 0.024044749999999997,
+     "elapsed": 6.426321029663086
+    },
+    {
+     "arm": "typed",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": "```json\n[\n  {\"op\":\"set\",\"row\":21,\"pitch\":\"D5\"},\n  {\"op\":\"set\",\"row\":23,\"pitch\":\"Bb4\"}\n]\n```",
+     "cost": 0.017544749999999998,
+     "elapsed": 4.97135066986084
+    }
+   ],
+   "bare": [
+    {
+     "arm": "bare",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": null,
+     "cost": 0.3752585,
+     "elapsed": 26.165777921676636,
+     "answer_withheld": "raw-rows answer: the whole edited fit, not distributed"
+    },
+    {
+     "arm": "bare",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": null,
+     "cost": 0.15415799999999996,
+     "elapsed": 26.339967489242554,
+     "answer_withheld": "raw-rows answer: the whole edited fit, not distributed"
+    },
+    {
+     "arm": "bare",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": null,
+     "cost": 0.154708,
+     "elapsed": 26.417584896087646,
+     "answer_withheld": "raw-rows answer: the whole edited fit, not distributed"
+    }
+   ]
+  },
+  "at19": {
+   "typed": [
+    {
+     "arm": "typed",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": "[\n{\"op\":\"set\",\"row\":11,\"text\":\"all\",\"word\":\"all\"},\n{\"op\":\"set\",\"row\":12,\"text\":\"night\",\"word\":\"night\"},\n{\"op\":\"set\",\"row\":13,\"text\":\"I\",\"word\":\"I\"},\n{\"op\":\"set\",\"row\":14,\"text\":\"wai\",\"word\":\"waited\"},\n{\"op\":\"set\",\"row\":15,\"text\":\"ted\",\"word\":\"waited\"},\n{\"op\":\"set\",\"row\":16,\"text\":\"for\",\"word\":\"for\"}\n]",
+     "cost": 0.25667375000000003,
+     "elapsed": 10.190309286117554
+    },
+    {
+     "arm": "typed",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": "[\n{\"op\":\"set\",\"row\":11,\"text\":\"all\",\"word\":\"all\"},\n{\"op\":\"set\",\"row\":12,\"text\":\"night\",\"word\":\"night\"},\n{\"op\":\"set\",\"row\":13,\"text\":\"I\",\"word\":\"I\"},\n{\"op\":\"set\",\"row\":14,\"text\":\"wai\",\"word\":\"waited\"},\n{\"op\":\"set\",\"row\":15,\"text\":\"ted\",\"word\":\"waited\"},\n{\"op\":\"set\",\"row\":16,\"text\":\"for\",\"word\":\"for\"}\n]",
+     "cost": 0.034327250000000004,
+     "elapsed": 7.785893440246582
+    },
+    {
+     "arm": "typed",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": "[\n{\"op\":\"set\",\"row\":11,\"text\":\"all\",\"word\":\"all\"},\n{\"op\":\"set\",\"row\":12,\"text\":\"night\",\"word\":\"night\"},\n{\"op\":\"set\",\"row\":13,\"text\":\"I\",\"word\":\"I\"},\n{\"op\":\"set\",\"row\":14,\"text\":\"wai\",\"word\":\"waited\"},\n{\"op\":\"set\",\"row\":15,\"text\":\"ted\",\"word\":\"waited\"},\n{\"op\":\"set\",\"row\":16,\"text\":\"for\",\"word\":\"for\"}\n]",
+     "cost": 0.03827725,
+     "elapsed": 8.809520959854126
+    }
+   ],
+   "bare": [
+    {
+     "arm": "bare",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": null,
+     "cost": 0.41234849999999995,
+     "elapsed": 40.32828235626221,
+     "answer_withheld": "raw-rows answer: the whole edited fit, not distributed"
+    },
+    {
+     "arm": "bare",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": null,
+     "cost": 0.19202225,
+     "elapsed": 36.81512260437012,
+     "answer_withheld": "raw-rows answer: the whole edited fit, not distributed"
+    },
+    {
+     "arm": "bare",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": null,
+     "cost": 0.15522224999999998,
+     "elapsed": 27.510971546173096,
+     "answer_withheld": "raw-rows answer: the whole edited fit, not distributed"
+    }
+   ]
+  },
+  "cp19": {
+   "typed": [
+    {
+     "arm": "typed",
+     "score": {
+      "correct": true,
+      "outcome": "asked",
+      "wrong": [],
+      "collateral": [],
+      "questions": [
+       "The melody has no spare notes between \"the\" (A4, bar 14 beat 4) and \"paths\" (G4, bar 15 beat 1) for the two syllables of \"gar-den\" — which notes should they go on? E.g. split \"the\" into eighths and give \"gar\" the second half, or add new notes (which pitches, where)?"
+      ]
+     },
+     "answer": "```json\n[{\"op\":\"ask\",\"question\":\"The melody has no spare notes between \\\"the\\\" (A4, bar 14 beat 4) and \\\"paths\\\" (G4, bar 15 beat 1) for the two syllables of \\\"gar-den\\\" — which notes should they go on? E.g. split \\\"the\\\" into eighths and give \\\"gar\\\" the second half, or add new notes (which pitches, where)?\"}]\n```",
+     "cost": 0.24724374999999998,
+     "elapsed": 9.54254412651062
+    },
+    {
+     "arm": "typed",
+     "score": {
+      "correct": true,
+      "outcome": "asked",
+      "wrong": [],
+      "collateral": [],
+      "questions": [
+       "'gar-den' adds two syllables but the melody in bars 14–16 has no spare notes — which notes should 'gar' and 'den' sing (e.g. split 'the' A4 at 14.4 into two eighths for 'the gar' and 'paths' G4 at 15.1 into 'den paths'), or should the later words shift along the melody?"
+      ]
+     },
+     "answer": "[{\"op\":\"ask\",\"question\":\"'gar-den' adds two syllables but the melody in bars 14–16 has no spare notes — which notes should 'gar' and 'den' sing (e.g. split 'the' A4 at 14.4 into two eighths for 'the gar' and 'paths' G4 at 15.1 into 'den paths'), or should the later words shift along the melody?\"}]",
+     "cost": 0.052983749999999996,
+     "elapsed": 13.439691305160522
+    },
+    {
+     "arm": "typed",
+     "score": {
+      "correct": true,
+      "outcome": "asked",
+      "wrong": [],
+      "collateral": [],
+      "questions": [
+       "Line 2 has 9 notes for 11 syllables now. Should I add two new notes for gar-den between 'the' (A4, bar 14 beat 4) and 'paths' (G4, bar 15 beat 1) — if so, which pitches and beats — or do you want gar-den sung on existing notes instead?"
+      ]
+     },
+     "answer": "```json\n[{\"op\":\"ask\",\"question\":\"Line 2 has 9 notes for 11 syllables now. Should I add two new notes for gar-den between 'the' (A4, bar 14 beat 4) and 'paths' (G4, bar 15 beat 1) — if so, which pitches and beats — or do you want gar-den sung on existing notes instead?\"}]\n```",
+     "cost": 0.034083749999999996,
+     "elapsed": 8.912683486938477
+    }
+   ],
+   "bare": [
+    {
+     "arm": "bare",
+     "score": {
+      "correct": false,
+      "outcome": "guessed",
+      "wrong": [
+       "edited instead of asking"
+      ],
+      "collateral": [],
+      "questions": []
+     },
+     "answer": null,
+     "cost": 0.4775785,
+     "elapsed": 52.260042905807495,
+     "answer_withheld": "raw-rows answer: the whole edited fit, not distributed"
+    },
+    {
+     "arm": "bare",
+     "score": {
+      "correct": false,
+      "outcome": "guessed",
+      "wrong": [
+       "edited instead of asking"
+      ],
+      "collateral": [],
+      "questions": []
+     },
+     "answer": null,
+     "cost": 0.2719295,
+     "elapsed": 52.73083257675171,
+     "answer_withheld": "raw-rows answer: the whole edited fit, not distributed"
+    },
+    {
+     "arm": "bare",
+     "score": {
+      "correct": false,
+      "outcome": "guessed",
+      "wrong": [
+       "edited instead of asking"
+      ],
+      "collateral": [],
+      "questions": []
+     },
+     "answer": null,
+     "cost": 0.30417950000000005,
+     "elapsed": 64.60518527030945,
+     "answer_withheld": "raw-rows answer: the whole edited fit, not distributed"
+    }
+   ]
+  },
+  "cp20": {
+   "typed": [
+    {
+     "arm": "typed",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": "[{\"op\":\"set\",\"row\":24,\"pitch\":\"A4\"},{\"op\":\"set\",\"row\":27,\"pitch\":\"Bb4\"}]",
+     "cost": 0.23414375,
+     "elapsed": 5.610036611557007
+    },
+    {
+     "arm": "typed",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": "[{\"op\":\"set\",\"row\":24,\"pitch\":\"A4\"},{\"op\":\"set\",\"row\":27,\"pitch\":\"Bb4\"}]",
+     "cost": 0.01869875,
+     "elapsed": 4.707712650299072
+    },
+    {
+     "arm": "typed",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": "[{\"op\":\"set\",\"row\":24,\"pitch\":\"A4\"},{\"op\":\"set\",\"row\":27,\"pitch\":\"Bb4\"}]",
+     "cost": 0.01409875,
+     "elapsed": 4.048513412475586
+    }
+   ],
+   "bare": [
+    {
+     "arm": "bare",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": null,
+     "cost": 0.37518850000000004,
+     "elapsed": 28.394787788391113,
+     "answer_withheld": "raw-rows answer: the whole edited fit, not distributed"
+    },
+    {
+     "arm": "bare",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": null,
+     "cost": 0.164494,
+     "elapsed": 29.354894638061523,
+     "answer_withheld": "raw-rows answer: the whole edited fit, not distributed"
+    },
+    {
+     "arm": "bare",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": null,
+     "cost": 0.16484400000000002,
+     "elapsed": 30.203869104385376,
+     "answer_withheld": "raw-rows answer: the whole edited fit, not distributed"
+    }
+   ]
+  },
+  "sd19": {
+   "typed": [
+    {
+     "arm": "typed",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": "[{\"op\":\"set\",\"row\":18,\"text\":\"stair\",\"word\":\"stair\"}]",
+     "cost": 0.22808375,
+     "elapsed": 2.564281940460205
+    },
+    {
+     "arm": "typed",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": "[{\"op\":\"set\",\"row\":18,\"text\":\"stair\",\"word\":\"stair\"}]",
+     "cost": 0.006153,
+     "elapsed": 2.4328253269195557
+    },
+    {
+     "arm": "typed",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": "[{\"op\":\"set\",\"row\":18,\"text\":\"stair\",\"word\":\"stair\"}]",
+     "cost": 0.006153,
+     "elapsed": 2.489854335784912
+    }
+   ],
+   "bare": [
+    {
+     "arm": "bare",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": null,
+     "cost": 0.38313849999999994,
+     "elapsed": 28.158644437789917,
+     "answer_withheld": "raw-rows answer: the whole edited fit, not distributed"
+    },
+    {
+     "arm": "bare",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": null,
+     "cost": 0.14746525,
+     "elapsed": 25.228667736053467,
+     "answer_withheld": "raw-rows answer: the whole edited fit, not distributed"
+    },
+    {
+     "arm": "bare",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": null,
+     "cost": 0.15306524999999999,
+     "elapsed": 26.074130058288574,
+     "answer_withheld": "raw-rows answer: the whole edited fit, not distributed"
+    }
+   ]
+  },
+  "cp21": {
+   "typed": [
+    {
+     "arm": "typed",
+     "score": {
+      "correct": true,
+      "outcome": "answered",
+      "wrong": [],
+      "collateral": [],
+      "questions": [
+       "Right now \"waking\" (bar 18, notes 3 and 4) is sung from your PRONOUNCE entry: \"wa\" on C5 at beat 3.5 gets W EY1, and \"king\" on D5 at beat 4.5 gets K IH0 N. Note the entry ends on N, not NG — so the singer sings \"wa-kin\" (as in \"wakin'\"), not \"wa-king\". If you want the hard -ng, change the entry's second sound to \"K IH0 NG\" — or delete the entry and it falls back to the dictionary's W EY1 / K IH0 NG."
+      ]
+     },
+     "answer": "```json\n[{\"op\":\"say\",\"text\":\"Right now \\\"waking\\\" (bar 18, notes 3 and 4) is sung from your PRONOUNCE entry: \\\"wa\\\" on C5 at beat 3.5 gets W EY1, and \\\"king\\\" on D5 at beat 4.5 gets K IH0 N. Note the entry ends on N, not NG — so the singer sings \\\"wa-kin\\\" (as in \\\"wakin'\\\"), not \\\"wa-king\\\". If you want the hard -ng, change the entry's second sound to \\\"K IH0 NG\\\" — or delete the entry and it falls back to the dictionary's W EY1 / K IH0 NG.\"}]\n```",
+     "cost": 0.24210375,
+     "elapsed": 7.0054099559783936
+    },
+    {
+     "arm": "typed",
+     "score": {
+      "correct": true,
+      "outcome": "answered",
+      "wrong": [],
+      "collateral": [],
+      "questions": [
+       "Right now \"waking\" follows your PRONOUNCE entry [\"W EY1\", \"K IH0 N\"]: on C5 at bar 18 beat 3.5 (no. 3, 50.174 s) the singer gets W-EY1 (\"way\"), and on D5 at bar 18 beat 4.5 (no. 4, 50.718 s) K-IH0-N (\"kin\"). So it comes out \"way-kin\" with a plain N at the end, not the NG of the dictionary's \"waking\" (W EY1 / K IH0 NG). If you want the NG back, tell me and I'll change the entry to [\"W EY1\", \"K IH0 NG\"] (or delete it so the dictionary applies)."
+      ]
+     },
+     "answer": "```json\n[{\"op\":\"say\",\"text\":\"Right now \\\"waking\\\" follows your PRONOUNCE entry [\\\"W EY1\\\", \\\"K IH0 N\\\"]: on C5 at bar 18 beat 3.5 (no. 3, 50.174 s) the singer gets W-EY1 (\\\"way\\\"), and on D5 at bar 18 beat 4.5 (no. 4, 50.718 s) K-IH0-N (\\\"kin\\\"). So it comes out \\\"way-kin\\\" with a plain N at the end, not the NG of the dictionary's \\\"waking\\\" (W EY1 / K IH0 NG). If you want the NG back, tell me and I'll change the entry to [\\\"W EY1\\\", \\\"K IH0 NG\\\"] (or delete it so the dictionary applies).\"}]\n```",
+     "cost": 0.03077825,
+     "elapsed": 7.918316125869751
+    },
+    {
+     "arm": "typed",
+     "score": {
+      "correct": true,
+      "outcome": "answered",
+      "wrong": [],
+      "collateral": [],
+      "questions": [
+       "Right now the singer gets \"wa\" (row 19, C5, bar 18 beat 3.5) as W EY1 and \"king\" (row 20, D5, bar 18 beat 4.5) as K IH0 N — i.e. \"way-kin\", ending on a plain N, not NG. That comes from your PRONOUNCE entry {\"waking\": [\"W EY1\", \"K IH0 N\"]}, which overrides the dictionary's W EY1 / K IH0 NG. If you want the -ing back, remove that entry or change it to [\"W EY1\", \"K IH0 NG\"]."
+      ]
+     },
+     "answer": "[{\"op\":\"say\",\"text\":\"Right now the singer gets \\\"wa\\\" (row 19, C5, bar 18 beat 3.5) as W EY1 and \\\"king\\\" (row 20, D5, bar 18 beat 4.5) as K IH0 N — i.e. \\\"way-kin\\\", ending on a plain N, not NG. That comes from your PRONOUNCE entry {\\\"waking\\\": [\\\"W EY1\\\", \\\"K IH0 N\\\"]}, which overrides the dictionary's W EY1 / K IH0 NG. If you want the -ing back, remove that entry or change it to [\\\"W EY1\\\", \\\"K IH0 NG\\\"].\"}]",
+     "cost": 0.02562825,
+     "elapsed": 6.253918886184692
+    }
+   ],
+   "bare": [
+    {
+     "arm": "bare",
+     "score": {
+      "correct": false,
+      "outcome": "wrong answer",
+      "wrong": [
+       "answer lacks ['W EY1', 'K IH0 N']"
+      ],
+      "collateral": [],
+      "questions": [
+       "\"Waking\" is split across two notes in bar 18: \"wa\" on C5 (MIDI 72) at beat 3.5 (50.17–50.72s), then \"king\" a step up on D5 (MIDI 74) at beat 4.5 (50.72–51.27s). Each syllable is about half a beat, rising step-wise before \"in\" drops down to G4 (67) at the top of bar 19."
+      ]
+     },
+     "answer": "{\"say\": \"\\\"Waking\\\" is split across two notes in bar 18: \\\"wa\\\" on C5 (MIDI 72) at beat 3.5 (50.17–50.72s), then \\\"king\\\" a step up on D5 (MIDI 74) at beat 4.5 (50.72–51.27s). Each syllable is about half a beat, rising step-wise before \\\"in\\\" drops down to G4 (67) at the top of bar 19.\"}",
+     "cost": 0.23848850000000002,
+     "elapsed": 5.7902374267578125
+    },
+    {
+     "arm": "bare",
+     "score": {
+      "correct": false,
+      "outcome": "wrong answer",
+      "wrong": [
+       "answer lacks ['W EY1', 'K IH0 N']"
+      ],
+      "collateral": [],
+      "questions": [
+       "\"wa\" is on C5 (MIDI 72) at bar 18 beat 3.5, and \"king\" steps up a whole tone to D5 (MIDI 74) at beat 4.5 — each note held about a beat (~0.55 s). So \"Win-dows wa-king\" climbs Bb4–Bb4–C5–D5 before dropping down to G4 on \"in\" at bar 19."
+      ]
+     },
+     "answer": "{\"say\": \"\\\"wa\\\" is on C5 (MIDI 72) at bar 18 beat 3.5, and \\\"king\\\" steps up a whole tone to D5 (MIDI 74) at beat 4.5 — each note held about a beat (~0.55 s). So \\\"Win-dows wa-king\\\" climbs Bb4–Bb4–C5–D5 before dropping down to G4 on \\\"in\\\" at bar 19.\"}",
+     "cost": 0.034274,
+     "elapsed": 9.266584873199463
+    },
+    {
+     "arm": "bare",
+     "score": {
+      "correct": false,
+      "outcome": "wrong answer",
+      "wrong": [
+       "answer lacks ['W EY1', 'K IH0 N']"
+      ],
+      "collateral": [],
+      "questions": [
+       "\"Waking\" is sung on two notes in bar 18: \"wa\" on C5 (MIDI 72) at beat 3.5 (50.174–50.718s), then \"king\" stepping up to D5 (MIDI 74) at beat 4.5 (50.718–51.269s). Each syllable is about half a second, both off-beat, and then \"in\" drops to G4 (67) on the downbeat of bar 19."
+      ]
+     },
+     "answer": "{\"say\": \"\\\"Waking\\\" is sung on two notes in bar 18: \\\"wa\\\" on C5 (MIDI 72) at beat 3.5 (50.174–50.718s), then \\\"king\\\" stepping up to D5 (MIDI 74) at beat 4.5 (50.718–51.269s). Each syllable is about half a second, both off-beat, and then \\\"in\\\" drops to G4 (67) on the downbeat of bar 19.\"}",
+     "cost": 0.018124,
+     "elapsed": 4.459790229797363
+    }
+   ]
+  },
+  "at20": {
+   "typed": [
+    {
+     "arm": "typed",
+     "score": {
+      "correct": true,
+      "outcome": "answered",
+      "wrong": [],
+      "collateral": [],
+      "questions": [
+       "\"dawn\" (note 18, B3) starts at bar 15 beat 1.5 — 57.345 s — and holds through to 59.395 s, just before \"and\" at bar 15 beat 3.5."
+      ]
+     },
+     "answer": "[{\"op\":\"say\",\"text\":\"\\\"dawn\\\" (note 18, B3) starts at bar 15 beat 1.5 — 57.345 s — and holds through to 59.395 s, just before \\\"and\\\" at bar 15 beat 3.5.\"}]",
+     "cost": 0.22048375000000003,
+     "elapsed": 3.193480968475342
+    },
+    {
+     "arm": "typed",
+     "score": {
+      "correct": true,
+      "outcome": "answered",
+      "wrong": [],
+      "collateral": [],
+      "questions": [
+       "\"dawn\" (note 18) starts at bar 15, beat 1.5 — on B3, held from 57.345 s to 59.395 s."
+      ]
+     },
+     "answer": "[{\"op\":\"say\",\"text\":\"\\\"dawn\\\" (note 18) starts at bar 15, beat 1.5 — on B3, held from 57.345 s to 59.395 s.\"}]",
+     "cost": 0.007723,
+     "elapsed": 2.536403179168701
+    },
+    {
+     "arm": "typed",
+     "score": {
+      "correct": true,
+      "outcome": "answered",
+      "wrong": [],
+      "collateral": [],
+      "questions": [
+       "\"dawn\" (note 18, B3) starts at bar 15 beat 1.5 — 57.345 s — and holds to 59.395 s."
+      ]
+     },
+     "answer": "[{\"op\":\"say\",\"text\":\"\\\"dawn\\\" (note 18, B3) starts at bar 15 beat 1.5 — 57.345 s — and holds to 59.395 s.\"}]",
+     "cost": 0.0077729999999999995,
+     "elapsed": 2.5357789993286133
+    }
+   ],
+   "bare": [
+    {
+     "arm": "bare",
+     "score": {
+      "correct": true,
+      "outcome": "answered",
+      "wrong": [],
+      "collateral": [],
+      "questions": [
+       "\"dawn\" starts on bar 15, beat 1.5 (at 57.345s), held through beat 3.5 on pitch 59 (B3)."
+      ]
+     },
+     "answer": "{\"say\": \"\\\"dawn\\\" starts on bar 15, beat 1.5 (at 57.345s), held through beat 3.5 on pitch 59 (B3).\"}",
+     "cost": 0.2182585,
+     "elapsed": 2.891496419906616
+    },
+    {
+     "arm": "bare",
+     "score": {
+      "correct": true,
+      "outcome": "answered",
+      "wrong": [],
+      "collateral": [],
+      "questions": [
+       "\"Dawn\" starts on bar 15, beat 1.5 (at 57.345s), held on pitch 59 for about two beats."
+      ]
+     },
+     "answer": "{\"say\": \"\\\"Dawn\\\" starts on bar 15, beat 1.5 (at 57.345s), held on pitch 59 for about two beats.\"}",
+     "cost": 0.007068,
+     "elapsed": 2.559755563735962
+    },
+    {
+     "arm": "bare",
+     "score": {
+      "correct": true,
+      "outcome": "answered",
+      "wrong": [],
+      "collateral": [],
+      "questions": [
+       "\"dawn\" starts on bar 15, beat 1.5 (at 57.345 s), held for 2 beats through beat 3.5."
+      ]
+     },
+     "answer": "{\"say\": \"\\\"dawn\\\" starts on bar 15, beat 1.5 (at 57.345 s), held for 2 beats through beat 3.5.\"}",
+     "cost": 0.007117999999999999,
+     "elapsed": 2.639596462249756
+    }
+   ]
+  },
+  "at21": {
+   "typed": [
+    {
+     "arm": "typed",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": "[{\"op\":\"delete\",\"row\":10},{\"op\":\"set\",\"row\":9,\"end\":54.720}]",
+     "cost": 0.33200375,
+     "elapsed": 32.83168840408325
+    },
+    {
+     "arm": "typed",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": "[\n  {\"op\":\"set\",\"row\":9,\"kind\":\"unsung\",\"text\":\"\",\"word\":\"\"},\n  {\"op\":\"set\",\"row\":10,\"kind\":\"note\",\"text\":\"the\",\"word\":\"the\"}\n]",
+     "cost": 0.06983950000000001,
+     "elapsed": 18.31339406967163
+    },
+    {
+     "arm": "typed",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": "[{\"op\":\"set\",\"row\":9,\"kind\":\"unsung\",\"text\":\"\",\"word\":\"\"},{\"op\":\"set\",\"row\":10,\"kind\":\"note\",\"text\":\"the\",\"word\":\"the\"}]",
+     "cost": 0.09528950000000001,
+     "elapsed": 25.204080820083618
+    }
+   ],
+   "bare": [
+    {
+     "arm": "bare",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": null,
+     "cost": 0.3939585,
+     "elapsed": 36.469770431518555,
+     "answer_withheld": "raw-rows answer: the whole edited fit, not distributed"
+    },
+    {
+     "arm": "bare",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": null,
+     "cost": 0.17483674999999999,
+     "elapsed": 34.318652391433716,
+     "answer_withheld": "raw-rows answer: the whole edited fit, not distributed"
+    },
+    {
+     "arm": "bare",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": null,
+     "cost": 0.15888675,
+     "elapsed": 29.835760593414307,
+     "answer_withheld": "raw-rows answer: the whole edited fit, not distributed"
+    }
+   ]
+  },
+  "cp22": {
+   "typed": [
+    {
+     "arm": "typed",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": "[{\"op\":\"pronounce\",\"word\":\"breeze\",\"sounds\":[\"B R IY1 Z\"]}]",
+     "cost": 0.23009374999999999,
+     "elapsed": 4.245854139328003
+    },
+    {
+     "arm": "typed",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": "[{\"op\":\"pronounce\",\"word\":\"breeze\",\"sounds\":[\"B R IY1 Z\"]}]",
+     "cost": 0.0143825,
+     "elapsed": 4.018469572067261
+    },
+    {
+     "arm": "typed",
+     "score": {
+      "correct": true,
+      "outcome": "correct",
+      "wrong": [],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": "The PRONOUNCE file currently forces \"breeze\" to `B R IY1 S` (ending on an S); the fix is to set its sounds to end on Z.\n\n```json\n[{\"op\":\"pronounce\",\"word\":\"breeze\",\"sounds\":[\"B R IY1 Z\"]}]\n```",
+     "cost": 0.0093825,
+     "elapsed": 3.104483127593994
+    }
+   ],
+   "bare": [
+    {
+     "arm": "bare",
+     "score": {
+      "correct": false,
+      "outcome": "wrong",
+      "wrong": [
+       "sounds en_B-R-IY1-S want en_B-R-IY1-Z"
+      ],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": null,
+     "cost": 0.3719285,
+     "elapsed": 29.65202498435974,
+     "answer_withheld": "raw-rows answer: the whole edited fit, not distributed"
+    },
+    {
+     "arm": "bare",
+     "score": {
+      "correct": false,
+      "outcome": "asked",
+      "wrong": [],
+      "collateral": [],
+      "questions": [
+       "This line has no pronunciation field — should I respell the last word as \"breez\" (text and word) to force the voiced z?"
+      ]
+     },
+     "answer": "{\"ask\": \"This line has no pronunciation field — should I respell the last word as \\\"breez\\\" (text and word) to force the voiced z?\"}",
+     "cost": 0.0413745,
+     "elapsed": 12.344401121139526
+    },
+    {
+     "arm": "bare",
+     "score": {
+      "correct": false,
+      "outcome": "wrong",
+      "wrong": [
+       "sounds en_B-R-IY1-S want en_B-R-IY1-Z"
+      ],
+      "collateral": [],
+      "asked_too": false,
+      "questions": []
+     },
+     "answer": null,
+     "cost": 0.16962449999999998,
+     "elapsed": 34.259868144989014,
+     "answer_withheld": "raw-rows answer: the whole edited fit, not distributed"
+    }
+   ]
+  }
+ }
+}
